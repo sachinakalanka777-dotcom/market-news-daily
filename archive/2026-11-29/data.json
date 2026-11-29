@@ -1,0 +1,274 @@
+{
+  "market_overview": "Global financial markets faced heightened volatility as U.S. equity indexes slipped into correction territory alongside ongoing commodity and cryptocurrency fluctuations. At the same time, regional market developments and upcoming listings offered isolated pockets of corporate activity.",
+  "stories": [
+    {
+      "rank": 1,
+      "article_id": "a1",
+      "headline": "Dangote Refinery Prepares for $47 Billion IPO in Africa",
+      "summary": "Dangote Refinery is advancing plans for an initial public offering that could value the business at approximately $47 billion. The transaction is projected to be the largest stock market listing in Africa.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
+      "published_time": "2026-11-28T06:00:01+00:00",
+      "impact_type": "Bullish",
+      "market_impact": "The major listing could stimulate capital flows and boost investor participation in African equity markets.",
+      "sectors_affected": [
+        "Energy",
+        "Financials"
+      ],
+      "category": "IPO",
+      "image_keywords": "['oil refinery', 'stock exchange']",
+      "image": "https://images.unsplash.com/photo-1643962577481-4ff81600e439?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MzB8fGludGVybmF0aW9uYWwlMjBmaW5hbmNpYWwlMjBtYXJrZXRzJTIwYnVzaW5lc3N8ZW58MXwwfHx8MTc5NTkxNzQxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by lonely blue on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@lonelyblue?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">lonely blue</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a12",
+      "headline": "Middle East Tensions Threaten Projected Global Oil Surpluses",
+      "summary": "Crude oil prices experienced downward pressure in November on forecasts of rising Middle East exports and emerging supply surpluses. However, the ongoing conflict involving Iran could disrupt expectations of an oversupplied market in the coming months.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+      "published_time": "2026-11-28T14:34:51+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Heightened geopolitical friction in the Middle East could introduce renewed volatility into global crude prices.",
+      "sectors_affected": [
+        "Energy",
+        "Commodities"
+      ],
+      "category": "Geopolitics",
+      "image_keywords": "['oil barrels', 'tanker ship']",
+      "image": "https://images.unsplash.com/photo-1792485470363-64cb4003d71f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjR8fG9pbCUyMGJhcnJlbHMlMjB0YW5rZXIlMjBzaGlwfGVufDF8MHx8fDE3OTU5MTc0MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Ludovic Delot on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@delot?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Ludovic Delot</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
+      "article_id": "a6",
+      "headline": "RBI Heightens Oversight on India's $247 Billion Gold-Loan Sector",
+      "summary": "India's central banking regulator is expanding scrutiny of the country's $247 billion gold-loan industry. The move comes as a sharp slump in bullion prices reduces the value of underlying collateral backing loans.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
+      "published_time": "2026-11-28T06:39:08+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Increased regulatory monitoring could tighten credit conditions and raise collateral requirements for Indian lenders.",
+      "sectors_affected": [
+        "Banking",
+        "Financial Services"
+      ],
+      "category": "Banking",
+      "image_keywords": "['gold bars', 'bank vault']",
+      "image": "https://images.unsplash.com/photo-1634979149913-430f1ee6fa2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NXx8Z29sZCUyMGJhcnMlMjBiYW5rJTIwdmF1bHR8ZW58MXwwfHx8MTc5NTkxNzQxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by rc.xyz NFT gallery on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@moneyphotos?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">rc.xyz NFT gallery</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 4,
+      "article_id": "a5",
+      "headline": "Trump Calls for Investigation Into Upward Third-Quarter GDP Revision",
+      "summary": "President Donald Trump criticized a recent substantial upward revision to third-quarter gross domestic product figures as an error. He asserted that the statistical revision should face an immediate official investigation.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
+      "published_time": "2026-11-27T15:52:00+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Heightened political scrutiny of macroeconomic indicators could influence debates surrounding official statistical releases.",
+      "sectors_affected": [
+        "Government",
+        "Financials"
+      ],
+      "category": "Economy",
+      "image_keywords": "['capitol building', 'economic chart']",
+      "image": "https://images.unsplash.com/photo-1723410746476-bb7a2aebf91c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjJ8fGNhcGl0b2wlMjBidWlsZGluZyUyMGVjb25vbWljJTIwY2hhcnR8ZW58MXwwfHx8MTc5NTkxNzQxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Connor Gan on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@connorgan?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Connor Gan</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 5,
+      "article_id": "a18",
+      "headline": "Plunging Fuel Prices Provide Respite for Central Banks and Consumers",
+      "summary": "Global fuel markets have eased considerably following several weeks of elevated market stress. The decline in pump prices is providing cost relief to drivers while softening pressure on monetary policymakers.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
+      "published_time": "2026-11-28T10:00:00+00:00",
+      "impact_type": "Bullish",
+      "market_impact": "Easing fuel expenses may help temper broader consumer price pressures across major economies.",
+      "sectors_affected": [
+        "Energy",
+        "Transportation",
+        "Consumer Goods"
+      ],
+      "category": "Commodities",
+      "image_keywords": "['gas pump', 'fuel storage']",
+      "image": "https://images.unsplash.com/photo-1675583410825-9983cf72ac0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjF8fGdhcyUyMHB1bXAlMjBmdWVsJTIwc3RvcmFnZXxlbnwxfDB8fHwxNzk1OTE3NDEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Chelaxy Designs on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@chelaxydp?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Chelaxy Designs</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 6,
+      "article_id": "a2",
+      "headline": "S&P 500 Enters Correction Territory Following November Sell-Off",
+      "summary": "Selling pressure across equity markets in November has pushed the S&P 500 index into a technical correction. Historical data indicates that corrections do not necessarily lead into recessions or full bear markets.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+      "published_time": "2026-11-27T13:21:56+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Technical market weakness could prompt continued caution and short-term volatility among equity investors.",
+      "sectors_affected": [
+        "Financials",
+        "Asset Management"
+      ],
+      "category": "Markets",
+      "image_keywords": "['stock chart', 'trading floor']",
+      "image": "https://images.unsplash.com/photo-1730101782761-660a139f140e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mnx8RW50ZXJzJTIwQ29ycmVjdGlvbiUyMFRlcnJpdG9yeSUyMEZvbGxvd2luZ3xlbnwxfDB8fHwxNzk1OTE3NDE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Brett Jordan on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@brett_jordan?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Brett Jordan</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 7,
+      "article_id": "a10",
+      "headline": "Trump-Backed World Liberty Financial Crypto Token Plunges Over 50%",
+      "summary": "A digital token linked to the Trump family-backed project World Liberty Financial dropped more than half its value over a 24-hour period. Representatives of the project attributed the sharp sell-off to exchange operator Binance.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+      "published_time": "2026-11-28T21:25:53+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "The steep downturn underscores elevated volatility and counterparty risks within speculative cryptocurrency assets.",
+      "sectors_affected": [
+        "Cryptocurrency",
+        "Financial Technology"
+      ],
+      "category": "Crypto",
+      "image_keywords": "['cryptocurrency token', 'digital coin']",
+      "image": "https://images.unsplash.com/photo-1666649507264-0e340834e39a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjR8fGNyeXB0b2N1cnJlbmN5JTIwdG9rZW4lMjBkaWdpdGFsJTIwY29pbnxlbnwxfDB8fHwxNzk1OTE3NDE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Shubham Dhage on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@shubhudi?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Shubham Dhage</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 8,
+      "article_id": "a0",
+      "headline": "SEBI Considers Dedicated Exchange Platform for Pre-IPO Shares",
+      "summary": "The Securities and Exchange Board of India is weighing the rollout of a formal trading platform for private companies preparing for initial public offerings. The initiative is aimed at regulating and curbing the informal grey market for pre-IPO shares.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
+      "published_time": "2026-11-28T11:56:38+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Creating an official pre-IPO venue may improve price discovery and investor protections in Indian primary markets.",
+      "sectors_affected": [
+        "Financial Services",
+        "Capital Markets"
+      ],
+      "category": "Regulation",
+      "image_keywords": "['regulatory authority', 'stock market']",
+      "image": "https://images.unsplash.com/photo-1745509267945-b25cbb4d50ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjB8fHJlZ3VsYXRvcnklMjBhdXRob3JpdHklMjBzdG9jayUyMG1hcmtldHxlbnwxfDB8fHwxNzk1OTE3NDE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Arturo Añez on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@americanaez225?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Arturo Añez</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 9,
+      "article_id": "a20",
+      "headline": "AI Shopping Agents Face Resistance from Amazon and Major Retailers",
+      "summary": "Emerging AI shopping assistants from developers such as OpenAI, Meta, Google, and Instinct are facing restrictions from leading online platforms. Major e-commerce retailers, including Amazon, have taken steps that could restrict access and hinder their expansion.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+      "published_time": "2026-11-27T16:43:14+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Platform-level restrictions could slow the commercial adoption of automated artificial intelligence tools in online commerce.",
+      "sectors_affected": [
+        "Technology",
+        "E-commerce",
+        "Retail"
+      ],
+      "category": "Technology",
+      "image_keywords": "['artificial intelligence', 'online shopping']",
+      "image": "https://images.unsplash.com/photo-1746286720965-cccf57e56c68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjV8fGFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBvbmxpbmUlMjBzaG9wcGluZ3xlbnwxfDB8fHwxNzk1OTE3NDE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Aerps.com on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@almoya?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Aerps.com</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 10,
+      "article_id": "a3",
+      "headline": "Elevated Prices Constrain Volume Growth for Holiday Retailers",
+      "summary": "Holiday shopping expenditures are projected to increase this season, though persistent inflation means higher nominal spending without a corresponding rise in unit volume. Consumers are increasingly prioritizing value and convenience while retailers explore AI applications to support sales.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/videos/2026-11-28/higher-prices-test-holiday-shoppers-video",
+      "published_time": "2026-11-28T13:04:58+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Consumer price sensitivity could weigh on unit volumes and retail operating margins during the final quarter.",
+      "sectors_affected": [
+        "Retail",
+        "Consumer Discretionary"
+      ],
+      "category": "Business",
+      "image_keywords": "['holiday shopping', 'retail store']",
+      "image": "https://images.unsplash.com/photo-1758520387687-38a92a7ee42f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NXx8aG9saWRheSUyMHNob3BwaW5nJTIwcmV0YWlsJTIwc3RvcmV8ZW58MXwwfHx8MTc5NTkxNzQxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Vitaly Gariev on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@silverkblack?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Vitaly Gariev</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    }
+  ],
+  "ai_provider": "Gemini",
+  "date": "2026-11-29",
+  "generated_at_utc": "2026-11-29T01:50:14.931545+00:00",
+  "generated_at_local": "2026-11-29 07:20:14 +0530",
+  "article_count_collected": 21,
+  "feed_status": [
+    {
+      "source": "BBC Business",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "CNBC Top News",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "Federal Reserve",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "SEC Press Releases",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "MarketWatch Top Stories",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "Bloomberg Markets",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "Investing.com Markets",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "Investing.com Crypto",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "Investing.com Forex",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "Investing.com Commodities",
+      "status": "ok",
+      "items": 0
+    }
+  ]
+}
