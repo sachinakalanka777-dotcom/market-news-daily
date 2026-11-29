@@ -355,18 +355,22 @@
       <article class="category-story-card">
 
         {% if story.image %}
-        <div class="category-story-image">
-          <img
-            src="{{ story.image }}"
-            alt="{{ story.headline }}"
-            loading="lazy"
-            decoding="async">
-        </div>
-        {% else %}
-        <div class="category-image-placeholder">
-          MarketPulse News
-        </div>
-        {% endif %}
+<div class="category-story-image">
+  <img
+    src="{{ story.image }}"
+    alt="{{ story.headline }}"
+    loading="lazy"
+    decoding="async"
+    onerror="this.onerror=null;this.style.display='none';this.parentElement.querySelector('.category-image-placeholder').style.display='flex';">
+  <div class="category-image-placeholder" style="display:none;">
+    MarketPulse News
+  </div>
+</div>
+{% else %}
+<div class="category-image-placeholder">
+  MarketPulse News
+</div>
+{% endif %}
 
         <div class="category-story-content">
 

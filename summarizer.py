@@ -57,17 +57,17 @@ Return valid JSON only, without markdown."""
 def build_prompt(articles):
     compact = []
 
-    for article in articles[:30]:
+    for article in articles[:20]:
         compact.append({
             "id": article.get("article_id", ""),
-            "title": article.get("title", "")[:200],
+            "title": article.get("title", "")[:160],
             "source": article.get("source", ""),
             "published": article.get("published_time", ""),
-            "snippet": article.get("description", "")[:350],
+            "snippet": article.get("description", "")[:180],
             "relevance": article.get("relevance_score", 0),
             "matched_topics": article.get(
                 "matched_keywords", []
-            )[:5],
+            )[:3],
         })
 
     return f"""Review these candidate news items for their potential
@@ -170,6 +170,7 @@ def extract_json(text):
     return result
 
 
+
 def call_gemini(prompt):
     key = os.getenv("GEMINI_API_KEY")
 
@@ -178,7 +179,15 @@ def call_gemini(prompt):
             "GEMINI_API_KEY is not configured"
         )
 
-    client = genai.Client(api_key=key)
+    client = genai.Client(
+        api_key=key,
+        http_options=types.HttpOptions(
+            timeout=30000,
+            retry_options=types.HttpRetryOptions(
+                attempts=1
+            )
+        )
+    )
 
     response = client.models.generate_content(
         model=GEMINI_MODEL,
@@ -196,6 +205,7 @@ def call_gemini(prompt):
         )
 
     return extract_json(response.text)
+
 
 
 def call_groq(prompt):
@@ -233,7 +243,7 @@ def call_groq(prompt):
             "response_format": {
                 "type": "json_object"
             },
-            "max_tokens": 7000,
+            "max_tokens": 3000,
         },
         timeout=(15, 90)
     )
@@ -661,6 +671,7 @@ def normalize_result(raw, articles, provider):
     }
 
 
+
 def summarize_articles(articles, retries=3):
 
     if not articles:
@@ -691,14 +702,16 @@ def summarize_articles(articles, retries=3):
 
         LOG.info("%s provider selected", provider)
 
-        for attempt in range(1, retries + 1):
+        provider_retries = 1 if provider == "Gemini" else retries
+
+        for attempt in range(1, provider_retries + 1):
 
             try:
                 LOG.info(
                     "Summarizing with %s (attempt %d/%d)",
                     provider,
                     attempt,
-                    retries
+                    provider_retries
                 )
 
                 raw = function(prompt)
@@ -735,10 +748,10 @@ def summarize_articles(articles, retries=3):
                     "%s failed on attempt %d/%d",
                     provider,
                     attempt,
-                    retries
+                    provider_retries
                 )
 
-                if attempt < retries:
+                if attempt < provider_retries:
                     wait = min(
                         5 * (2 ** (attempt - 1)),
                         40

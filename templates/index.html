@@ -16,18 +16,23 @@
   <meta name="author" content="MarketPulse News">
   <meta name="theme-color" content="#0b1220">
 
-  <!-- Open Graph -->
+    <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MarketPulse News">
   <meta property="og:title" content="MarketPulse News | Global Financial Market Briefing">
   <meta property="og:description" content="Daily financial market news, business updates and economic developments that matter to investors.">
   <meta property="og:url" content="https://marketpulsenews.online/">
   <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://marketpulsenews.online/static/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MarketPulse News - Global Financial Market Briefing">
 
   <!-- Twitter / X Card -->
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="MarketPulse News | Global Financial Market Briefing">
   <meta name="twitter:description" content="Daily updates on global financial markets, stocks, crypto, forex, gold and business.">
+  <meta name="twitter:image" content="https://marketpulsenews.online/static/og-image.jpg">
 
   <!-- Website Structured Data -->
   <script type="application/ld+json">
@@ -142,10 +147,16 @@
       <div class="image-wrap">
 
         {% if story.image %}
-          <img src="{{ story.image }}" alt="{{ story.headline }}" loading="lazy">
-        {% else %}
-          <div class="image-placeholder">Image unavailable</div>
-        {% endif %}
+  <img
+    src="{{ story.image }}"
+    alt="{{ story.headline }}"
+    loading="lazy"
+    onerror="this.onerror=null; this.style.display='none'; this.parentElement.querySelector('.image-placeholder').style.display='flex';"
+  >
+  <div class="image-placeholder" style="display:none;">Image unavailable</div>
+{% else %}
+  <div class="image-placeholder">Image unavailable</div>
+{% endif %}
 
         <span class="rank">#{{ story.rank }}</span>
         <span class="category">{{ story.category }}</span>
