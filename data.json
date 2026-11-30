@@ -14,10 +14,10 @@
       "sectors_affected": [],
       "category": "Markets",
       "image_keywords": "international stock exchange global financial markets",
-      "image": "https://images.unsplash.com/photo-1628671752450-8ba60a97b080?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjZ8fE5vdmVtYmVyJTIwUm91dCUyMEluc2lkZXIlMjBCdXlpbmclMjBTdXJnZXMlMjBIaWdoZXN0fGVufDF8MHx8fDE3OTYwNjUyNDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Kanchanara on Unsplash",
+      "image": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICAgICAgICAgd2lkdGg9IjEyMDAiCiAgICAgICAgIGhlaWdodD0iNjc1IgogICAgICAgICB2aWV3Qm94PSIwIDAgMTIwMCA2NzUiPgoKICAgICAgPGRlZnM+CiAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJiZyIKICAgICAgICAgIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMxMDFBMkIiLz4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzA3MTExRiIvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYWNjZW50IgogICAgICAgICAgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzVEOTFGRiIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjQThDNUZGIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KCiAgICAgICAgPHBhdHRlcm4gaWQ9ImdyaWQiCiAgICAgICAgICB3aWR0aD0iNTUiIGhlaWdodD0iNTUiCiAgICAgICAgICBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgICAgIDxwYXRoIGQ9Ik0gNTUgMCBMIDAgMCAwIDU1IgogICAgICAgICAgICBmaWxsPSJub25lIgogICAgICAgICAgICBzdHJva2U9IiNGRkZGRkYiCiAgICAgICAgICAgIHN0cm9rZS1vcGFjaXR5PSIuMDQ1IgogICAgICAgICAgICBzdHJva2Utd2lkdGg9IjEiLz4KICAgICAgICA8L3BhdHRlcm4+CiAgICAgIDwvZGVmcz4KCiAgICAgIDxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjY3NSIKICAgICAgICBmaWxsPSJ1cmwoI2JnKSIvPgoKICAgICAgPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNjc1IgogICAgICAgIGZpbGw9InVybCgjZ3JpZCkiLz4KCiAgICAgIDxjaXJjbGUgY3g9IjEwMDAiIGN5PSIxNjAiIHI9IjI2MCIKICAgICAgICBmaWxsPSIjNUQ5MUZGIgogICAgICAgIG9wYWNpdHk9Ii4wOCIvPgoKICAgICAgPGNpcmNsZSBjeD0iMTA1MCIgY3k9IjEyMCIgcj0iMTc1IgogICAgICAgIGZpbGw9Im5vbmUiCiAgICAgICAgc3Ryb2tlPSIjNUQ5MUZGIgogICAgICAgIHN0cm9rZS1vcGFjaXR5PSIuMiIKICAgICAgICBzdHJva2Utd2lkdGg9IjIiLz4KCiAgICAgIDxjaXJjbGUgY3g9IjEwNTAiIGN5PSIxMjAiIHI9IjEyNSIKICAgICAgICBmaWxsPSJub25lIgogICAgICAgIHN0cm9rZT0iI0E4QzVGRiIKICAgICAgICBzdHJva2Utb3BhY2l0eT0iLjE4IgogICAgICAgIHN0cm9rZS13aWR0aD0iMiIvPgoKICAgICAgPHBhdGggZD0iTTY4MCA1MTAKICAgICAgICAgICAgICAgTDc4MCA0MzAKICAgICAgICAgICAgICAgTDg2MCA0NjUKICAgICAgICAgICAgICAgTDk2MCAzNDAKICAgICAgICAgICAgICAgTDEwNTAgMzkwCiAgICAgICAgICAgICAgIEwxMTYwIDIzMCIKICAgICAgICBmaWxsPSJub25lIgogICAgICAgIHN0cm9rZT0idXJsKCNhY2NlbnQpIgogICAgICAgIHN0cm9rZS13aWR0aD0iNSIKICAgICAgICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgICAgICAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKICAgICAgICBvcGFjaXR5PSIuNzUiLz4KCiAgICAgIDxyZWN0IHg9IjYwIiB5PSI2MCIKICAgICAgICB3aWR0aD0iOSIgaGVpZ2h0PSI0MCIKICAgICAgICByeD0iNCIKICAgICAgICBmaWxsPSJ1cmwoI2FjY2VudCkiLz4KCiAgICAgIDx0ZXh0IHg9Ijg4IiB5PSI4OCIKICAgICAgICBmb250LWZhbWlseT0iQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIKICAgICAgICBmb250LXNpemU9IjIyIgogICAgICAgIGZvbnQtd2VpZ2h0PSI3MDAiCiAgICAgICAgbGV0dGVyLXNwYWNpbmc9IjMiCiAgICAgICAgZmlsbD0iI0E4QzVGRiI+CiAgICAgICAgTUFSS0VUUFVMU0UgTkVXUwogICAgICA8L3RleHQ+CgogICAgICA8dGV4dCB4PSI2MCIgeT0iMTY1IgogICAgICAgIGZvbnQtZmFtaWx5PSJBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTciCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBsZXR0ZXItc3BhY2luZz0iMyIKICAgICAgICBmaWxsPSIjOEZBNkMzIj4KICAgICAgICBTVE9DSyBNQVJLRVRTCiAgICAgIDwvdGV4dD4KCiAgICAgIDx0ZXh0IHg9IjYwIiB5PSIyMTAiIGZvbnQtc2l6ZT0iMjkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNGNEY3RkMiPlMmYW1wO1AgNTAwIE5vdmVtYmVyPC90ZXh0Pjx0ZXh0IHg9IjYwIiB5PSIyNTMiIGZvbnQtc2l6ZT0iMjkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNGNEY3RkMiPlJvdXQ6IEluc2lkZXIgQnV5aW5nPC90ZXh0Pjx0ZXh0IHg9IjYwIiB5PSIyOTYiIGZvbnQtc2l6ZT0iMjkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNGNEY3RkMiPlN1cmdlcyB0byBIaWdoZXN0IFNpbmNlPC90ZXh0PgoKICAgICAgPHJlY3QgeD0iNjAiIHk9IjM0MCIKICAgICAgICB3aWR0aD0iMTA1IiBoZWlnaHQ9IjQiCiAgICAgICAgcng9IjIiCiAgICAgICAgZmlsbD0idXJsKCNhY2NlbnQpIi8+CgogICAgICA8dGV4dCB4PSI2MCIgeT0iNTgwIgogICAgICAgIGZvbnQtZmFtaWx5PSJBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTgiCiAgICAgICAgbGV0dGVyLXNwYWNpbmc9IjIiCiAgICAgICAgZmlsbD0iIzgyOTRBQyI+CiAgICAgICAgR0xPQkFMIEZJTkFOQ0lBTCBNQVJLRVRTCiAgICAgIDwvdGV4dD4KCiAgICAgIDx0ZXh0IHg9IjExNDAiIHk9IjU4MCIKICAgICAgICB0ZXh0LWFuY2hvcj0iZW5kIgogICAgICAgIGZvbnQtZmFtaWx5PSJBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTciCiAgICAgICAgZmlsbD0iIzgyOTRBQyI+CiAgICAgICAgTUFSS0VUUFVMU0UKICAgICAgPC90ZXh0PgoKICAgIDwvc3ZnPgogICAg",
+      "image_credit": "MarketPulse News generated category illustration",
       "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@kanchanara?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kanchanara</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": ""
     },
     {
       "rank": 2,
@@ -32,10 +32,10 @@
       "sectors_affected": [],
       "category": "Federal Reserve",
       "image_keywords": "federal reserve central bank monetary policy",
-      "image": "https://images.unsplash.com/photo-1630496806584-2df48ca5efd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjd8fGZlZGVyYWwlMjByZXNlcnZlJTIwY2VudHJhbCUyMGJhbmslMjBtb25ldGFyeSUyMHBvbGljeXxlbnwxfDB8fHwxNzk2MDY1MjUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Krišjānis Kazaks on Unsplash",
+      "image": "https://images.unsplash.com/photo-1515606378517-3451a4fa2e12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MzB8fGZlZGVyYWwlMjByZXNlcnZlJTIwY2VudHJhbCUyMGJhbmslMjBtb25ldGFyeSUyMHBvbGljeXxlbnwxfDB8fHwxNzk2MDY3NDkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Pepi Stojanovski on Unsplash",
       "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@kazaks?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Krišjānis Kazaks</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@timbatec?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Pepi Stojanovski</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 3,
@@ -50,10 +50,10 @@
       "sectors_affected": [],
       "category": "Markets",
       "image_keywords": "international financial markets global business",
-      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjV8fGludGVybmF0aW9uYWwlMjBmaW5hbmNpYWwlMjBtYXJrZXRzJTIwZ2xvYmFsJTIwYnVzaW5lc3N8ZW58MXwwfHx8MTc5NjA2NTI1MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Maxim Hopman on Unsplash",
+      "image": "https://images.unsplash.com/photo-1689732888407-310424e3a372?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mnx8aW50ZXJuYXRpb25hbCUyMGZpbmFuY2lhbCUyMG1hcmtldHMlMjBnbG9iYWwlMjBidXNpbmVzc3xlbnwxfDB8fHwxNzk2MDY3NDkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Austin Hervias on Unsplash",
       "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@nampoh?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Maxim Hopman</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@ahervias77?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Austin Hervias</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 4,
@@ -68,14 +68,32 @@
       "sectors_affected": [],
       "category": "Commodities",
       "image_keywords": "gold silver oil commodities trading",
-      "image": "https://images.unsplash.com/photo-1624365169364-0640dd10e180?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mnx8Z29sZCUyMHNpbHZlciUyMG9pbCUyMGNvbW1vZGl0aWVzJTIwdHJhZGluZ3xlbnwxfDB8fHwxNzk2MDAzNzU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Zlaťáky.cz on Unsplash",
+      "image": "https://images.unsplash.com/photo-1641324115253-f66c552336cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjF8fGdvbGQlMjBzaWx2ZXIlMjBvaWwlMjBjb21tb2RpdGllcyUyMHRyYWRpbmd8ZW58MXwwfHx8MTc5NjA2NzQ5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Scottsdale Mint on Unsplash",
       "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@zlataky?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Zlaťáky.cz</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@scottsdalemint?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Scottsdale Mint</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 5,
       "article_id": "a4",
+      "headline": "Nasdaq rises as Tesla and Anthropic help build on last week’s tech comeback: Live updates",
+      "summary": "Monday's trading action saw technology names continue to gain some ground following a strong week for investors.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+      "published_time": "2026-11-30T19:34:21+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
+      "sectors_affected": [],
+      "category": "Markets",
+      "image_keywords": "international stock exchange global financial markets",
+      "image": "https://images.unsplash.com/photo-1782712946057-126f128ac8d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NXx8TmFzZGFxJTIwcmlzZXMlMjBUZXNsYSUyMEFudGhyb3BpYyUyMGhlbHAlMjBidWlsZHxlbnwxfDB8fHwxNzk2MDY3NDkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Brecht Corbeel on Unsplash",
+      "summary_method": "Publisher snippet (AI unavailable)",
+      "image_credit_html": "<a href=\"https://unsplash.com/@brechtcorbeel?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Brecht Corbeel</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 6,
+      "article_id": "a5",
       "headline": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
       "summary": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
       "source_name": "CNBC Top News",
@@ -86,32 +104,32 @@
       "sectors_affected": [],
       "category": "Commodities",
       "image_keywords": "gold silver oil commodities trading",
-      "image": "https://images.unsplash.com/photo-1624365168477-4b2d0d32c48a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTh8fGdvbGQlMjBzaWx2ZXIlMjBvaWwlMjBjb21tb2RpdGllcyUyMHRyYWRpbmd8ZW58MXwwfHx8MTc5NjAwMzc1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image": "https://images.unsplash.com/photo-1624365168785-c65be9114821?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NHx8Z29sZCUyMHNpbHZlciUyMG9pbCUyMGNvbW1vZGl0aWVzJTIwdHJhZGluZ3xlbnwxfDB8fHwxNzk2MDY3NDkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "image_credit": "Photo by Zlaťáky.cz on Unsplash",
       "summary_method": "Publisher snippet (AI unavailable)",
       "image_credit_html": "<a href=\"https://unsplash.com/@zlataky?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Zlaťáky.cz</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
-      "rank": 6,
-      "article_id": "a5",
-      "headline": "Nasdaq rises as Tesla and Anthropic help build on last week’s tech comeback: Live updates",
-      "summary": "Monday's trading action saw technology names continue to gain some ground following a strong week for investors.",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
-      "published_time": "2026-11-30T19:19:28+00:00",
+      "rank": 7,
+      "article_id": "a6",
+      "headline": "Tesla-SpaceX merger: Key synergies, opportunities and risks for investors",
+      "summary": "The publisher has not supplied a summary. Open the original article for full details.",
+      "source_name": "Investing.com Markets",
+      "source_url": "https://www.investing.com/news/stock-market-news/teslaspacex-merger-key-synergies-opportunities-and-risks-for-investors-5056575",
+      "published_time": "2026-11-30T19:24:45+00:00",
       "impact_type": "Neutral",
       "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
       "sectors_affected": [],
-      "category": "Markets",
-      "image_keywords": "international stock exchange global financial markets",
-      "image": "https://images.unsplash.com/photo-1635124515759-cd958bfeface?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTJ8fE5hc2RhcSUyMHJpc2VzJTIwVGVzbGElMjBBbnRocm9waWMlMjBoZWxwJTIwYnVpbGR8ZW58MXwwfHx8MTc5NjA2NTI1MXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Neil Narayan on Unsplash",
+      "category": "Merger",
+      "image_keywords": "corporate merger acquisition business deal",
+      "image": "https://images.unsplash.com/photo-1785140629673-5e7146e3dff3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjB8fGNvcnBvcmF0ZSUyMG1lcmdlciUyMGFjcXVpc2l0aW9uJTIwYnVzaW5lc3MlMjBkZWFsfGVufDF8MHx8fDE3OTYwNjc0OTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Invest Europe on Unsplash",
       "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@curiosalienphotaghrapher?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Neil Narayan</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@invest_europe?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Invest Europe</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
-      "rank": 7,
-      "article_id": "a6",
+      "rank": 8,
+      "article_id": "a7",
       "headline": "Nasdaq, S&P jumps amid rejuvenated AI trade sentiment",
       "summary": "The publisher has not supplied a summary. Open the original article for full details.",
       "source_name": "Investing.com Markets",
@@ -122,28 +140,10 @@
       "sectors_affected": [],
       "category": "Technology",
       "image_keywords": "technology innovation semiconductor computers",
-      "image": "https://images.unsplash.com/photo-1651340741844-48edcd3fe79c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTZ8fHRlY2hub2xvZ3klMjBpbm5vdmF0aW9uJTIwc2VtaWNvbmR1Y3RvciUyMGNvbXB1dGVyc3xlbnwxfDB8fHwxNzk2MDAzNzU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Anne Nygård on Unsplash",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mnx8dGVjaG5vbG9neSUyMGlubm92YXRpb24lMjBzZW1pY29uZHVjdG9yJTIwY29tcHV0ZXJzfGVufDF8MHx8fDE3OTYwNjc0OTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Alexandre Debiève on Unsplash",
       "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@polarmermaid?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Anne Nygård</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 8,
-      "article_id": "a7",
-      "headline": "Tesla-SpaceX merger: Key synergies, opportunities and risks for investors",
-      "summary": "The publisher has not supplied a summary. Open the original article for full details.",
-      "source_name": "Investing.com Markets",
-      "source_url": "https://www.investing.com/news/stock-market-news/teslaspacex-merger-key-synergies-opportunities-and-risks-for-investors-5056575",
-      "published_time": "2026-11-30T18:48:46+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
-      "sectors_affected": [],
-      "category": "Merger",
-      "image_keywords": "corporate merger acquisition business deal",
-      "image": "https://images.unsplash.com/photo-1758599543157-bc1a94fec33c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTV8fGNvcnBvcmF0ZSUyMG1lcmdlciUyMGFjcXVpc2l0aW9uJTIwYnVzaW5lc3MlMjBkZWFsfGVufDF8MHx8fDE3OTYwNjUyNTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Vitaly Gariev on Unsplash",
-      "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@silverkblack?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Vitaly Gariev</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@alexkixa?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Alexandre Debiève</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 9,
@@ -158,10 +158,10 @@
       "sectors_affected": [],
       "category": "Markets",
       "image_keywords": "international financial markets global business",
-      "image": "https://images.unsplash.com/photo-1733195296321-b99d129b09cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OHx8aW50ZXJuYXRpb25hbCUyMGZpbmFuY2lhbCUyMG1hcmtldHMlMjBnbG9iYWwlMjBidXNpbmVzc3xlbnwxfDB8fHwxNzk2MDY1MjUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Stone John on Unsplash",
+      "image": "https://images.unsplash.com/photo-1705339613128-28b8d900fb52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjJ8fGludGVybmF0aW9uYWwlMjBmaW5hbmNpYWwlMjBtYXJrZXRzJTIwZ2xvYmFsJTIwYnVzaW5lc3N8ZW58MXwwfHx8MTc5NjA2NzQ5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by A Chosen Soul on Unsplash",
       "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@abigvicky?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Stone John</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@a_chosensoul?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">A Chosen Soul</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 10,
@@ -194,10 +194,10 @@
       "sectors_affected": [],
       "category": "Markets",
       "image_keywords": "international stock exchange global financial markets",
-      "image": "https://images.unsplash.com/photo-1794806610551-33ce076bd23f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8U3RvY2tzJTIwUmlzZSUyMExhd21ha2VycyUyMFByZXBhcmUlMjBHcmlsbCUyME52aWRpYXxlbnwxfDB8fHwxNzk2MDY1MjUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Brecht Corbeel on Unsplash",
+      "image": "https://images.unsplash.com/photo-1622957041662-3e252cf3bb27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NHx8U3RvY2tzJTIwUmlzZSUyMExhd21ha2VycyUyMFByZXBhcmUlMjBHcmlsbCUyME52aWRpYXxlbnwxfDB8fHwxNzk2MDY3NDk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Sumeet Singh on Unsplash",
       "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@brechtcorbeel?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Brecht Corbeel</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@rolcye?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Sumeet Singh</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 12,
@@ -212,10 +212,10 @@
       "sectors_affected": [],
       "category": "Crypto",
       "image_keywords": "bitcoin cryptocurrency blockchain digital assets",
-      "image": "https://images.unsplash.com/photo-1626162953675-544bf5a61ca6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjR8fGJpdGNvaW4lMjBjcnlwdG9jdXJyZW5jeSUyMGJsb2NrY2hhaW4lMjBkaWdpdGFsJTIwYXNzZXRzfGVufDF8MHx8fDE3OTYwMDM3NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by DrawKit Illustrations on Unsplash",
+      "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTd8fGJpdGNvaW4lMjBjcnlwdG9jdXJyZW5jeSUyMGJsb2NrY2hhaW4lMjBkaWdpdGFsJTIwYXNzZXRzfGVufDF8MHx8fDE3OTYwNjc0OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Kanchanara on Unsplash",
       "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@drawkit?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">DrawKit Illustrations</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@kanchanara?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kanchanara</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 13,
@@ -230,10 +230,10 @@
       "sectors_affected": [],
       "category": "Crypto",
       "image_keywords": "bitcoin cryptocurrency blockchain digital assets",
-      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NHx8Yml0Y29pbiUyMGNyeXB0b2N1cnJlbmN5JTIwYmxvY2tjaGFpbiUyMGRpZ2l0YWwlMjBhc3NldHN8ZW58MXwwfHx8MTc5NjAwMzc1NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by André François McKenzie on Unsplash",
+      "image": "https://images.unsplash.com/photo-1621501011941-c8ee93618c9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTF8fGJpdGNvaW4lMjBjcnlwdG9jdXJyZW5jeSUyMGJsb2NrY2hhaW4lMjBkaWdpdGFsJTIwYXNzZXRzfGVufDF8MHx8fDE3OTYwNjc0OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Kanchanara on Unsplash",
       "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@silverhousehd?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">André François McKenzie</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@kanchanara?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kanchanara</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 14,
@@ -248,7 +248,7 @@
       "sectors_affected": [],
       "category": "Crypto",
       "image_keywords": "bitcoin cryptocurrency blockchain digital assets",
-      "image": "https://images.unsplash.com/photo-1640826514546-7d2eab70a4e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTN8fGJpdGNvaW4lMjBjcnlwdG9jdXJyZW5jeSUyMGJsb2NrY2hhaW4lMjBkaWdpdGFsJTIwYXNzZXRzfGVufDF8MHx8fDE3OTYwMDM3NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image": "https://images.unsplash.com/photo-1640161704729-cbe966a08476?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8M3x8Yml0Y29pbiUyMGNyeXB0b2N1cnJlbmN5JTIwYmxvY2tjaGFpbiUyMGRpZ2l0YWwlMjBhc3NldHN8ZW58MXwwfHx8MTc5NjA2NzQ5NHww&ixlib=rb-4.1.0&q=80&w=1080",
       "image_credit": "Photo by Traxer on Unsplash",
       "summary_method": "Publisher snippet (AI unavailable)",
       "image_credit_html": "<a href=\"https://unsplash.com/@traxer?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Traxer</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
@@ -266,16 +266,16 @@
       "sectors_affected": [],
       "category": "Business",
       "image_keywords": "global business corporate companies",
-      "image": "https://images.unsplash.com/photo-1783542784656-834b97b3954a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjh8fGdsb2JhbCUyMGJ1c2luZXNzJTIwY29ycG9yYXRlJTIwY29tcGFuaWVzfGVufDF8MHx8fDE3OTYwNjY5ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Paul Lichtblau on Unsplash",
+      "image": "https://images.unsplash.com/photo-1785868371777-67f413573241?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTd8fGdsb2JhbCUyMGJ1c2luZXNzJTIwY29ycG9yYXRlJTIwY29tcGFuaWVzfGVufDF8MHx8fDE3OTYwNjc0OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Evgeny Karpov on Unsplash",
       "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@laup?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Paul Lichtblau</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@evgeny_karp97?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Evgeny Karpov</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     }
   ],
   "ai_provider": "fallback",
   "date": "2026-12-01",
-  "generated_at_utc": "2026-11-30T19:29:42.063105+00:00",
-  "generated_at_local": "2026-12-01 00:59:42 +0530",
+  "generated_at_utc": "2026-11-30T19:38:01.195990+00:00",
+  "generated_at_local": "2026-12-01 01:08:01 +0530",
   "article_count_collected": 17,
   "feed_status": [
     {
