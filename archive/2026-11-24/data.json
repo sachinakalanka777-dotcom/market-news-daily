@@ -1,0 +1,376 @@
+{
+  "market_overview": "Global equity markets experienced volatility with tech stocks pulling back amid tariff concerns, while Nvidia's rally lifted the Nasdaq. Commodities saw mixed moves: gold slumped, gas surged, and oil remained choppy, reflecting inflation and geopolitical pressures.",
+  "stories": [
+    {
+      "rank": 1,
+      "article_id": "a3",
+      "headline": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
+      "summary": "Fed official John Williams said higher rates are likely needed over time to bring inflation closer to the 2% target. The statement signals continued tightening, which could weigh on equity valuations. Investors are watching for further rate hikes.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
+      "published_time": "2026-11-24T08:03:26+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Higher rates may weigh on equity valuations and bond yields.",
+      "sectors_affected": [
+        "Finance",
+        "Technology",
+        "Consumer Discretionary"
+      ],
+      "category": "Federal Reserve",
+      "image_keywords": "['Fed building', 'rate chart']",
+      "image": "https://images.unsplash.com/photo-1751367674378-41a5840d73af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MTN8fEZlZCUyMGJ1aWxkaW5nJTIwcmF0ZSUyMGNoYXJ0fGVufDF8MHx8fDE3OTU1NDQ4Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Koon Chakhatrakan on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@koonspace?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Koon Chakhatrakan</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a1",
+      "headline": "Nasdaq 100 Tumbles as Nvidia Euphoria Fades, New Tariffs Floated",
+      "summary": "The Nasdaq 100 fell sharply as tech stocks lost momentum amid renewed tariff worries. Nvidia's decline contributed to the broader selloff. Tariff concerns dampened investor sentiment.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-24/us-tech-stocks-poised-to-slide-as-ai-caution-returns-after-rally",
+      "published_time": "2026-11-24T04:15:27+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Tariff concerns dampen tech sector, pulling Nasdaq lower.",
+      "sectors_affected": [
+        "Technology",
+        "Consumer Discretionary"
+      ],
+      "category": "Markets",
+      "image_keywords": "['Nasdaq chart', 'tech stocks']",
+      "image": "https://images.unsplash.com/photo-1594277427579-48d09e82cef0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MXx8TmFzZGFxJTIwY2hhcnQlMjB0ZWNoJTIwc3RvY2tzfGVufDF8MHx8fDE3OTU1NDQ4Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Nicol on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@nicoljiang?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Nicol</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
+      "article_id": "a6",
+      "headline": "Nvidia value climbs by almost $1tn and tech stocks rally after Jensen Huang returns",
+      "summary": "Nvidia shares surged, lifting the Nasdaq by 6.5%. The rally boosted the tech-heavy index and reinforced optimism about AI-driven growth. The surge reflects renewed confidence in Nvidia's leadership.",
+      "source_name": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss",
+      "published_time": "2026-11-23T15:53:42+00:00",
+      "impact_type": "Bullish",
+      "market_impact": "Nvidia's surge lifts Nasdaq, boosting tech sector.",
+      "sectors_affected": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "category": "Technology",
+      "image_keywords": "['Nvidia logo', 'semiconductor chip']",
+      "image": "https://images.unsplash.com/photo-1752179634046-5159d1b13f6f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MTZ8fE52aWRpYSUyMGxvZ28lMjBzZW1pY29uZHVjdG9yJTIwY2hpcHxlbnwxfDB8fHwxNzk1NTQ0ODI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Lilian Do Khac on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@nailil?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Lilian Do Khac</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 4,
+      "article_id": "a2",
+      "headline": "Anthropic sinks 8%, falling below $83 IPO price, but analysts are still largely positive",
+      "summary": "Anthropic's stock fell 8% since its Nasdaq debut, trading below its $83 IPO price. Despite the decline, analysts remain positive about the company's prospects. The dip may dampen enthusiasm for AI IPOs.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html",
+      "published_time": "2026-11-24T12:00:26+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Anthropic's share price drop may dampen enthusiasm for AI IPOs.",
+      "sectors_affected": [
+        "Technology",
+        "AI"
+      ],
+      "category": "IPO",
+      "image_keywords": "['IPO stock', 'AI']",
+      "image": "https://images.unsplash.com/photo-1770169272345-9636d5ef2681?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MTF8fElQTyUyMHN0b2NrJTIwQUl8ZW58MXwwfHx8MTc5NTU0NDgzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Zach M on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@zachmmalin?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Zach M</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 5,
+      "article_id": "a4",
+      "headline": "Bitcoin cuts gains sparked by AI trade rally on Wall Street, remains above $61,000",
+      "summary": "Bitcoin's gains were trimmed after an AI trade rally, but the cryptocurrency stayed above $61,000. The pullback reflects market uncertainty amid rate and regulatory concerns. Bitcoin remains volatile.",
+      "source_name": "Investing.com Crypto",
+      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebounds-above-61000-after-liquidationdriven-selloff-5044501",
+      "published_time": "2026-11-23T17:42:26+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Bitcoin's pullback reflects market uncertainty amid rate and regulatory concerns.",
+      "sectors_affected": [
+        "Crypto"
+      ],
+      "category": "Crypto",
+      "image_keywords": "['Bitcoin symbol', 'digital currency']",
+      "image": "https://images.unsplash.com/photo-1519162584292-56dfc9eb5db4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MTB8fEJpdGNvaW4lMjBzeW1ib2wlMjBkaWdpdGFsJTIwY3VycmVuY3l8ZW58MXwwfHx8MTc5NTU0NDgzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Thought Catalog on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@thoughtcatalog?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Thought Catalog</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 6,
+      "article_id": "a0",
+      "headline": "Gold Slumps as Investors Weigh Fed Outlook, Stocks Selloff",
+      "summary": "Gold fell, erasing most of Monday’s rebound as tariff plans weighed equities and investors considered further rate hikes. The decline signals reduced safe-haven demand amid rate expectations. Gold's slump reflects market volatility.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-24/gold-holds-gain-after-nvidia-s-rehiring-of-huang-sparks-rally",
+      "published_time": "2026-11-23T18:36:57+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Gold's decline signals reduced safe-haven demand amid rate hike expectations.",
+      "sectors_affected": [
+        "Commodities",
+        "Finance"
+      ],
+      "category": "Commodities",
+      "image_keywords": "['gold bars', 'market chart']",
+      "image": "https://images.unsplash.com/photo-1718752773274-4baba3906300?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MTV8fGdvbGQlMjBiYXJzJTIwbWFya2V0JTIwY2hhcnR8ZW58MXwwfHx8MTc5NTU0NDIyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Scottsdale Mint on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@scottsdalemint?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Scottsdale Mint</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 7,
+      "article_id": "a8",
+      "headline": "European Gas Surges as Cold Snap Threatens Tight Winter Supplies",
+      "summary": "European natural gas prices jumped due to a colder weather outlook and export disruptions linked to the US-Iran war. The surge raises concerns about winter supply tightness. Energy markets are reacting to geopolitical tensions.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/videos/2026-11-24/european-gas-surges-as-cold-snap-threatens-supplies-video",
+      "published_time": "2026-11-24T11:21:41+00:00",
+      "impact_type": "Bullish",
+      "market_impact": "Higher gas prices may pressure European energy markets and inflation.",
+      "sectors_affected": [
+        "Energy",
+        "Utilities"
+      ],
+      "category": "Geopolitics",
+      "image_keywords": "['gas pipeline', 'cold weather']",
+      "image": "https://images.unsplash.com/photo-1779612880786-7c678943135e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MjN8fGdhcyUyMHBpcGVsaW5lJTIwY29sZCUyMHdlYXRoZXJ8ZW58MXwwfHx8MTc5NTU0NDgzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Heng Chiu on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@chiuchuuu?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Heng Chiu</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 8,
+      "article_id": "a13",
+      "headline": "Oil prices choppy amid improving supplies, Mideast disruption fears",
+      "summary": "Oil prices remained choppy as supply improvements offset fears of Middle East disruptions. The volatility reflects a balance between supply and geopolitical risk. Traders remain cautious.",
+      "source_name": "Investing.com Commodities",
+      "source_url": "https://www.investing.com/news/commodities-news/oil-prices-steady-after-logging-deep-losses-on-supply-glut-fears-5046712",
+      "published_time": "2026-11-24T07:55:45+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Oil price volatility reflects supply improvements offset by geopolitical risks.",
+      "sectors_affected": [
+        "Energy",
+        "Oil & Gas"
+      ],
+      "category": "Commodities",
+      "image_keywords": "['oil barrel', 'world map']",
+      "image": "https://images.unsplash.com/photo-1570106413982-7f2897b8d0c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8OHx8b2lsJTIwYmFycmVsJTIwd29ybGQlMjBtYXB8ZW58MXwwfHx8MTc5NTU0NDgzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Marjan Blan on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@marjan_blan?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Marjan Blan</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 9,
+      "article_id": "a14",
+      "headline": "UBS sees USD/JPY at 158 through 2027 on rate differentials",
+      "summary": "UBS forecasts USD/JPY at 158 through 2027, citing rate differentials. The outlook may influence currency trading strategies. The forecast reflects expectations of continued rate divergence.",
+      "source_name": "Investing.com Forex",
+      "source_url": "https://www.investing.com/news/forex-news/ubs-sees-usdjpy-at-158-through-2027-on-rate-differentials-93CH-5047434",
+      "published_time": "2026-11-24T04:14:12+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Long-term USD/JPY outlook may influence currency trading strategies.",
+      "sectors_affected": [
+        "Finance",
+        "Forex"
+      ],
+      "category": "Forex",
+      "image_keywords": "['currency chart', 'yen']",
+      "image": "https://images.unsplash.com/photo-1711991833793-6ae213828619?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8NHx8Y3VycmVuY3klMjBjaGFydCUyMHllbnxlbnwxfDB8fHwxNzk1NTQ0ODM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Paris Bilal on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@parisbilal?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Paris Bilal</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 10,
+      "article_id": "a16",
+      "headline": "Bank of Canada Warns of Oil Passthrough, Sticky Inflation",
+      "summary": "Bank of Canada head warned that higher oil costs will be passed to consumers as the economy holds up better than expected. The comment signals concern over persistent inflation. It may affect Canadian economic outlook.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-24/bank-of-canada-chief-warns-of-oil-passthrough-sticky-inflation",
+      "published_time": "2026-11-24T11:55:00+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Higher oil costs could sustain inflation, affecting Canadian economic outlook.",
+      "sectors_affected": [
+        "Energy",
+        "Finance"
+      ],
+      "category": "Economy",
+      "image_keywords": "['Canadian flag', 'oil barrel']",
+      "image": "https://images.unsplash.com/photo-1586036308218-5ed6553c98b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MjR8fGdsb2JhbCUyMGVjb25vbXklMjBlY29ub21pYyUyMGRhdGElMjBidXNpbmVzc3xlbnwxfDB8fHwxNzk1NTQ0ODQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Nick Romanov on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@nick_r?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Nick Romanov</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 11,
+      "article_id": "a17",
+      "headline": "Consumer confidence shoots up after Democrats' midterm victories — though inflation worries persist",
+      "summary": "Consumer confidence rose to 103.3 after midterm elections, indicating improved sentiment. Inflation concerns remain, but confidence gains may support retail sectors. The data suggests a mixed outlook.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html",
+      "published_time": "2026-11-24T10:36:07+00:00",
+      "impact_type": "Bullish",
+      "market_impact": "Rising consumer confidence may support retail and consumer discretionary sectors.",
+      "sectors_affected": [
+        "Consumer Discretionary",
+        "Retail"
+      ],
+      "category": "Economy",
+      "image_keywords": "['poll survey', 'confidence']",
+      "image": "https://images.unsplash.com/photo-1587116987844-bd3d2f866f16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8OHx8cG9sbCUyMHN1cnZleSUyMGNvbmZpZGVuY2V8ZW58MXwwfHx8MTc5NTU0NDg0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by iMattSmart on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@imattsmart?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">iMattSmart</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 12,
+      "article_id": "a18",
+      "headline": "Commercial real estate activity falls 14% in October, as interest rates rise",
+      "summary": "Commercial real estate activity dropped 14% in October, reflecting the impact of higher interest rates. The decline signals tightening market conditions. The trend may affect real estate and finance sectors.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/24/commercial-real-estate-activity-falls-14percent-in-october.html",
+      "published_time": "2026-11-24T09:35:14+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Decline in CRE activity signals tightening market amid higher rates.",
+      "sectors_affected": [
+        "Real Estate",
+        "Finance"
+      ],
+      "category": "Economy",
+      "image_keywords": "['office building', 'decline graph']",
+      "image": "https://images.unsplash.com/photo-1675356301573-9fb989cc82a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MjJ8fG9mZmljZSUyMGJ1aWxkaW5nJTIwZGVjbGluZSUyMGdyYXBofGVufDF8MHx8fDE3OTU1NDQ4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Aaron Boucicault on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@nwiths?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Aaron Boucicault</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 13,
+      "article_id": "a20",
+      "headline": "Global yields fall as safe-haven bid meets looming U.S. PCE test",
+      "summary": "Global yields fell as investors sought safe-haven assets ahead of the U.S. PCE data. The decline supports bond prices and may ease borrowing costs. The move reflects market uncertainty.",
+      "source_name": "Investing.com Forex",
+      "source_url": "https://www.investing.com/news/forex-news/global-yields-fall-as-safehaven-bid-meets-looming-us-pce-test-5047210",
+      "published_time": "2026-11-24T07:30:01+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Yield decline supports bond prices ahead of PCE data.",
+      "sectors_affected": [
+        "Finance",
+        "Bonds"
+      ],
+      "category": "Economy",
+      "image_keywords": "['bond chart', 'yield curve']",
+      "image": "https://images.unsplash.com/photo-1754304342349-ac409efb67c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8NXx8Ym9uZCUyMGNoYXJ0JTIweWllbGQlMjBjdXJ2ZXxlbnwxfDB8fHwxNzk1NTQ0ODQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Bozhin Karaivanov on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@bkaraivanov?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Bozhin Karaivanov</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 14,
+      "article_id": "a21",
+      "headline": "Treasuries Advance as Stocks Fall, Reviving Haven Demand",
+      "summary": "Treasuries rose as stocks fell, indicating renewed safe-haven demand. The move suggests investors remain uneasy about technology-driven growth. Treasury gains support bond market.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-24/treasuries-advance-as-cheaper-oil-alleviates-inflation-concerns",
+      "published_time": "2026-11-23T23:12:33+00:00",
+      "impact_type": "Bullish",
+      "market_impact": "Treasury gains reflect renewed safe-haven demand amid equity selloff.",
+      "sectors_affected": [
+        "Finance",
+        "Bonds"
+      ],
+      "category": "Markets",
+      "image_keywords": "['treasury bond', 'market chart']",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MXx8dHJlYXN1cnklMjBib25kJTIwbWFya2V0JTIwY2hhcnR8ZW58MXwwfHx8MTc5NTU0NDg0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Maxim Hopman on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@nampoh?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Maxim Hopman</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "rank": 15,
+      "article_id": "a10",
+      "headline": "Bitcoin retreats to $60k amid rate, regulatory jitters",
+      "summary": "Bitcoin fell to $60k as rate and regulatory concerns weighed on sentiment. The retreat underscores the cryptocurrency's sensitivity to macro factors. Investors remain cautious.",
+      "source_name": "Investing.com Crypto",
+      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-around-60k-amid-little-relief-from-rate-regulatory-jitters-5047126",
+      "published_time": "2026-11-24T09:26:38+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Bitcoin's pullback underscores sensitivity to rate and regulatory news.",
+      "sectors_affected": [
+        "Crypto"
+      ],
+      "category": "Crypto",
+      "image_keywords": "['bitcoin symbol', 'downward trend']",
+      "image": "https://images.unsplash.com/photo-1669060534046-6271062c85b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MzB8fGJpdGNvaW4lMjBzeW1ib2wlMjBkb3dud2FyZCUyMHRyZW5kfGVufDF8MHx8fDE3OTU1NDQ4NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Shubham Dhage on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@shubhudi?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Shubham Dhage</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    }
+  ],
+  "ai_provider": "Groq",
+  "date": "2026-11-24",
+  "generated_at_utc": "2026-11-24T18:26:26.415599+00:00",
+  "generated_at_local": "2026-11-24 23:56:26 +0530",
+  "article_count_collected": 23,
+  "feed_status": [
+    {
+      "source": "BBC Business",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "CNBC Top News",
+      "status": "ok",
+      "items": 5
+    },
+    {
+      "source": "Federal Reserve",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "SEC Press Releases",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "MarketWatch Top Stories",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "Bloomberg Markets",
+      "status": "ok",
+      "items": 7
+    },
+    {
+      "source": "Investing.com Markets",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "Investing.com Crypto",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "Investing.com Forex",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "Investing.com Commodities",
+      "status": "ok",
+      "items": 3
+    }
+  ]
+}

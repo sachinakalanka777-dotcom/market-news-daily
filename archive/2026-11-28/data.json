@@ -1,0 +1,105 @@
+{
+  "market_overview": "U.S. equities saw a rally with the Dow up nearly 600 points, while the S&P 500 entered a correction. Global markets are reacting to a mix of regulatory moves, commodity price shifts, and currency strength.",
+  "stories": [
+    {
+      "rank": 1,
+      "article_id": "a1",
+      "headline": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
+      "summary": "Dangote Refinery’s IPO could value the company at about $47 billion, making it Africa’s biggest stock market listing. The listing is expected to attract significant investor interest across emerging markets.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
+      "published_time": "2026-11-28T00:30:01+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The IPO may boost investor sentiment in emerging‑market equities, though its long‑term effect remains to be seen.",
+      "sectors_affected": [
+        "Energy",
+        "Oil & Gas",
+        "Refining"
+      ],
+      "category": "IPO",
+      "image_keywords": "['refinery', 'IPO', 'Africa']",
+      "image": "https://images.unsplash.com/photo-1604212561903-5ca7f041c58b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8NHx8cmVmaW5lcnklMjBJUE8lMjBBZnJpY2F8ZW58MXwwfHx8MTc5NTg4NjA1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Tope. A Asokere on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@topeasokere?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Tope. A Asokere</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a0",
+      "headline": "India’s SEBI Weighs Exchange Platform for Pre‑IPO Shares",
+      "summary": "India’s markets regulator is evaluating a specialized trading platform to curb grey‑market trading of pre‑IPO shares. The move aims to increase transparency and protect investors ahead of upcoming listings.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
+      "published_time": "2026-11-28T06:26:38+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Regulatory changes could affect pre‑IPO trading volumes and investor confidence in India’s capital markets.",
+      "sectors_affected": [
+        "Financial Services",
+        "Regulation"
+      ],
+      "category": "Regulation",
+      "image_keywords": "['regulation', 'India', 'securities']",
+      "image": "https://images.unsplash.com/photo-1748335354035-1c0462335fce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8Mnx8cmVndWxhdGlvbiUyMEluZGlhJTIwc2VjdXJpdGllc3xlbnwxfDB8fHwxNzk1ODg2MDUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Zoshua Colah on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@zoshuacolah?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Zoshua Colah</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    }
+  ],
+  "ai_provider": "Groq",
+  "date": "2026-11-28",
+  "generated_at_utc": "2026-11-28T17:09:39.743803+00:00",
+  "generated_at_local": "2026-11-28 22:39:39 +0530",
+  "article_count_collected": 20,
+  "feed_status": [
+    {
+      "source": "BBC Business",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "CNBC Top News",
+      "status": "ok",
+      "items": 7
+    },
+    {
+      "source": "Federal Reserve",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "SEC Press Releases",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "MarketWatch Top Stories",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "Bloomberg Markets",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "Investing.com Markets",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "Investing.com Crypto",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "Investing.com Forex",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "Investing.com Commodities",
+      "status": "ok",
+      "items": 0
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "market_overview": "Global equity markets showed signs of stabilization following recent swings in technology shares and resilient economic indicators. Meanwhile, commodities faced pressure as gold hovered near multi-month lows amid lingering interest rate considerations.",
+  "stories": [
+    {
+      "rank": 1,
+      "article_id": "a1",
+      "headline": "Trump Calls for Investigation Into Significant Upward GDP Revision",
+      "summary": "President Donald Trump requested an immediate investigation into the latest third-quarter gross domestic product revision, characterizing the adjustment as a historic mistake. The economic data had received a massive upward revision prior to the remarks.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
+      "published_time": "2026-11-26T12:27:32+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Heightened scrutiny of official economic reporting could introduce uncertainty into policy and market sentiment.",
+      "sectors_affected": [
+        "Public Policy",
+        "Broad Market"
+      ],
+      "category": "Economy",
+      "image_keywords": "['economic chart', 'capitol building']",
+      "image": "https://images.unsplash.com/photo-1703467723900-171998366fc7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MjB8fFRydW1wJTIwQ2FsbHMlMjBJbnZlc3RpZ2F0aW9uJTIwSW50byUyMFNpZ25pZmljYW50JTIwVXB3YXJkfGVufDF8MHx8fDE3OTU3MTcyOTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Jon Tyson on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@jontyson?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jon Tyson</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a2",
+      "headline": "Gold Trades Near 15-Month Low Amid Rate Expectations and Equity Rebound",
+      "summary": "Gold prices hovered near their lowest point in roughly 15 months on Thursday. Investors continued to assess the potential for further Federal Reserve interest rate hikes while broader markets experienced a relief rally.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-26/gold-edges-lower-as-us-inflation-data-fuels-bets-for-rate-hikes",
+      "published_time": "2026-11-25T18:48:09+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Sustained interest rate expectations may continue to restrain upside momentum in precious metals.",
+      "sectors_affected": [
+        "Metals & Mining",
+        "Precious Metals"
+      ],
+      "category": "Commodities",
+      "image_keywords": "['gold bars', 'trading desk']",
+      "image": "https://images.unsplash.com/photo-1559058922-5d29e1f00075?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8N3x8Z29sZCUyMGJhcnMlMjB0cmFkaW5nJTIwZGVza3xlbnwxfDB8fHwxNzk1NzE3Mjk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Nick Fewings on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@jannerboy62?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Nick Fewings</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
+      "article_id": "a8",
+      "headline": "Altria and Japan Tobacco Evaluate Potential Acquisition of Imperial Brands",
+      "summary": "Altria Group and Japan Tobacco are currently exploring a potential takeover of British tobacco firm Imperial Brands. The prospective deal comes as companies seek consolidation within a contracting traditional cigarette sector.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-26/altria-studies-deal-for-cigarette-maker-imperial-brands",
+      "published_time": "2026-11-26T07:38:53+00:00",
+      "impact_type": "Bullish",
+      "market_impact": "A formal bid could drive consolidation activity and valuation adjustments across the tobacco industry.",
+      "sectors_affected": [
+        "Consumer Goods",
+        "Tobacco"
+      ],
+      "category": "Merger",
+      "image_keywords": "['corporate acquisition', 'business handshake']",
+      "image": "https://images.unsplash.com/photo-1636365347735-e6df80aaa51c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8Mjh8fGNvcnBvcmF0ZSUyMGFjcXVpc2l0aW9uJTIwYnVzaW5lc3MlMjBoYW5kc2hha2V8ZW58MXwwfHx8MTc5NTcxNzMwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Mohammad h Afshari on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@afshariam82?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Mohammad h Afshari</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 4,
+      "article_id": "a0",
+      "headline": "Anthropic Shares Drop Below IPO Price, Weighing on Broader AI Sentiment",
+      "summary": "Shares of artificial intelligence company Anthropic have declined below their initial public offering price. The underperformance has created an overhang on other technology firms tied to the artificial intelligence trade.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/investingclub/2026/11/25/anthropics-stock-has-been-a-clunker-post-ipo-why-that-matters-for-the-ai-trade.html",
+      "published_time": "2026-11-25T10:35:25+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Subdued post-IPO trading may temper broader investor appetite for newly listed artificial intelligence offerings.",
+      "sectors_affected": [
+        "Technology",
+        "Software"
+      ],
+      "category": "IPO",
+      "image_keywords": "['stock chart', 'artificial intelligence']",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8M3x8c3RvY2slMjBjaGFydCUyMGFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2V8ZW58MXwwfHx8MTc5NTcxNzMwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Maxim Hopman on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@nampoh?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Maxim Hopman</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 5,
+      "article_id": "a18",
+      "headline": "Pablo Hernández de Cos Set to Succeed Christine Lagarde at ECB",
+      "summary": "Spain's Pablo Hernández de Cos has secured the necessary support to take over leadership of the European Central Bank next year. He will succeed Christine Lagarde and lead the central bank through a challenging climate marked by political uncertainty and choppy economic growth.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
+      "published_time": "2026-11-26T09:58:26+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The leadership change may influence long-term monetary policy expectations across the euro area.",
+      "sectors_affected": [
+        "Banking",
+        "Financial Services"
+      ],
+      "category": "Banking",
+      "image_keywords": "['central bank', 'frankfurt skyline']",
+      "image": "https://images.unsplash.com/photo-1591007306152-f36ce0419215?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MjF8fGNlbnRyYWwlMjBiYW5rJTIwZnJhbmtmdXJ0JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk1NzE3MzAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Clemens van Lay on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@clemensvanlay?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Clemens van Lay</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 6,
+      "article_id": "a7",
+      "headline": "Wall Street Futures Advance Following Rebound in U.S. Equities",
+      "summary": "U.S. stock index futures pointed toward gains for the Black Friday session as global bourses reacted positively to signs of economic resilience. The bounce came after a late-week recovery in the S&P 500 helped stabilize sentiment after earlier declines in technology shares.",
+      "source_name": "MarketWatch Top Stories",
+      "source_url": "https://www.marketwatch.com/story/futures-point-to-black-friday-gains-for-wall-street-as-global-markets-welcome-u-s-resilience-ad6bcef2?mod=mw_rss_topstories",
+      "published_time": "2026-11-26T08:11:00+00:00",
+      "impact_type": "Bullish",
+      "market_impact": "A sustained rebound could help restore short-term confidence across benchmark equity indices.",
+      "sectors_affected": [
+        "Financials",
+        "Broad Market"
+      ],
+      "category": "Markets",
+      "image_keywords": "['stock exchange', 'wall street']",
+      "image": "https://images.unsplash.com/photo-1518186233392-c232efbf2373?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MjV8fHN0b2NrJTIwZXhjaGFuZ2UlMjB3YWxsJTIwc3RyZWV0fGVufDF8MHx8fDE3OTU3MTczMDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Chris Liverani on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@chrisliverani?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Chris Liverani</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 7,
+      "article_id": "a6",
+      "headline": "Bitcoin Rebounds to $60,900 Despite Lingering Regulatory and Rate Concerns",
+      "summary": "Bitcoin rebounded to reach the $60,900 mark during recent trading. However, market participants continue to navigate ongoing concerns surrounding interest rate paths and digital asset regulation.",
+      "source_name": "Investing.com Crypto",
+      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-recovers-to-605k-but-rates-regulatory-fears-persist-5052101",
+      "published_time": "2026-11-26T08:52:31+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Persistent regulatory and monetary headwinds could limit upward follow-through in major digital assets.",
+      "sectors_affected": [
+        "Cryptocurrency",
+        "Digital Assets"
+      ],
+      "category": "Crypto",
+      "image_keywords": "['bitcoin coin', 'digital finance']",
+      "image": "https://images.unsplash.com/photo-1641580559176-d4b2b44863b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MzB8fGJpdGNvaW4lMjBjb2luJTIwZGlnaXRhbCUyMGZpbmFuY2V8ZW58MXwwfHx8MTc5NTcxNzMwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Michael Förtsch on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@michael_f?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Michael Förtsch</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 8,
+      "article_id": "a4",
+      "headline": "Banks Prepare €550 Million Debt Financing for KKR's Logoplaste Buyout",
+      "summary": "Financial institutions have assembled approximately €550 million in loans to finance KKR & Co.'s buyout of Logoplaste. The leveraged loan package is intended to support the private equity firm's acquisition of the packaging manufacturer.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-26/kkr-banks-line-up-550-million-of-debt-to-back-logoplaste-buyout",
+      "published_time": "2026-11-26T12:17:30+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The syndicated debt package may signal continued liquidity support for large European private equity transactions.",
+      "sectors_affected": [
+        "Private Equity",
+        "Investment Banking",
+        "Packaging"
+      ],
+      "category": "Business",
+      "image_keywords": "['bank building', 'loan documents']",
+      "image": "https://images.unsplash.com/photo-1725726009991-ae536f6fb8be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MTR8fGJhbmslMjBidWlsZGluZyUyMGxvYW4lMjBkb2N1bWVudHN8ZW58MXwwfHx8MTc5NTcxNzMwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Annie Spratt on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@anniespratt?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Annie Spratt</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 9,
+      "article_id": "a17",
+      "headline": "BCA Forecasts Potential EUR/USD Climb to 1.12 Ahead of Drop to 1.05",
+      "summary": "Research firm BCA projected that the EUR/USD currency pair could experience a short-term advance toward the 1.12 level. The firm anticipates this potential rise would precede a subsequent retreat toward 1.05.",
+      "source_name": "Investing.com Forex",
+      "source_url": "https://www.investing.com/news/forex-news/eurusd-may-rally-to-112-before-falling-to-105-bca-says-93CH-5050407",
+      "published_time": "2026-11-25T06:09:24+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Projected currency volatility could impact cross-border corporate earnings and foreign exchange hedging strategies.",
+      "sectors_affected": [
+        "Foreign Exchange",
+        "International Trade"
+      ],
+      "category": "Forex",
+      "image_keywords": "['currency exchange', 'euro dollar']",
+      "image": "https://images.unsplash.com/photo-1637497578001-63efa6b0acb2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8Mjh8fGN1cnJlbmN5JTIwZXhjaGFuZ2UlMjBldXJvJTIwZG9sbGFyfGVufDF8MHx8fDE3OTU3MTczMDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Nedret Binici on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@nedret00?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Nedret Binici</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 10,
+      "article_id": "a19",
+      "headline": "JLL Report Points to 9.7% Increase in Holiday Consumer Spending",
+      "summary": "The 2026 Holiday Retail Report from JLL indicates that holiday retail spending has risen by 9.7% compared to the prior year. The findings highlight that consumers are directing an increasing share of their seasonal budgets toward experiences.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/videos/2026-11-26/what-jll-sees-this-holiday-season-video",
+      "published_time": "2026-11-26T09:55:16+00:00",
+      "impact_type": "Bullish",
+      "market_impact": "Resilient holiday spending trends could support earnings outlooks for consumer-facing businesses.",
+      "sectors_affected": [
+        "Retail",
+        "Consumer Discretionary"
+      ],
+      "category": "Economy",
+      "image_keywords": "['shopping mall', 'retail store']",
+      "image": "https://images.unsplash.com/photo-1758520387873-eb3a83a5f665?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8OXx8c2hvcHBpbmclMjBtYWxsJTIwcmV0YWlsJTIwc3RvcmV8ZW58MXwwfHx8MTc5NTcxNzMwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Vitaly Gariev on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@silverkblack?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Vitaly Gariev</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 11,
+      "article_id": "a14",
+      "headline": "SEC Advisory Committee Schedules Meeting on Tokenized Securities",
+      "summary": "The Securities and Exchange Commission's Investor Advisory Committee announced a virtual public meeting scheduled for December 3. The session will focus on discussions regarding the trading of tokenized securities.",
+      "source_name": "SEC Press Releases",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
+      "published_time": "2026-11-25T08:40:24+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Regulatory discussions may provide greater clarity on the oversight framework for digital and tokenized assets.",
+      "sectors_affected": [
+        "Financial Services",
+        "Capital Markets"
+      ],
+      "category": "Regulation",
+      "image_keywords": "['regulatory seal', 'meeting screen']",
+      "image": "https://images.unsplash.com/photo-1758691736483-5f600b509962?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MTZ8fHJlZ3VsYXRvcnklMjBzZWFsJTIwbWVldGluZyUyMHNjcmVlbnxlbnwxfDB8fHwxNzk1NzE3MzEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Vitaly Gariev on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@silverkblack?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Vitaly Gariev</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    }
+  ],
+  "ai_provider": "Gemini",
+  "date": "2026-11-26",
+  "generated_at_utc": "2026-11-26T18:13:54.020384+00:00",
+  "generated_at_local": "2026-11-26 23:43:54 +0530",
+  "article_count_collected": 26,
+  "feed_status": [
+    {
+      "source": "BBC Business",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "CNBC Top News",
+      "status": "ok",
+      "items": 6
+    },
+    {
+      "source": "Federal Reserve",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "SEC Press Releases",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "MarketWatch Top Stories",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "Bloomberg Markets",
+      "status": "ok",
+      "items": 7
+    },
+    {
+      "source": "Investing.com Markets",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "Investing.com Crypto",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "Investing.com Forex",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "source": "Investing.com Commodities",
+      "status": "ok",
+      "items": 0
+    }
+  ]
+}
