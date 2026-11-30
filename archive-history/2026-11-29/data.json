@@ -1,0 +1,191 @@
+{
+  "market_overview": "Global equity markets are consolidating after a volatile week, with major indices showing mixed performance. Bitcoin and other cryptocurrencies remain near $59k, reflecting ongoing uncertainty in digital asset markets.",
+  "stories": [
+    {
+      "rank": 1,
+      "article_id": "a0",
+      "headline": "Binance Widens Stock Trading in Push Into Traditional Finance",
+      "summary": "Binance will offer trading in Hong Kong-listed equities and exchange-traded funds, expanding its presence in traditional finance. The move deepens the world’s largest cryptocurrency exchange’s reach into conventional markets.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
+      "published_time": "2026-11-28T22:40:17+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The expansion may broaden Binance’s revenue streams, but its effect on overall market sentiment remains uncertain.",
+      "sectors_affected": [
+        "Crypto",
+        "Financial Services",
+        "Equities"
+      ],
+      "category": "Crypto",
+      "image_keywords": "['Binance', 'Hong Kong', 'trading']",
+      "image": "https://images.unsplash.com/photo-1629788962818-3b5127bc6a5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MTB8fEJpbmFuY2UlMjBXaWRlbnMlMjBTdG9jayUyMFRyYWRpbmclMjBQdXNoJTIwSW50b3xlbnwxfDB8fHwxNzk1OTcwOTc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Kanchanara on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@kanchanara?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kanchanara</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a1",
+      "headline": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
+      "summary": "Dangote Refinery plans an IPO that could value the company at about $47 billion, expected to be Africa’s biggest stock market listing. The offering signals significant capital inflow into the continent’s energy sector.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
+      "published_time": "2026-11-28T00:30:01+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The IPO could boost investor confidence in African markets, though its broader impact on global equities is limited.",
+      "sectors_affected": [
+        "Oil & Gas",
+        "Energy",
+        "African Markets"
+      ],
+      "category": "IPO",
+      "image_keywords": "['refinery', 'IPO', 'Africa']",
+      "image": "https://images.unsplash.com/photo-1789158570741-08dc6b16772b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MTR8fHJlZmluZXJ5JTIwSVBPJTIwQWZyaWNhfGVufDF8MHx8fDE3OTU4ODYwNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by William Veitch on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@willv78?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">William Veitch</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
+      "article_id": "a2",
+      "headline": "4 big things we're watching in the stock market in the week ahead",
+      "summary": "Market analysts highlight four key factors to monitor as stocks aim to build on recent momentum heading into the final month of 2026. The focus includes earnings releases, policy signals, and global economic data.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "published_time": "2026-11-29T10:19:19+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "These factors may influence short-term market volatility, but their long-term effect remains to be seen.",
+      "sectors_affected": [
+        "General Markets"
+      ],
+      "category": "Markets",
+      "image_keywords": "['stocks', 'market', 'momentum']",
+      "image": "https://images.unsplash.com/photo-1605512929726-8c542ede9c6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MTV8fHN0b2NrcyUyMG1hcmtldCUyMG1vbWVudHVtfGVufDF8MHx8fDE3OTU5NzA5ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Infrarate.com on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@infrarate?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Infrarate.com</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 4,
+      "article_id": "a3",
+      "headline": "The AI trade is faltering. Analysts like these stocks that don't depend on the technology",
+      "summary": "Analysts suggest non-AI stocks such as Dollar General, General Dynamics, and Aon may be attractive as AI-focused stocks falter. The recommendation reflects a shift toward more stable, non-technology sectors.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
+      "published_time": "2026-11-29T06:52:40+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Investors may diversify into these sectors, potentially dampening AI-related market swings.",
+      "sectors_affected": [
+        "Retail",
+        "Defense",
+        "Insurance"
+      ],
+      "category": "Technology",
+      "image_keywords": "['AI', 'stocks', 'analysts']",
+      "image": "https://images.unsplash.com/photo-1621629057099-c7cf1fb8ca1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8MjV8fEFJJTIwc3RvY2tzJTIwYW5hbHlzdHN8ZW58MXwwfHx8MTc5NTk3MDk4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Sajad Nori on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@sajadnori?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Sajad Nori</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 5,
+      "article_id": "a9",
+      "headline": "A stock-market bottom could be forming — but the Fed remains a wild card",
+      "summary": "Market bottom may be forming, but Fed's rate hikes could undermine gains. The uncertainty around interest rate policy poses a risk to recent market rebounds.",
+      "source_name": "MarketWatch Top Stories",
+      "source_url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+      "published_time": "2026-11-29T08:30:00+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "If the Fed continues to raise rates, it could trigger a pullback in equity valuations.",
+      "sectors_affected": [
+        "General Markets",
+        "Federal Reserve"
+      ],
+      "category": "Federal Reserve",
+      "image_keywords": "['Fed', 'rates', 'market']",
+      "image": "https://images.unsplash.com/photo-1651340981821-b519ad14da7c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8NXx8RmVkJTIwcmF0ZXMlMjBtYXJrZXR8ZW58MXwwfHx8MTc5NTk3MDk4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Anne Nygård on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@polarmermaid?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Anne Nygård</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 6,
+      "article_id": "a13",
+      "headline": "What’s the GDP impact of the UK-EU reset deal?",
+      "summary": "Analysts are evaluating how the UK-EU reset deal will affect GDP growth. The assessment focuses on trade flows and regulatory alignment between the two economies.",
+      "source_name": "Investing.com Markets",
+      "source_url": "https://www.investing.com/news/stock-market-news/whats-the-gdp-impact-of-the-ukeu-reset-deal-5054494",
+      "published_time": "2026-11-29T03:00:09+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The outcome could influence investor sentiment toward UK and EU equities, but the immediate effect is uncertain.",
+      "sectors_affected": [
+        "UK",
+        "EU",
+        "Trade"
+      ],
+      "category": "Economy",
+      "image_keywords": "['UK', 'EU', 'GDP']",
+      "image": "https://images.unsplash.com/photo-1606514178305-4f4ed2e4abdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM4OTc1fDB8MXxzZWFyY2h8NXx8V2hhdCUyMGltcGFjdCUyMHJlc2V0JTIwZGVhbHxlbnwxfDB8fHwxNzk1OTcwOTg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by ALEXANDRE DINAUT on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@alexdinaut?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">ALEXANDRE DINAUT</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    }
+  ],
+  "ai_provider": "Groq",
+  "date": "2026-11-29",
+  "generated_at_utc": "2026-11-29T16:49:08.915039+00:00",
+  "generated_at_local": "2026-11-29 22:19:08 +0530",
+  "article_count_collected": 14,
+  "feed_status": [
+    {
+      "source": "BBC Business",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "CNBC Top News",
+      "status": "ok",
+      "items": 6
+    },
+    {
+      "source": "Federal Reserve",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "SEC Press Releases",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "MarketWatch Top Stories",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "Bloomberg Markets",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "Investing.com Markets",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "Investing.com Crypto",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "Investing.com Forex",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "Investing.com Commodities",
+      "status": "ok",
+      "items": 0
+    }
+  ]
+}
