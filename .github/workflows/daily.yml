@@ -23,18 +23,12 @@ jobs:
       - name: Checkout source
         uses: actions/checkout@v4
 
-      - name: Restore previous archive history
+
+      - name: Restore historical archive files
         run: |
-          git clone --depth 1 --branch gh-pages \
-            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" \
-            previous-site
+          mkdir -p site/archive
+          cp -a archive-history/. site/archive/
 
-          if [ -d previous-site/archive ]; then
-            mkdir -p site/archive
-            cp -a previous-site/archive/. site/archive/
-          fi
-
-          rm -rf previous-site
 
       - name: Set up Python
         uses: actions/setup-python@v5
