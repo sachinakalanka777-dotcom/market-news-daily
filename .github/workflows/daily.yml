@@ -1,8 +1,9 @@
+
 name: MarketPulse Daily News
 
 on:
   schedule:
-    # 00:30 UTC = 06:00 Sri Lanka time (UTC+05:30)
+    # 00:30 UTC = 06:00 Sri Lanka time
     - cron: '30 0 * * *'
   workflow_dispatch:
 
@@ -17,9 +18,23 @@ jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+
     steps:
       - name: Checkout source
         uses: actions/checkout@v4
+
+      - name: Restore previous archive history
+        run: |
+          git clone --depth 1 --branch gh-pages \
+            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" \
+            previous-site
+
+          if [ -d previous-site/archive ]; then
+            mkdir -p site/archive
+            cp -a previous-site/archive/. site/archive/
+          fi
+
+          rm -rf previous-site
 
       - name: Set up Python
         uses: actions/setup-python@v5
