@@ -1,0 +1,84 @@
+{
+  "market_overview": "U.S. Treasury yields have risen above 5% amid expectations of further Fed rate hikes, putting pressure on equity valuations. Bitcoin remains in a range of uncertainty, while consumer spending during Black Friday and Cyber Monday stayed strong, supporting retail earnings.",
+  "stories": [
+    {
+      "rank": 1,
+      "article_id": "a0",
+      "headline": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
+      "summary": "Treasury yields climbed above 5% as expectations for Fed rate hikes increased. The rise followed recent stock‑market gains and higher oil prices.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
+      "published_time": "2026-12-01T14:54:01+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Higher yields may weigh on equity valuations.",
+      "sectors_affected": [
+        "Treasury",
+        "Finance",
+        "Energy"
+      ],
+      "category": "Federal Reserve",
+      "image_keywords": "['yield chart', 'Fed', 'treasury']",
+      "image": "https://images.unsplash.com/photo-1618602500188-876e52298659?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Nnx8eWllbGQlMjBjaGFydCUyMEZlZCUyMHRyZWFzdXJ5fGVufDF8MHx8fDE3OTYxNTI1MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Joachim Schnürle on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@joa70?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Joachim Schnürle</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    }
+  ],
+  "ai_provider": "Groq",
+  "date": "2026-12-02",
+  "generated_at_utc": "2026-12-01T19:14:46.392921+00:00",
+  "generated_at_local": "2026-12-02 00:44:46 +0530",
+  "article_count_collected": 22,
+  "feed_status": [
+    {
+      "source": "BBC Business",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "CNBC Top News",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "Federal Reserve",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "SEC Press Releases",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "MarketWatch Top Stories",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "Bloomberg Markets",
+      "status": "ok",
+      "items": 6
+    },
+    {
+      "source": "Investing.com Markets",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "Investing.com Crypto",
+      "status": "ok",
+      "items": 5
+    },
+    {
+      "source": "Investing.com Forex",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "Investing.com Commodities",
+      "status": "ok",
+      "items": 0
+    }
+  ]
+}

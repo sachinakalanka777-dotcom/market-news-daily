@@ -1,285 +1,44 @@
 {
-  "market_overview": "Global markets show a mixed picture, with gains in AI and technology stocks offset by declines in commodities and cryptocurrency. Central bank actions and currency movements are influencing investor sentiment.",
+  "market_overview": "U.S. Treasury yields have risen above 5% amid expectations of further Fed rate hikes, putting pressure on equity valuations. Bitcoin remains in a range of uncertainty, while consumer spending during Black Friday and Cyber Monday stayed strong, supporting retail earnings.",
   "stories": [
     {
       "rank": 1,
       "article_id": "a0",
-      "headline": "Fed’s Bowman to Finalize Basel Plan Soon in Win for Wall Street",
-      "summary": "The Federal Reserve’s top bank cop expects to soon finalize major capital plans for Wall Street lending giants, potentially unleashing billions of dollars for lending. The move could strengthen banks’ balance sheets. The plan is part of ongoing Basel regulatory updates.",
+      "headline": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
+      "summary": "Treasury yields climbed above 5% as expectations for Fed rate hikes increased. The rise followed recent stock‑market gains and higher oil prices.",
       "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/fed-s-bowman-to-finalize-basel-plan-soon-in-win-for-wall-street",
-      "published_time": "2026-11-30T22:18:35+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "The finalization may provide a modest boost to banking stocks, but the exact market reaction remains uncertain.",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
+      "published_time": "2026-12-01T14:54:01+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Higher yields may weigh on equity valuations.",
       "sectors_affected": [
-        "Banking"
+        "Treasury",
+        "Finance",
+        "Energy"
       ],
       "category": "Federal Reserve",
-      "image_keywords": "['banking', 'regulation']",
-      "image": "https://images.unsplash.com/photo-1776885008633-f52f19794838?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OHx8YmFua2luZyUyMHJlZ3VsYXRpb258ZW58MXwwfHx8MTc5NjA5MjUxNHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Chloë Forbes-Kindlen on Unsplash",
+      "image_keywords": "['yield chart', 'Fed', 'treasury']",
+      "image": "https://images.unsplash.com/photo-1618602500188-876e52298659?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Nnx8eWllbGQlMjBjaGFydCUyMEZlZCUyMHRyZWFzdXJ5fGVufDF8MHx8fDE3OTYxNTI1MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Joachim Schnürle on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@chloeforbesk?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Chloë Forbes-Kindlen</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 2,
-      "article_id": "a1",
-      "headline": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-      "summary": "Stock futures rose after the S&P 500 recorded a third consecutive monthly loss. Markets are looking ahead to data on job openings and manufacturing orders. The rally reflects short-term optimism amid recent declines.",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
-      "published_time": "2026-12-01T02:13:42+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Futures gains suggest cautious optimism, but the underlying market trend remains unclear.",
-      "sectors_affected": [
-        "Stock Market"
-      ],
-      "category": "Markets",
-      "image_keywords": "['stock market', 'futures']",
-      "image": "https://images.unsplash.com/photo-1642543348781-ed9c6d67ed20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjV8fHN0b2NrJTIwbWFya2V0JTIwZnV0dXJlc3xlbnwxfDB8fHwxNzk2MDkyNTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Kelly Sikkema on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@kellysikkema?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kelly Sikkema</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 3,
-      "article_id": "a2",
-      "headline": "India Rebound Sets IPO Market on Course for Record December Rush",
-      "summary": "A rebound in Indian stocks is prompting companies and bankers to accelerate initial public offerings. A fresh wave of deals is heading to the market in December. The trend could boost the Indian equity market.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/india-rebound-sets-ipo-market-on-course-for-record-december-rush",
-      "published_time": "2026-12-01T01:00:00+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "The surge in IPO activity may support Indian equities, though broader market conditions will determine the outcome.",
-      "sectors_affected": [
-        "Indian Equity Market"
-      ],
-      "category": "IPO",
-      "image_keywords": "['IPO', 'India', 'stocks']",
-      "image": "https://images.unsplash.com/photo-1647510284171-48362809e8e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjd8fElQTyUyMEluZGlhJTIwc3RvY2tzfGVufDF8MHx8fDE3OTYwOTI1MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Sortter on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@sortter?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Sortter</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 4,
-      "article_id": "a5",
-      "headline": "Gold Declines as Rate-Hike Bets Offset Stock-Driven Recovery",
-      "summary": "Gold fell for a second day as a boost from an equities rally lost steam. Traders are looking ahead to US jobs data that will shape the Federal Reserve’s interest-rate path. The decline reflects concerns over higher rates.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery",
-      "published_time": "2026-12-01T00:02:18+00:00",
-      "impact_type": "Bearish",
-      "market_impact": "Gold prices may continue to pressure lower if rate-hike expectations persist.",
-      "sectors_affected": [
-        "Gold"
-      ],
-      "category": "Commodities",
-      "image_keywords": "['gold', 'decline', 'rates']",
-      "image": "https://images.unsplash.com/photo-1624365168775-0110f8105e7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OXx8Z29sZCUyMGRlY2xpbmUlMjByYXRlc3xlbnwxfDB8fHwxNzk2MDkyNTE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Zlaťáky.cz on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@zlataky?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Zlaťáky.cz</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 5,
-      "article_id": "a6",
-      "headline": "Korea Swap Curve Inverts First Time in Two Years on Rate Bets",
-      "summary": "South Korea’s interest-rate swap curve has inverted for the first time in two years. Traders bet the central bank is nearing the end of its policy tightening cycle after raising rates. The inversion signals expectations of a rate pause.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/korea-swap-curve-inverts-first-time-in-two-years-on-rate-bets",
-      "published_time": "2026-12-01T01:18:59+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "The curve inversion may influence Korean bond markets, but its broader impact is uncertain.",
-      "sectors_affected": [
-        "South Korean Financial Markets"
-      ],
-      "category": "Forex",
-      "image_keywords": "['swap curve', 'South Korea', 'rates']",
-      "image": "https://images.unsplash.com/photo-1758570840533-2bfaaf80efc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Nnx8S29yZWElMjBTd2FwJTIwQ3VydmUlMjBJbnZlcnRzJTIwRmlyc3QlMjBUaW1lfGVufDF8MHx8fDE3OTYwOTI1MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Polina Kneis on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@polina_kneis?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Polina Kneis</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 6,
-      "article_id": "a8",
-      "headline": "How China Manages the Yuan: Exchange Rates, Currency Tools Explained",
-      "summary": "The yuan’s recent advance to a four-year high against the dollar has put the spotlight on the People’s Bank of China’s role in managing the currency. The tools at its disposal are under scrutiny. The move reflects China’s currency policy stance.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/how-china-manages-the-yuan-exchange-rates-currency-tools-explained",
-      "published_time": "2026-12-01T00:49:43+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "The yuan’s strength may affect trade flows and currency markets, but the long-term effect remains to be seen.",
-      "sectors_affected": [
-        "Chinese Currency"
-      ],
-      "category": "Forex",
-      "image_keywords": "['yuan', 'China', 'currency']",
-      "image": "https://images.unsplash.com/photo-1742315034384-1495ec7ca223?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTJ8fHl1YW4lMjBDaGluYSUyMGN1cnJlbmN5fGVufDF8MHx8fDE3OTYwOTI1MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Sergio Kian on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@sergiokian?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Sergio Kian</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 7,
-      "article_id": "a10",
-      "headline": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
-      "summary": "Wall Street ended higher, driven by a rebound in Alphabet and other AI stocks. The gains reflect optimism around artificial intelligence developments. The rally highlights the sector’s influence on the broader market.",
-      "source_name": "Investing.com Markets",
-      "source_url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288",
-      "published_time": "2026-11-30T23:54:38+00:00",
-      "impact_type": "Bullish",
-      "market_impact": "AI stocks may continue to support market gains if the positive sentiment persists.",
-      "sectors_affected": [
-        "Technology",
-        "AI"
-      ],
-      "category": "Technology",
-      "image_keywords": "['AI', 'Alphabet', 'stocks']",
-      "image": "https://images.unsplash.com/photo-1695144244472-a4543101ef35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8QUklMjBBbHBoYWJldCUyMHN0b2Nrc3xlbnwxfDB8fHwxNzk2MDkyNTE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Igor Omilaev on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@omilaev?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Igor Omilaev</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 8,
-      "article_id": "a12",
-      "headline": "Bitcoin stays below $60k, set for deep November losses",
-      "summary": "Bitcoin remained below $60,000, facing potential deep losses in November. The price decline reflects broader market concerns. The trend indicates a bearish outlook for the cryptocurrency.",
-      "source_name": "Investing.com Crypto",
-      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-above-60k-but-set-for-deep-november-losses-5054993",
-      "published_time": "2026-11-30T22:32:59+00:00",
-      "impact_type": "Bearish",
-      "market_impact": "Bitcoin may see further downside if negative sentiment continues.",
-      "sectors_affected": [
-        "Bitcoin"
-      ],
-      "category": "Crypto",
-      "image_keywords": "['bitcoin', 'decline', 'crypto']",
-      "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NHx8Yml0Y29pbiUyMGRlY2xpbmUlMjBjcnlwdG98ZW58MXwwfHx8MTc5NjA5MjUxOHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Kanchanara on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@kanchanara?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kanchanara</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 9,
-      "article_id": "a15",
-      "headline": "Netflix taps seasoned WBD execs for new film label",
-      "summary": "Netflix hired former Warner Bros. Discovery executives Pam Abdy and Mike De Luca for a new film label. The hires follow the merger of WBD into Skydance. The move signals Netflix’s continued expansion in content.",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
-      "published_time": "2026-11-30T20:58:36+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "The executive appointments may strengthen Netflix’s content pipeline, but immediate market impact is limited.",
-      "sectors_affected": [
-        "Entertainment",
-        "Media"
-      ],
-      "category": "Merger",
-      "image_keywords": "['Netflix', 'executives', 'film']",
-      "image": "https://images.unsplash.com/photo-1760404699753-1336aafd3d28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTN8fE5ldGZsaXglMjBleGVjdXRpdmVzJTIwZmlsbXxlbnwxfDB8fHwxNzk2MDkyNTE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by BoliviaInteligente on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@boliviainteligente?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">BoliviaInteligente</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 10,
-      "article_id": "a16",
-      "headline": "Tesla-SpaceX merger talks: 3 key questions for investors",
-      "summary": "Tesla and SpaceX may be closing in on a merger, but a deal faces tall hurdles. Investors are evaluating the potential synergies and challenges. The talks could reshape the automotive and space sectors.",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html",
-      "published_time": "2026-11-30T20:27:23+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Merger speculation may influence investor sentiment, but the deal’s outcome is uncertain.",
-      "sectors_affected": [
-        "Automotive",
-        "Space"
-      ],
-      "category": "Merger",
-      "image_keywords": "['Tesla', 'SpaceX', 'merger']",
-      "image": "https://images.unsplash.com/photo-1782189752772-ee357d43bfad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8M3x8VGVzbGElMjBTcGFjZVglMjBtZXJnZXJ8ZW58MXwwfHx8MTc5NjA5MjUxOXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Brecht Corbeel on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@brechtcorbeel?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Brecht Corbeel</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 11,
-      "article_id": "a17",
-      "headline": "U.S. crude oil posts biggest monthly loss since March 2020",
-      "summary": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains. The decline marks the biggest monthly loss for U.S. crude oil since March 2020. The drop reflects market softness.",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-      "published_time": "2026-11-30T20:13:09+00:00",
-      "impact_type": "Bearish",
-      "market_impact": "Oil prices may continue to decline if supply-demand dynamics remain weak.",
-      "sectors_affected": [
-        "Oil"
-      ],
-      "category": "Commodities",
-      "image_keywords": "['oil', 'decline', 'crude']",
-      "image": "https://images.unsplash.com/photo-1702259833575-c0f2005fe466?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTB8fG9pbCUyMGRlY2xpbmUlMjBjcnVkZXxlbnwxfDB8fHwxNzk2MDkyNTE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Gerhard Crous on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@crousg?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Gerhard Crous</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 12,
-      "article_id": "a18",
-      "headline": "Strategy sells common stock and buys bitcoin in weekly update",
-      "summary": "A strategy sold common stock and purchased bitcoin in its weekly update. The move reflects a shift in asset allocation. The decision may impact the strategy’s portfolio composition.",
-      "source_name": "Investing.com Crypto",
-      "source_url": "https://www.investing.com/news/cryptocurrency-news/strategy-sells-common-stock-and-buys-bitcoin-in-weekly-update-432SI-5055658",
-      "published_time": "2026-11-30T13:03:04+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "The asset shift could influence short-term portfolio performance, but broader market effects are limited.",
-      "sectors_affected": [
-        "Bitcoin"
-      ],
-      "category": "Crypto",
-      "image_keywords": "['bitcoin', 'portfolio', 'strategy']",
-      "image": "https://images.unsplash.com/photo-1694219782948-afcab5c095d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTF8fGJpdGNvaW4lMjBwb3J0Zm9saW8lMjBzdHJhdGVneXxlbnwxfDB8fHwxNzk2MDkyNTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Norman Wozny on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@thewozzvisions?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Norman Wozny</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 13,
-      "article_id": "a19",
-      "headline": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
-      "summary": "Bitcoin hovered near $59,000 as investor losses fuel a debate over its bottom. The price level indicates uncertainty in the market. The trend suggests a cautious stance among investors.",
-      "source_name": "Investing.com Crypto",
-      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
-      "published_time": "2026-11-29T21:12:09+00:00",
-      "impact_type": "Bearish",
-      "market_impact": "Bitcoin may face further downside pressure if negative sentiment persists.",
-      "sectors_affected": [
-        "Bitcoin"
-      ],
-      "category": "Crypto",
-      "image_keywords": "['bitcoin', 'price', 'decline']",
-      "image": "https://images.unsplash.com/photo-1631897641933-9c62a9a551eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OXx8Yml0Y29pbiUyMHByaWNlJTIwZGVjbGluZXxlbnwxfDB8fHwxNzk2MDkyNTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Michael Förtsch on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@michael_f?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Michael Förtsch</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@joa70?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Joachim Schnürle</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     }
   ],
   "ai_provider": "Groq",
-  "date": "2026-12-01",
-  "generated_at_utc": "2026-12-01T02:34:50.280584+00:00",
-  "generated_at_local": "2026-12-01 08:04:50 +0530",
-  "article_count_collected": 21,
+  "date": "2026-12-02",
+  "generated_at_utc": "2026-12-01T19:14:46.392921+00:00",
+  "generated_at_local": "2026-12-02 00:44:46 +0530",
+  "article_count_collected": 22,
   "feed_status": [
     {
       "source": "BBC Business",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "CNBC Top News",
       "status": "ok",
-      "items": 7
+      "items": 8
     },
     {
       "source": "Federal Reserve",
@@ -294,27 +53,27 @@
     {
       "source": "MarketWatch Top Stories",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "Bloomberg Markets",
       "status": "ok",
-      "items": 7
+      "items": 6
     },
     {
       "source": "Investing.com Markets",
       "status": "ok",
-      "items": 2
+      "items": 0
     },
     {
       "source": "Investing.com Crypto",
       "status": "ok",
-      "items": 3
+      "items": 5
     },
     {
       "source": "Investing.com Forex",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "Investing.com Commodities",
