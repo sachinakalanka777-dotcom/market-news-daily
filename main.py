@@ -29,6 +29,13 @@ def main():
     LOG.info("Starting MarketPulse pipeline for %s (Sri Lanka)", date_str)
 
     articles, feed_status = get_filtered_articles()
+
+    if not articles:
+        LOG.error("No articles collected from feeds. Aborting build to protect the website.")
+        raise SystemExit(1)
+
+    LOG.info("Collected %d articles. Proceeding with summarization.", len(articles))
+
     data = summarize_articles(articles)
     data["date"] = date_str
     data["generated_at_utc"] = now_utc.isoformat()
