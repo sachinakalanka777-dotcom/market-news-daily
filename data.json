@@ -1,34 +1,75 @@
 {
-  "market_overview": "U.S. Treasury yields have risen above 5% amid expectations of further Fed rate hikes, putting pressure on equity valuations. Bitcoin remains in a range of uncertainty, while consumer spending during Black Friday and Cyber Monday stayed strong, supporting retail earnings.",
+  "market_overview": "US markets opened mixed as Fed rate hike expectations weighed on gold and tech stocks. Oil and natural gas prices rose amid geopolitical tensions, while Bitcoin rebounded after a brief dip.",
   "stories": [
     {
       "rank": 1,
       "article_id": "a0",
-      "headline": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
-      "summary": "Treasury yields climbed above 5% as expectations for Fed rate hikes increased. The rise followed recent stock‑market gains and higher oil prices.",
+      "headline": "Gold Extends Drop as Strong US Jobs Data Bolster Rate-Hike Bets",
+      "summary": "Gold prices fell as robust US jobs data pushed the dollar and Treasury yields higher, reinforcing expectations of a Fed rate hike next week.",
       "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
-      "published_time": "2026-12-01T14:54:01+00:00",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high",
+      "published_time": "2026-12-02T00:06:09+00:00",
       "impact_type": "Bearish",
-      "market_impact": "Higher yields may weigh on equity valuations.",
+      "market_impact": "Investors may remain cautious about gold as higher yields and a stronger dollar weigh on demand.",
       "sectors_affected": [
-        "Treasury",
-        "Finance",
-        "Energy"
+        "Commodities",
+        "Finance"
       ],
-      "category": "Federal Reserve",
-      "image_keywords": "['yield chart', 'Fed', 'treasury']",
-      "image": "https://images.unsplash.com/photo-1618602500188-876e52298659?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Nnx8eWllbGQlMjBjaGFydCUyMEZlZCUyMHRyZWFzdXJ5fGVufDF8MHx8fDE3OTYxNTI1MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Joachim Schnürle on Unsplash",
+      "category": "Commodities",
+      "image_keywords": "['gold', 'dollar']",
+      "image": "https://images.unsplash.com/photo-1708714290537-a274e258893d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OHx8Z29sZCUyMGRvbGxhcnxlbnwxfDB8fHwxNzk2MTgwMDQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Barry A on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@joa70?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Joachim Schnürle</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@barryalbert24?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Barry A</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a1",
+      "headline": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
+      "summary": "Oil prices rose following reports of shipping attacks in the Strait of Hormuz, increasing geopolitical risk for energy supplies.",
+      "source_name": "Investing.com Commodities",
+      "source_url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
+      "published_time": "2026-12-02T02:24:25+00:00",
+      "impact_type": "Bullish",
+      "market_impact": "Traders may view higher oil prices as a sign of tightening supply, potentially supporting energy stocks.",
+      "sectors_affected": [
+        "Energy",
+        "Commodities"
+      ],
+      "category": "Commodities",
+      "image_keywords": "['oil', 'shipping']",
+      "image": "https://images.unsplash.com/photo-1635150908113-7436a41357c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTd8fG9pbCUyMHNoaXBwaW5nfGVufDF8MHx8fDE3OTYxODAwNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Enguerrand Photography on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@enguerrand?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Enguerrand Photography</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
+      "article_id": "a17",
+      "headline": "Natural gas futures rally: weather shift or short squeeze?",
+      "summary": "Natural gas futures climbed, with speculation that a weather shift or short squeeze may be driving the rally.",
+      "source_name": "Investing.com Commodities",
+      "source_url": "https://www.investing.com/news/commodities-news/natural-gas-futures-rally-weather-shift-or-short-squeeze-93CH-5059469",
+      "published_time": "2026-12-01T20:01:03+00:00",
+      "impact_type": "Bullish",
+      "market_impact": "The rally could lift energy sector exposure, but volatility remains a concern.",
+      "sectors_affected": [
+        "Energy",
+        "Commodities"
+      ],
+      "category": "Commodities",
+      "image_keywords": "['natural gas', 'futures']",
+      "image": "https://images.unsplash.com/photo-1534542171641-adf623924e3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTd8fG5hdHVyYWwlMjBnYXMlMjBmdXR1cmVzfGVufDF8MHx8fDE3OTYxODAwNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Donald Giannatti on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@wizwow?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Donald Giannatti</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     }
   ],
   "ai_provider": "Groq",
   "date": "2026-12-02",
-  "generated_at_utc": "2026-12-01T19:14:46.392921+00:00",
-  "generated_at_local": "2026-12-02 00:44:46 +0530",
-  "article_count_collected": 22,
+  "generated_at_utc": "2026-12-02T02:53:53.085578+00:00",
+  "generated_at_local": "2026-12-02 08:23:53 +0530",
+  "article_count_collected": 30,
   "feed_status": [
     {
       "source": "BBC Business",
@@ -38,27 +79,27 @@
     {
       "source": "CNBC Top News",
       "status": "ok",
-      "items": 8
+      "items": 9
     },
     {
       "source": "Federal Reserve",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "SEC Press Releases",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "MarketWatch Top Stories",
       "status": "ok",
-      "items": 1
+      "items": 2
     },
     {
       "source": "Bloomberg Markets",
       "status": "ok",
-      "items": 6
+      "items": 8
     },
     {
       "source": "Investing.com Markets",
@@ -68,17 +109,17 @@
     {
       "source": "Investing.com Crypto",
       "status": "ok",
-      "items": 5
+      "items": 4
     },
     {
       "source": "Investing.com Forex",
       "status": "ok",
-      "items": 1
+      "items": 2
     },
     {
       "source": "Investing.com Commodities",
       "status": "ok",
-      "items": 0
+      "items": 2
     }
   ]
 }
