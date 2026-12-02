@@ -8,6 +8,7 @@ from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
 import feedparser
 import requests
+from rapidfuzz import fuzz
 
 from config import (
     FEEDS,
@@ -48,6 +49,50 @@ def canonical_url(url):
         urlencode(query),
         ""
     ))
+def normalize_title(title):
+    title = clean_html(title).lower()
+    return re.sub(r"[^a-z0-9]+", " ", title).strip()
+
+
+def is_near_duplicate(article, title, published):
+    if not published:
+        return False
+
+    existing_date = article.get("published_time", "")
+
+    if existing_date == "Date not supplied by source":
+        return False
+
+    try:
+        existing_date = datetime.fromisoformat(existing_date)
+    except (TypeError, ValueError):
+        return False
+
+    if abs((published - existing_date).total_seconds()) > 36 * 3600:
+        return False
+
+    new_title = normalize_title(title)
+    old_title = normalize_title(article.get("title", ""))
+
+    new_tokens = set(new_title.split())
+    old_tokens = set(old_title.split())
+
+    if not new_tokens or not old_tokens:
+        return False
+
+    # Different numbers may indicate different market developments.
+    new_numbers = set(re.findall(r"\d+(?:\.\d+)?", new_title))
+    old_numbers = set(re.findall(r"\d+(?:\.\d+)?", old_title))
+
+    if new_numbers and old_numbers and new_numbers != old_numbers:
+        return False
+
+    shared = len(new_tokens & old_tokens)
+    overlap = shared / min(len(new_tokens), len(old_tokens))
+
+    similarity = fuzz.token_set_ratio(new_title, old_title)
+
+    return similarity >= 92 and overlap >= 0.75
 
 
 def parse_entry_date(entry):
@@ -155,6 +200,18 @@ def get_filtered_articles(hours=None):
                 published = parse_entry_date(entry)
 
                 if published and published < cutoff:
+                    continue
+
+                if any(
+                    is_near_duplicate(existing, title, published)
+                    for existing in articles
+                    if existing.get("source") != source_name
+                ):
+                    LOG.info(
+                        "Skipped similar headline from %s: %s",
+                        source_name,
+                        title[:120]
+                    )
                     continue
 
                 score, hits = relevance_score(title, description)

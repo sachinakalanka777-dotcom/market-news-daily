@@ -74,7 +74,22 @@ def build_prompt(articles):
 impact on global financial markets.
 
 Return JSON with keys:
-
+Use this exact JSON structure:
+{{
+  "market_overview": "Two concise factual sentences.",
+  "stories": [
+    {{
+      "article_id": "EXACT_ID",
+      "headline": "Factual headline",
+      "summary": "Two or three factual sentences.",
+      "impact_type": "Neutral",
+      "market_impact": "One cautious sentence.",
+      "sectors_affected": ["Banking"],
+      "category": "Business",
+      "image_keywords": "business finance markets"
+    }}
+  ]
+}}
 market_overview: 2 concise factual sentences.
 stories: array, maximum {MAX_STORIES}.
 
