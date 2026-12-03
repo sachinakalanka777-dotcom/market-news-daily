@@ -605,7 +605,16 @@ def normalize_result(raw, articles, provider):
 
         aid = str(item.get("article_id", ""))
 
-        if aid not in by_id or aid in used:
+        if aid not in by_id:
+            LOG.warning(
+                "Rejected AI story: unknown article_id=%r", aid
+            )
+            continue
+
+        if aid in used:
+            LOG.warning(
+                "Rejected AI story: duplicate article_id=%r", aid
+            )
             continue
 
         source = by_id[aid]
