@@ -1,115 +1,192 @@
 {
-  "market_overview": "Global equity markets remain mixed as central banks signal tightening. Commodity prices show mixed trends with gold finding support while Bitcoin lingers below $60,000.",
+  "market_overview": "India’s central bank is expected to raise rates again, potentially tightening financial conditions. Global markets are reacting to mixed signals from earnings, crypto movements, and currency shifts.",
   "stories": [
     {
       "rank": 1,
-      "article_id": "a1",
-      "headline": "India’s RBI Set For a Second Consecutive Interest-Rate Hike",
-      "summary": "The Reserve Bank of India is expected to raise rates again this week to curb rising inflation. The move follows a series of hikes aimed at tightening monetary policy.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike",
-      "published_time": "2026-12-03T01:00:00+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "The hike may weigh on emerging market equities but could support the rupee.",
-      "sectors_affected": [
-        "Banking",
-        "Finance"
-      ],
-      "category": "Economy",
-      "image_keywords": "rupee rate inflation",
-      "image": "https://images.unsplash.com/photo-1623279566457-d22f56221555?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTR8fHJ1cGVlJTIwcmF0ZSUyMGluZmxhdGlvbnxlbnwxfDB8fHwxNzk2MjY3MTI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Anton Maksimov 5642.su on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@juvnsky?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Anton Maksimov 5642.su</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 2,
-      "article_id": "a2",
-      "headline": "Bank of Canada Too Hawkish as Tariffs Hit, RBC’s Lascelles Says",
-      "summary": "The Bank of Canada is raising rates more than needed amid weak economic signs and US tariff pressures. Analysts warn that the policy may overheat the economy.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/bank-of-canada-too-hawkish-as-tariffs-hit-rbc-s-lascelles-says",
-      "published_time": "2026-12-03T00:10:04+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Higher rates could dampen Canadian equity markets and strengthen the Canadian dollar.",
-      "sectors_affected": [
-        "Banking",
-        "Finance"
-      ],
-      "category": "Economy",
-      "image_keywords": "canadian dollar rates",
-      "image": "https://images.unsplash.com/photo-1591033594798-33227a05780d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NXx8Y2FuYWRpYW4lMjBkb2xsYXIlMjByYXRlc3xlbnwxfDB8fHwxNzk2MjY3MTI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by John McArthur on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@snowjam?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">John McArthur</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 3,
       "article_id": "a0",
       "headline": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-      "summary": "Salesforce beat earnings and revenue estimates but warned of a slowdown in the fourth quarter as acquisition tailwinds fade. The news led to a decline in the company's shares.",
+      "summary": "Salesforce beat earnings and revenue estimates but projected a fourth‑quarter slowdown as acquisition tailwinds fade.",
       "source_name": "MarketWatch Top Stories",
       "source_url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
       "published_time": "2026-12-03T01:05:00+00:00",
-      "impact_type": "Bearish",
-      "market_impact": "The earnings miss may dampen sentiment in the broader technology sector.",
+      "impact_type": "Neutral",
+      "market_impact": "The outlook may temper investor enthusiasm for the stock.",
       "sectors_affected": [
         "Technology"
       ],
       "category": "Earnings",
-      "image_keywords": "salesforce earnings decline",
-      "image": "https://images.unsplash.com/photo-1587845323226-bad89242c735?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTJ8fHRlY2hub2xvZ3klMjBpbm5vdmF0aW9uJTIwc2VtaWNvbmR1Y3RvciUyMGNvbXB1dGVyc3xlbnwxfDB8fHwxNzk2MjY3MTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Laura Ockel on Unsplash",
+      "image_keywords": "salesforce earnings",
+      "image": "https://images.unsplash.com/photo-1675602488512-bdd631490fcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTF8fHRlY2hub2xvZ3klMjBpbm5vdmF0aW9uJTIwc2VtaWNvbmR1Y3RvciUyMGNvbXB1dGVyc3xlbnwxfDB8fHwxNzk2Mjc0OTk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Bermix Studio on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@viazavier?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Laura Ockel</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@bermixstudio?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Bermix Studio</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
-      "rank": 4,
-      "article_id": "a9",
-      "headline": "Canadian Banks Report Strong Earnings",
-      "summary": "Canadian banks posted robust earnings, with analysts noting continued profitability. The sector's outlook remains positive amid stable economic conditions.",
+      "rank": 2,
+      "article_id": "a1",
+      "headline": "India’s RBI Set For a Second Consecutive Interest-Rate Hike",
+      "summary": "India’s central bank will likely raise interest rates for a second straight meeting to contain broadening price pressures.",
       "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/videos/2026-12-03/canadian-banks-report-strong-earnings-video",
-      "published_time": "2026-12-03T00:02:44+00:00",
-      "impact_type": "Bullish",
-      "market_impact": "Strong earnings could lift Canadian banking stocks and support the broader market.",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike",
+      "published_time": "2026-12-03T01:00:00+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Higher rates could weigh on Indian equities and borrowing costs.",
       "sectors_affected": [
         "Banking"
       ],
-      "category": "Banking",
-      "image_keywords": "canadian banks profit",
-      "image": "https://images.unsplash.com/photo-1554475025-787dd4309d6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NXx8Y2FuYWRpYW4lMjBiYW5rcyUyMHByb2ZpdHxlbnwxfDB8fHwxNzk2MjY3MTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by John McArthur on Unsplash",
+      "category": "Economy",
+      "image_keywords": "india rbi rates",
+      "image": "https://images.unsplash.com/photo-1617491756415-74bf57630fca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OXx8aW5kaWElMjByYmklMjByYXRlc3xlbnwxfDB8fHwxNzk2Mjc0OTk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Raghavendra V. Konkathi on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@snowjam?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">John McArthur</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@rangokonk?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Raghavendra V. Konkathi</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
+      "article_id": "a2",
+      "headline": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
+      "summary": "Stock futures slid after the Dow extended gains for a seventh day, with November’s jobs report due.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+      "published_time": "2026-12-03T05:01:02+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Futures decline may signal short‑term market uncertainty ahead of the jobs data.",
+      "sectors_affected": [
+        "Markets"
+      ],
+      "category": "Markets",
+      "image_keywords": "stock futures",
+      "image": "https://images.unsplash.com/photo-1649003515353-c58a239cf662?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OHx8c3RvY2slMjBmdXR1cmVzfGVufDF8MHx8fDE3OTYyNzQ5OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Tötös Ádám on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@toti1996?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Tötös Ádám</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 4,
+      "article_id": "a4",
+      "headline": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+      "summary": "Snowflake’s stock rose after a blowout sales forecast outweighed an earnings miss, with accelerated product‑revenue growth but less profitable AI workloads.",
+      "source_name": "MarketWatch Top Stories",
+      "source_url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+      "published_time": "2026-12-03T01:06:00+00:00",
+      "impact_type": "Bullish",
+      "market_impact": "Positive forecast may lift investor sentiment for the cloud platform.",
+      "sectors_affected": [
+        "Technology"
+      ],
+      "category": "Earnings",
+      "image_keywords": "snowflake stock",
+      "image": "https://images.unsplash.com/photo-1450558742840-c4b4b69f7cf0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjB8fHNub3dmbGFrZSUyMHN0b2NrfGVufDF8MHx8fDE3OTYyNzQ5OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Aaron Burden on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@aaronburden?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Aaron Burden</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 5,
-      "article_id": "a4",
-      "headline": "Citigroup Says S&P 500 to Climb 12% by End of Next Year to 8,300",
-      "summary": "Citigroup's analyst set a 2027 year-end target of 8,300 for the S&P 500, citing room for semiconductor rally despite slowing earnings growth. The outlook signals optimism for the U.S. equity market.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/citigroup-says-s-p-500-to-climb-12-by-end-of-next-year-to-8-300",
-      "published_time": "2026-12-03T00:45:06+00:00",
-      "impact_type": "Bullish",
-      "market_impact": "Positive outlook may buoy investor sentiment in U.S. equities.",
+      "article_id": "a5",
+      "headline": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst",
+      "summary": "The FTC and a group of states sued to block Cintas’ $5.5 billion acquisition of UniFirst.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/03/ftc-and-states-sue-to-block-cintas-5point5-billion-acquisition-of-uniform-rival-unifirst.html",
+      "published_time": "2026-12-03T00:24:36+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "The lawsuit could delay or derail the merger, affecting both companies’ valuations.",
       "sectors_affected": [
-        "Technology",
-        "Finance"
+        "Business"
       ],
-      "category": "Markets",
-      "image_keywords": "sp500 target growth",
-      "image": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICAgICAgICAgd2lkdGg9IjEyMDAiCiAgICAgICAgIGhlaWdodD0iNjc1IgogICAgICAgICB2aWV3Qm94PSIwIDAgMTIwMCA2NzUiPgoKICAgICAgPGRlZnM+CiAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJiZyIKICAgICAgICAgIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMxMDFBMkIiLz4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzA3MTExRiIvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYWNjZW50IgogICAgICAgICAgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzVEOTFGRiIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjQThDNUZGIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KCiAgICAgICAgPHBhdHRlcm4gaWQ9ImdyaWQiCiAgICAgICAgICB3aWR0aD0iNTUiIGhlaWdodD0iNTUiCiAgICAgICAgICBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgICAgIDxwYXRoIGQ9Ik0gNTUgMCBMIDAgMCAwIDU1IgogICAgICAgICAgICBmaWxsPSJub25lIgogICAgICAgICAgICBzdHJva2U9IiNGRkZGRkYiCiAgICAgICAgICAgIHN0cm9rZS1vcGFjaXR5PSIuMDQ1IgogICAgICAgICAgICBzdHJva2Utd2lkdGg9IjEiLz4KICAgICAgICA8L3BhdHRlcm4+CiAgICAgIDwvZGVmcz4KCiAgICAgIDxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjY3NSIKICAgICAgICBmaWxsPSJ1cmwoI2JnKSIvPgoKICAgICAgPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNjc1IgogICAgICAgIGZpbGw9InVybCgjZ3JpZCkiLz4KCiAgICAgIDxjaXJjbGUgY3g9IjEwMDAiIGN5PSIxNjAiIHI9IjI2MCIKICAgICAgICBmaWxsPSIjNUQ5MUZGIgogICAgICAgIG9wYWNpdHk9Ii4wOCIvPgoKICAgICAgPGNpcmNsZSBjeD0iMTA1MCIgY3k9IjEyMCIgcj0iMTc1IgogICAgICAgIGZpbGw9Im5vbmUiCiAgICAgICAgc3Ryb2tlPSIjNUQ5MUZGIgogICAgICAgIHN0cm9rZS1vcGFjaXR5PSIuMiIKICAgICAgICBzdHJva2Utd2lkdGg9IjIiLz4KCiAgICAgIDxjaXJjbGUgY3g9IjEwNTAiIGN5PSIxMjAiIHI9IjEyNSIKICAgICAgICBmaWxsPSJub25lIgogICAgICAgIHN0cm9rZT0iI0E4QzVGRiIKICAgICAgICBzdHJva2Utb3BhY2l0eT0iLjE4IgogICAgICAgIHN0cm9rZS13aWR0aD0iMiIvPgoKICAgICAgPHBhdGggZD0iTTY4MCA1MTAKICAgICAgICAgICAgICAgTDc4MCA0MzAKICAgICAgICAgICAgICAgTDg2MCA0NjUKICAgICAgICAgICAgICAgTDk2MCAzNDAKICAgICAgICAgICAgICAgTDEwNTAgMzkwCiAgICAgICAgICAgICAgIEwxMTYwIDIzMCIKICAgICAgICBmaWxsPSJub25lIgogICAgICAgIHN0cm9rZT0idXJsKCNhY2NlbnQpIgogICAgICAgIHN0cm9rZS13aWR0aD0iNSIKICAgICAgICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgICAgICAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKICAgICAgICBvcGFjaXR5PSIuNzUiLz4KCiAgICAgIDxyZWN0IHg9IjYwIiB5PSI2MCIKICAgICAgICB3aWR0aD0iOSIgaGVpZ2h0PSI0MCIKICAgICAgICByeD0iNCIKICAgICAgICBmaWxsPSJ1cmwoI2FjY2VudCkiLz4KCiAgICAgIDx0ZXh0IHg9Ijg4IiB5PSI4OCIKICAgICAgICBmb250LWZhbWlseT0iQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIKICAgICAgICBmb250LXNpemU9IjIyIgogICAgICAgIGZvbnQtd2VpZ2h0PSI3MDAiCiAgICAgICAgbGV0dGVyLXNwYWNpbmc9IjMiCiAgICAgICAgZmlsbD0iI0E4QzVGRiI+CiAgICAgICAgTUFSS0VUUFVMU0UgTkVXUwogICAgICA8L3RleHQ+CgogICAgICA8dGV4dCB4PSI2MCIgeT0iMTY1IgogICAgICAgIGZvbnQtZmFtaWx5PSJBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTciCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBsZXR0ZXItc3BhY2luZz0iMyIKICAgICAgICBmaWxsPSIjOEZBNkMzIj4KICAgICAgICBTVE9DSyBNQVJLRVRTCiAgICAgIDwvdGV4dD4KCiAgICAgIDx0ZXh0IHg9IjYwIiB5PSIyMTAiIGZvbnQtc2l6ZT0iMjkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNGNEY3RkMiPkNpdGlncm91cCBTYXlzIFMmYW1wO1A8L3RleHQ+PHRleHQgeD0iNjAiIHk9IjI1MyIgZm9udC1zaXplPSIyOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI0Y0RjdGQyI+NTAwIHRvIENsaW1iIDEyJSBieSBFbmQ8L3RleHQ+PHRleHQgeD0iNjAiIHk9IjI5NiIgZm9udC1zaXplPSIyOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI0Y0RjdGQyI+b2YgTmV4dCBZZWFyIHRvIDgsMzAwPC90ZXh0PgoKICAgICAgPHJlY3QgeD0iNjAiIHk9IjM0MCIKICAgICAgICB3aWR0aD0iMTA1IiBoZWlnaHQ9IjQiCiAgICAgICAgcng9IjIiCiAgICAgICAgZmlsbD0idXJsKCNhY2NlbnQpIi8+CgogICAgICA8dGV4dCB4PSI2MCIgeT0iNTgwIgogICAgICAgIGZvbnQtZmFtaWx5PSJBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTgiCiAgICAgICAgbGV0dGVyLXNwYWNpbmc9IjIiCiAgICAgICAgZmlsbD0iIzgyOTRBQyI+CiAgICAgICAgR0xPQkFMIEZJTkFOQ0lBTCBNQVJLRVRTCiAgICAgIDwvdGV4dD4KCiAgICAgIDx0ZXh0IHg9IjExNDAiIHk9IjU4MCIKICAgICAgICB0ZXh0LWFuY2hvcj0iZW5kIgogICAgICAgIGZvbnQtZmFtaWx5PSJBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTciCiAgICAgICAgZmlsbD0iIzgyOTRBQyI+CiAgICAgICAgTUFSS0VUUFVMU0UKICAgICAgPC90ZXh0PgoKICAgIDwvc3ZnPgogICAg",
-      "image_credit": "MarketPulse News generated category illustration",
+      "category": "Regulation",
+      "image_keywords": "cintas lawsuit",
+      "image": "https://images.unsplash.com/photo-1617203443952-6d2619f7ff4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mnx8Y2ludGFzJTIwbGF3c3VpdHxlbnwxfDB8fHwxNzk2Mjc1MDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Sasun Bughdaryan on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": ""
+      "image_credit_html": "<a href=\"https://unsplash.com/@sasun1990?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Sasun Bughdaryan</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 6,
+      "article_id": "a6",
+      "headline": "Bitcoin languishes below $60k as December’s positive start fades out",
+      "summary": "Bitcoin languishes below $60k as December’s positive start fades out.",
+      "source_name": "Investing.com Crypto",
+      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-60k-as-dec-recovery-stalls-on-rate-hike-jitters-5060428",
+      "published_time": "2026-12-02T22:32:21+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "The decline may dampen short‑term enthusiasm for the cryptocurrency.",
+      "sectors_affected": [
+        "Crypto"
+      ],
+      "category": "Crypto",
+      "image_keywords": "bitcoin price",
+      "image": "https://images.unsplash.com/photo-1761171720667-b9ac0586c047?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjV8fGJpdGNvaW4lMjBwcmljZXxlbnwxfDB8fHwxNzk2Mjc1MDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Jen Titus on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@jetstreameight?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jen Titus</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 7,
+      "article_id": "a7",
+      "headline": "Gold prices catch a bid as $3,600/oz develops into a ’modest support level’",
+      "summary": "Gold prices caught a bid as $3,600/oz develops into a modest support level.",
+      "source_name": "Investing.com Commodities",
+      "source_url": "https://www.investing.com/news/commodities-news/gold-extends-losses-as-strong-us-jobs-data-bolsters-fed-ratehike-expectations-5060228",
+      "published_time": "2026-12-02T20:59:14+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The support level may provide a floor for gold in the near term.",
+      "sectors_affected": [
+        "Commodities"
+      ],
+      "category": "Commodities",
+      "image_keywords": "gold prices",
+      "image": "https://images.unsplash.com/photo-1624365168477-4b2d0d32c48a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTZ8fGdvbGQlMjBwcmljZXN8ZW58MXwwfHx8MTc5NjI3NTAwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Zlaťáky.cz on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@zlataky?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Zlaťáky.cz</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 8,
+      "article_id": "a8",
+      "headline": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
+      "summary": "Warren Buffett died at 96, with tributes and questions about Berkshire Hathaway’s future.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
+      "published_time": "2026-12-02T20:50:59+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The loss of a legendary investor may prompt reassessment of Berkshire’s strategy.",
+      "sectors_affected": [
+        "Business"
+      ],
+      "category": "Business",
+      "image_keywords": "buffett death",
+      "image": "https://images.unsplash.com/photo-1516037253478-7425829385d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjV8fGJ1ZmZldHQlMjBkZWF0aHxlbnwxfDB8fHwxNzk2Mjc1MDAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Abhishek Koli on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@ghumuntu?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Abhishek Koli</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 9,
+      "article_id": "a10",
+      "headline": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+      "summary": "SEC published guidance on proxy voting responsibilities for investment advisers under the Investment Advisers Act.",
+      "source_name": "SEC Press Releases",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+      "published_time": "2026-12-02T18:15:00+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The guidance clarifies advisers’ duties, potentially affecting advisory firms’ compliance practices.",
+      "sectors_affected": [
+        "Regulation"
+      ],
+      "category": "Regulation",
+      "image_keywords": "sec guidance",
+      "image": "https://images.unsplash.com/photo-1740645580366-c4f1de0219dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8c2VjJTIwZ3VpZGFuY2V8ZW58MXwwfHx8MTc5NjI3NTAwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Markus Winkler on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@markuswinkler?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Markus Winkler</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     }
   ],
   "ai_provider": "Groq",
   "date": "2026-12-03",
-  "generated_at_utc": "2026-12-03T03:04:50.535640+00:00",
-  "generated_at_local": "2026-12-03 08:34:50 +0530",
-  "article_count_collected": 32,
+  "generated_at_utc": "2026-12-03T05:16:05.865269+00:00",
+  "generated_at_local": "2026-12-03 10:46:05 +0530",
+  "article_count_collected": 26,
   "feed_status": [
     {
       "source": "BBC Business",
@@ -139,12 +216,12 @@
     {
       "source": "Bloomberg Markets",
       "status": "ok",
-      "items": 8
+      "items": 3
     },
     {
       "source": "Investing.com Markets",
       "status": "ok",
-      "items": 2
+      "items": 0
     },
     {
       "source": "Investing.com Crypto",
@@ -154,7 +231,7 @@
     {
       "source": "Investing.com Forex",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "Investing.com Commodities",
