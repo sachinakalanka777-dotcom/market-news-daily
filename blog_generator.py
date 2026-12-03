@@ -329,6 +329,12 @@ def call_blog_groq(prompt):
         response.status_code
     )
 
+    if response.status_code >= 400:
+        LOG.error(
+            "Blog Groq error response: %s",
+            response.text[:2000]
+        )
+
     response.raise_for_status()
 
 
