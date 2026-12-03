@@ -10,6 +10,7 @@ from feeds import get_filtered_articles
 from summarizer import summarize_articles
 from image_fetcher import get_image_for_story
 from site_builder import build_site
+from blog_generator import generate_daily_blog
 
 logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"), format="%(asctime)s %(levelname)s: %(message)s")
 LOG = logging.getLogger("marketpulse")
@@ -38,6 +39,31 @@ def main():
 
     data = summarize_articles(articles)
     data["date"] = date_str
+    # Generate daily financial blog safely
+    try:
+        daily_blog = generate_daily_blog(
+            articles,
+            date_str
+        )
+    except Exception as blog_error:
+        LOG.exception(
+            "Daily blog generation failed. "
+            "Continuing with news publishing: %s",
+            blog_error
+        )
+        daily_blog = None
+
+    data["daily_blog"] = daily_blog
+
+    if daily_blog:
+        LOG.info(
+            "Daily blog ready: %s",
+            daily_blog["title"]
+        )
+    else:
+        LOG.warning(
+            "No daily blog generated. News publishing will continue."
+        )
     data["generated_at_utc"] = now_utc.isoformat()
     data["generated_at_local"] = local_now.strftime("%Y-%m-%d %H:%M:%S %Z")
     data["article_count_collected"] = len(articles)
@@ -57,6 +83,26 @@ def main():
                 story["image"] = None
                 story["image_credit"] = ""
                 story["image_credit_html"] = ""
+        # Generate daily blog featured image
+        if daily_blog:
+            blog_image = get_image_for_story(
+                {
+                    "headline": daily_blog.get("title", ""),
+                    "image_keywords": daily_blog.get("topic", "")
+                },
+                used_image_urls
+            )
+
+            if blog_image:
+                daily_blog["featured_image"] = blog_image["url"]
+                daily_blog["featured_image_credit"] = blog_image["credit"]
+                daily_blog["featured_image_credit_html"] = blog_image["credit_html"]
+                daily_blog["featured_image_fallback"] = blog_image.get("fallback", False)
+            else:
+                daily_blog["featured_image"] = None
+                daily_blog["featured_image_credit"] = ""
+                daily_blog["featured_image_credit_html"] = ""
+                daily_blog["featured_image_fallback"] = False
     if args.dry_run:
         print(json.dumps(data, indent=2, ensure_ascii=False))
         return

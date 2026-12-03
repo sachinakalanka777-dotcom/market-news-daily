@@ -145,7 +145,25 @@ def build_sitemap():
                 urls.append(
                     f"{BASE_URL}/archive/{folder.name}/"
                 )
+    # Blog listing page
+    blog_root = SITE / "blog"
 
+    if (blog_root / "index.html").exists():
+        urls.append(f"{BASE_URL}/blog/")
+
+    # Individual blog article pages
+    if blog_root.exists():
+        for folder in sorted(
+            blog_root.iterdir(),
+            reverse=True
+        ):
+            if (
+                folder.is_dir()
+                and (folder / "index.html").exists()
+            ):
+                urls.append(
+                    f"{BASE_URL}/blog/{folder.name}/"
+                )
     # Remove duplicate URLs
     urls = list(dict.fromkeys(urls))
 
@@ -281,6 +299,129 @@ def build_category_pages(data, env):
             f"({len(selected_stories)} stories)"
         )
 
+def build_blog_pages(data, env):
+    """Save daily blog history and generate permanent blog pages."""
+
+    blog_root = SITE / "blog"
+    history_root = SITE / "blog-history"
+
+    blog_root.mkdir(parents=True, exist_ok=True)
+    history_root.mkdir(parents=True, exist_ok=True)
+
+    # Save today's blog only if this date does not already exist.
+    current_blog = data.get("daily_blog")
+
+    if isinstance(current_blog, dict):
+        blog_date = str(
+            current_blog.get("date") or data.get("date") or ""
+        ).strip()
+
+        if (
+            len(blog_date) == 10
+            and blog_date[4] == "-"
+            and blog_date[7] == "-"
+            and blog_date.replace("-", "").isdigit()
+        ):
+            history_file = history_root / f"{blog_date}.json"
+
+            if not history_file.exists():
+                history_file.write_text(
+                    json.dumps(
+                        current_blog,
+                        ensure_ascii=False,
+                        indent=2
+                    ),
+                    encoding="utf-8"
+                )
+                print(f"Daily blog saved: {blog_date}")
+            else:
+                print(
+                    f"Blog already exists for {blog_date}; "
+                    "preserving the original."
+                )
+
+    # Load all previously saved blog articles.
+    blogs = []
+
+    for history_file in sorted(
+        history_root.glob("*.json"),
+        reverse=True
+    ):
+        try:
+            blog = json.loads(
+                history_file.read_text(encoding="utf-8")
+            )
+
+            if not isinstance(blog, dict):
+                continue
+
+            blog_date = str(blog.get("date", "")).strip()
+            title = str(blog.get("title", "")).strip()
+
+            slug = str(blog.get("slug", "")).lower()
+
+            slug = "".join(
+                char for char in slug
+                if char in "abcdefghijklmnopqrstuvwxyz0123456789-"
+            ).strip("-")
+
+            if (
+                len(blog_date) != 10
+                or blog_date[4] != "-"
+                or blog_date[7] != "-"
+                or not blog_date.replace("-", "").isdigit()
+                or not title
+                or not slug
+            ):
+                continue
+
+            folder_name = f"{blog_date}-{slug}"
+            article_url = f"/blog/{folder_name}/"
+
+            blog["url"] = article_url
+
+            article_dir = blog_root / folder_name
+            article_dir.mkdir(
+                parents=True,
+                exist_ok=True
+            )
+
+            article_html = env.get_template(
+                "blog_article.html"
+            ).render(
+                blog=blog,
+                canonical_url=f"{BASE_URL}{article_url}"
+            )
+
+            (article_dir / "index.html").write_text(
+                article_html,
+                encoding="utf-8"
+            )
+
+            blogs.append(blog)
+
+        except Exception as exc:
+            print(
+                f"WARNING: Could not load blog "
+                f"{history_file.name}: {exc}"
+            )
+
+    # Generate the complete blog listing.
+    blog_index = env.get_template(
+        "blog.html"
+    ).render(
+        blogs=blogs
+    )
+
+    (blog_root / "index.html").write_text(
+        blog_index,
+        encoding="utf-8"
+    )
+
+    print(
+        f"Blog pages generated: {len(blogs)} articles"
+    )
+
 
 def build_site(data, date_str):
     """Build the complete static website."""
@@ -412,9 +553,10 @@ def build_site(data, date_str):
 
     # -------------------------
     # Generate category pages
-    # -------------------------
-
     build_category_pages(data, env)
+
+    # Generate permanent blog pages
+    build_blog_pages(data, env)
 
     # -------------------------
     # Copy stylesheet

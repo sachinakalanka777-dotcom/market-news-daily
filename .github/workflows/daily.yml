@@ -27,6 +27,21 @@ jobs:
           mkdir -p site/archive
           cp -a archive-history/. site/archive/
 
+      - name: Restore previous blog history
+        run: |
+          mkdir -p site/blog-history
+
+          if git fetch origin gh-pages; then
+            if git cat-file -e FETCH_HEAD:blog-history 2>/dev/null; then
+              git archive FETCH_HEAD blog-history | tar -x -C site
+              echo "Previous blog history restored."
+            else
+              echo "No previous blog history found."
+            fi
+          else
+            echo "Could not fetch previous deployment."
+          fi
+
       - name: Verify restored archives
         run: |
           echo "=== Restored archive folders ==="

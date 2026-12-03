@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ blog.title }} | MarketPulse News</title>
+  <meta name="description" content="{{ blog.meta_description }}">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="{{ canonical_url }}">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{{ blog.title }}">
+  <meta property="og:description" content="{{ blog.meta_description }}">
+  {% if blog.featured_image %}
+  <meta property="og:image" content="{{ blog.featured_image }}">
+  {% endif %}
+  <link rel="stylesheet" href="../../static/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav">
+    <a class="brand" href="../../index.html">
+      <span class="brand-mark">MP</span>
+      <span>Market<span class="accent">Pulse</span></span>
+    </a>
+    <nav class="main-nav">
+      <a href="../../index.html">Today</a>
+      <a href="../../archive/index.html">Archive</a>
+      <a href="../index.html">Blog</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <article class="blog-article">
+
+    <div class="eyebrow">
+      MARKET ANALYSIS · {{ blog.date }}
+    </div>
+
+    <h1>{{ blog.title }}</h1>
+
+    <p class="sub">{{ blog.excerpt }}</p>
+
+    {% if blog.featured_image %}
+    <figure>
+      <img
+        src="{{ blog.featured_image }}"
+        alt="{{ blog.title }}"
+        style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;"
+      >
+      {% if blog.featured_image_credit_html %}
+      <figcaption>{{ blog.featured_image_credit_html|safe }}</figcaption>
+      {% endif %}
+    </figure>
+    {% endif %}
+
+    <div class="blog-body">
+      <p>{{ blog.introduction }}</p>
+
+      {% for section in blog.sections %}
+      <section>
+        <h2>{{ section.heading }}</h2>
+        <p>{{ section.body }}</p>
+      </section>
+      {% endfor %}
+
+      <section>
+        <h2>Key Takeaways</h2>
+        <ul>
+          {% for takeaway in blog.key_takeaways %}
+          <li>{{ takeaway }}</li>
+          {% endfor %}
+        </ul>
+      </section>
+
+      <section>
+        <h2>Conclusion</h2>
+        <p>{{ blog.conclusion }}</p>
+      </section>
+    </div>
+
+    <section class="blog-sources">
+      <h2>Sources</h2>
+      <ul>
+        {% for source in blog.sources %}
+        <li>
+          <a href="{{ source.source_url }}"
+             target="_blank"
+             rel="noopener noreferrer">
+            {{ source.title }} — {{ source.source_name }}
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <p><a href="../index.html">← Back to all analysis articles</a></p>
+
+  </article>
+</main>
+
+<footer class="container">
+  <p>© MarketPulse News · Financial news and analysis.</p>
+</footer>
+
+</body>
+</html>
