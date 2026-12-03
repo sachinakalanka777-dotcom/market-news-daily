@@ -4,6 +4,7 @@ import logging
 import os
 import re
 import unicodedata
+import time
 
 import requests
 from google import genai
@@ -236,7 +237,10 @@ def call_blog_gemini(prompt):
         http_options=types.HttpOptions(
             timeout=60000,
             retry_options=types.HttpRetryOptions(
-                attempts=1
+                attempts=3,
+                initial_delay=2,
+                max_delay=10,
+                exp_base=2
             )
         )
     )
@@ -269,32 +273,56 @@ def call_blog_groq(prompt):
             "GROQ_API_KEY is not configured"
         )
 
-    response = requests.post(
-        "https://api.groq.com/openai/v1/chat/completions",
-        headers={
-            "Authorization": f"Bearer {key}",
-            "Content-Type": "application/json"
-        },
-        json={
-            "model": GROQ_MODEL,
-            "messages": [
-                {
-                    "role": "system",
-                    "content": BLOG_SYSTEM_PROMPT
-                },
-                {
-                    "role": "user",
-                    "content": prompt
-                }
-            ],
-            "temperature": 0.3,
-            "response_format": {
-                "type": "json_object"
+
+    response = None
+
+    for attempt in range(3):
+        response = requests.post(
+            "https://api.groq.com/openai/v1/chat/completions",
+            headers={
+                "Authorization": f"Bearer {key}",
+                "Content-Type": "application/json"
             },
-            "max_tokens": 5000,
-        },
-        timeout=(20, 120)
-    )
+            json={
+                "model": GROQ_MODEL,
+                "messages": [
+                    {
+                        "role": "system",
+                        "content": BLOG_SYSTEM_PROMPT
+                    },
+                    {
+                        "role": "user",
+                        "content": prompt
+                    }
+                ],
+                "temperature": 0.3,
+                "response_format": {
+                    "type": "json_object"
+                },
+                "max_tokens": 5000,
+            },
+            timeout=(20, 120)
+        )
+
+        if response.status_code == 429 or response.status_code >= 500:
+            if attempt < 2:
+                delay = 5 * (2 ** attempt)
+
+                LOG.warning(
+                    "Groq blog request failed with HTTP %d. "
+                    "Retrying in %d seconds (%d/3).",
+                    response.status_code,
+                    delay,
+                    attempt + 1
+                )
+
+                time.sleep(delay)
+                continue
+
+        break
+
+    if response is None:
+        raise RuntimeError("Groq returned no response")
 
     LOG.info(
         "Blog Groq HTTP status: %d",
@@ -302,6 +330,7 @@ def call_blog_groq(prompt):
     )
 
     response.raise_for_status()
+
 
     result = response.json()
 
