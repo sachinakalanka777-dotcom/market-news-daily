@@ -1,53 +1,138 @@
 {
-  "market_overview": "U.S. equity futures were mixed as investors awaited the jobs report, and Bitcoin slid to $56,000 amid rate hike fears.",
+  "market_overview": "Bitcoin slumped to a two-year low amid AI concerns, and Toronto home sales plunged after a rate hike. Gold prices found modest support at $3,600/oz, and the SEC issued new guidance on proxy voting.",
   "stories": [
     {
       "rank": 1,
       "article_id": "a0",
+      "headline": "Bitcoin slumps to two-year low as AI warnings rattle crypto market",
+      "summary": "Bitcoin fell to a two-year low amid warnings that advances in AI could threaten crypto security. The decline reflects heightened risk sentiment in the crypto market. The slump may influence broader risk asset performance.",
+      "source_name": "Investing.com Crypto",
+      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-to-56k-as-rate-hike-fears-quash-crypto-appetite-5063388",
+      "published_time": "2026-12-03T10:16:10+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Bitcoin's decline could weigh on risk assets such as equities and commodities.",
+      "sectors_affected": [
+        "Crypto"
+      ],
+      "category": "Crypto",
+      "image_keywords": "bitcoin slump crypto",
+      "image": "https://images.unsplash.com/photo-1631897641933-9c62a9a551eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjZ8fGJpdGNvaW4lMjBzbHVtcCUyMGNyeXB0b3xlbnwxfDB8fHwxNzk2Mjk2MDYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Michael Förtsch on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@michael_f?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Michael Förtsch</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a1",
+      "headline": "Toronto Home Sales Plunged in November as Rate Hike Put Off Buyers",
+      "summary": "Toronto home sales fell sharply in November after the Bank of Canada raised rates. The slowdown indicates buyers are cautious amid higher borrowing costs. The decline may signal a cooling in the Canadian housing market.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/toronto-home-sales-plunged-in-november-as-rate-hike-put-off-buyers",
+      "published_time": "2026-12-03T10:00:00+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "The drop in home sales could dampen construction and related sectors.",
+      "sectors_affected": [
+        "Real Estate",
+        "Banking"
+      ],
+      "category": "Economy",
+      "image_keywords": "toronto housing rates",
+      "image": "https://images.unsplash.com/photo-1732221723451-cbaa03f7d455?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjd8fHRvcm9udG8lMjBob3VzaW5nJTIwcmF0ZXN8ZW58MXwwfHx8MTc5NjI5NjA2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Anil Baki Durmus on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@anldrms?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Anil Baki Durmus</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
+      "article_id": "a2",
       "headline": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-      "summary": "Salesforce reported earnings and revenue above estimates but forecast a slowdown in Q4 as acquisition benefits wane. The stock fell accordingly.",
+      "summary": "Salesforce beat earnings and revenue estimates but warned of a fourth‑quarter slowdown. The cautious outlook has pushed the stock lower. The market reaction highlights concerns over AI‑driven growth sustainability.",
       "source_name": "MarketWatch Top Stories",
       "source_url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
       "published_time": "2026-12-03T01:05:00+00:00",
       "impact_type": "Bearish",
-      "market_impact": "Cautiously, the earnings miss may weigh on AI sector sentiment.",
+      "market_impact": "Salesforce's dip may influence other cloud providers' valuations.",
       "sectors_affected": [
-        "Technology"
+        "Technology",
+        "Cloud"
       ],
       "category": "Earnings",
       "image_keywords": "salesforce earnings",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8dGVjaG5vbG9neSUyMGlubm92YXRpb24lMjBzZW1pY29uZHVjdG9yJTIwY29tcHV0ZXJzfGVufDF8MHx8fDE3OTYyNDAxNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Alexandre Debiève on Unsplash",
+      "image": "https://images.unsplash.com/photo-1700427296131-0cc4c4610fc6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OHx8dGVjaG5vbG9neSUyMGlubm92YXRpb24lMjBzZW1pY29uZHVjdG9yJTIwY29tcHV0ZXJzfGVufDF8MHx8fDE3OTYyNzQ5OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Nat on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@alexkixa?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Alexandre Debiève</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@nattgw?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Nat</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
-      "rank": 2,
-      "article_id": "a7",
+      "rank": 4,
+      "article_id": "a8",
       "headline": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-      "summary": "Snowflake posted accelerated product-revenue growth for the fourth consecutive quarter. Earnings were lower due to less profitable AI workloads, but the strong sales outlook lifted the stock.",
+      "summary": "Snowflake's shares rose after a strong sales forecast, despite missing earnings. The company accelerated product‑revenue growth for a fourth straight quarter. The positive outlook may lift sentiment for cloud data services.",
       "source_name": "MarketWatch Top Stories",
       "source_url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
       "published_time": "2026-12-03T01:06:00+00:00",
       "impact_type": "Bullish",
-      "market_impact": "The positive sales forecast may lift AI-related equities.",
+      "market_impact": "Snowflake's rally could boost other cloud data companies.",
       "sectors_affected": [
-        "Technology"
+        "Technology",
+        "Cloud"
       ],
       "category": "Earnings",
-      "image_keywords": "snowflake growth",
-      "image": "https://images.unsplash.com/photo-1711183563980-04fd3b4766ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NXx8c25vd2ZsYWtlJTIwZ3Jvd3RofGVufDF8MHx8fDE3OTYyODQ5OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Carmen Keuper on Unsplash",
+      "image_keywords": "snowflake stock",
+      "image": "https://images.unsplash.com/photo-1485970247670-34cd80f5a996?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTF8fHNub3dmbGFrZSUyMHN0b2NrfGVufDF8MHx8fDE3OTYyNzQ5OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Aaron Burden on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@schnaggi?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Carmen Keuper</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@aaronburden?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Aaron Burden</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 5,
+      "article_id": "a9",
+      "headline": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst",
+      "summary": "The FTC and a group of states sued to block Cintas' acquisition of UniFirst. The lawsuit seeks to prevent a $5.5 billion merger. The case could delay or halt the deal, affecting both companies.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/03/ftc-and-states-sue-to-block-cintas-5point5-billion-acquisition-of-uniform-rival-unifirst.html",
+      "published_time": "2026-12-03T00:24:36+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The lawsuit may create uncertainty for Cintas' stock and the uniform industry.",
+      "sectors_affected": [
+        "Business",
+        "Retail"
+      ],
+      "category": "Merger",
+      "image_keywords": "cintas acquisition lawsuit",
+      "image": "https://images.unsplash.com/photo-1589828994446-72390edc2143?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjZ8fGNpbnRhcyUyMGFjcXVpc2l0aW9uJTIwbGF3c3VpdHxlbnwxfDB8fHwxNzk2Mjk2MDYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Matt Ridley on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@mattwridley?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Matt Ridley</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 6,
+      "article_id": "a12",
+      "headline": "Gold prices catch a bid as $3,600/oz develops into a ’modest support level’",
+      "summary": "Gold prices rose to $3,600 per ounce, finding modest support. The move suggests a potential rebound in precious metals. The support level could influence future gold trading.",
+      "source_name": "Investing.com Commodities",
+      "source_url": "https://www.investing.com/news/commodities-news/gold-extends-losses-as-strong-us-jobs-data-bolsters-fed-ratehike-expectations-5060228",
+      "published_time": "2026-12-02T20:59:14+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Gold's rebound may lift risk sentiment in commodities.",
+      "sectors_affected": [
+        "Commodities",
+        "Precious Metals"
+      ],
+      "category": "Commodities",
+      "image_keywords": "gold price support",
+      "image": "https://images.unsplash.com/photo-1624365168898-1f7189831f41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NXx8Z29sZCUyMHByaWNlJTIwc3VwcG9ydHxlbnwxfDB8fHwxNzk2Mjk2MDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Zlaťáky.cz on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@zlataky?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Zlaťáky.cz</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     }
   ],
   "ai_provider": "Groq",
   "date": "2026-12-03",
   "daily_blog": null,
-  "generated_at_utc": "2026-12-03T08:02:52.814677+00:00",
-  "generated_at_local": "2026-12-03 13:32:52 +0530",
-  "article_count_collected": 28,
+  "generated_at_utc": "2026-12-03T11:05:22.118348+00:00",
+  "generated_at_local": "2026-12-03 16:35:22 +0530",
+  "article_count_collected": 29,
   "feed_status": [
     {
       "source": "BBC Business",
@@ -57,7 +142,7 @@
     {
       "source": "CNBC Top News",
       "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "source": "Federal Reserve",
@@ -72,17 +157,17 @@
     {
       "source": "MarketWatch Top Stories",
       "status": "ok",
-      "items": 2
+      "items": 3
     },
     {
       "source": "Bloomberg Markets",
       "status": "ok",
-      "items": 3
+      "items": 7
     },
     {
       "source": "Investing.com Markets",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "source": "Investing.com Crypto",
@@ -92,7 +177,7 @@
     {
       "source": "Investing.com Forex",
       "status": "ok",
-      "items": 4
+      "items": 2
     },
     {
       "source": "Investing.com Commodities",
