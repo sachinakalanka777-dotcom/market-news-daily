@@ -1,53 +1,113 @@
 {
-  "market_overview": "Bitcoin has fallen to a two‑year low amid AI and quantum security concerns. Global markets are reacting to a mix of earnings, regulatory actions, and currency movements.",
+  "market_overview": "Global markets remain largely flat as investors await key U.S. economic data. Inflation easing in the Philippines and oil price stability have tempered volatility.",
   "stories": [
     {
       "rank": 1,
       "article_id": "a0",
-      "headline": "Bitcoin slumps to two-year low as AI warnings rattle crypto market",
-      "summary": "Bitcoin fell to a two‑year low after warnings from AI experts raised concerns about the security of crypto assets. The decline was driven by fears that AI could undermine cryptographic protocols. The drop has prompted a broader sell‑off in the crypto market.",
-      "source_name": "Investing.com Crypto",
-      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-to-56k-as-rate-hike-fears-quash-crypto-appetite-5063388",
-      "published_time": "2026-12-03T10:16:10+00:00",
+      "headline": "Philippine Inflation Cools to 7.4% as Fuel, Food Costs Ease",
+      "summary": "Philippine inflation eased to 7.4% in November, the first decline in three months. Lower fuel and food prices contributed to the slowdown, following a series of interest rate hikes by the central bank.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat",
+      "published_time": "2026-12-04T00:49:40+00:00",
       "impact_type": "Neutral",
-      "market_impact": "The decline may pressure risk‑seeking investors to seek safer assets.",
+      "market_impact": "The easing may support consumer spending but could influence future monetary policy decisions.",
       "sectors_affected": [
-        "Crypto"
+        "Economy"
       ],
-      "category": "Crypto",
-      "image_keywords": "bitcoin slump crypto",
-      "image": "https://images.unsplash.com/photo-1543699539-33a389c5dcfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjl8fGJpdGNvaW4lMjBzbHVtcCUyMGNyeXB0b3xlbnwxfDB8fHwxNzk2Mjk2MDYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Dmytro Demidko on Unsplash",
+      "category": "Economy",
+      "image_keywords": "Philippines inflation consumer",
+      "image": "https://images.unsplash.com/photo-1746090303230-23d83fe38f48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTJ8fFBoaWxpcHBpbmVzJTIwaW5mbGF0aW9uJTIwY29uc3VtZXJ8ZW58MXwwfHx8MTc5NjM1Mjc1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Hancel Darroca on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@wildbook?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Dmytro Demidko</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@hd67_foto?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Hancel Darroca</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a6",
+      "headline": "Bank Groups to Drop Lawsuit Against Fed Over Stress Tests",
+      "summary": "Bank groups announced they will dismiss their lawsuit against the Federal Reserve over its stress tests. The move resolves a dispute that had lasted several years after the Fed overhauled its annual testing framework.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/bank-groups-to-drop-suit-against-fed-after-stress-test-changes",
+      "published_time": "2026-12-03T22:32:00+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The dismissal may reduce regulatory uncertainty for banks but has limited immediate impact on broader markets.",
+      "sectors_affected": [
+        "Banking"
+      ],
+      "category": "Federal Reserve",
+      "image_keywords": "banks lawsuit federal reserve",
+      "image": "https://images.unsplash.com/photo-1781748202507-39c368013301?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTB8fGJhbmtzJTIwbGF3c3VpdCUyMGZlZGVyYWwlMjByZXNlcnZlfGVufDF8MHx8fDE3OTYzNTI3NTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Lucas on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@steinman_photography?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Lucas</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
+      "article_id": "a1",
+      "headline": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
+      "summary": "Anthropic’s stock has been volatile since its IPO, but it has secured a spot in the Nasdaq-100 index. The inclusion follows the company's rapid rise in market value after its debut.",
+      "source_name": "Investing.com Markets",
+      "source_url": "https://www.investing.com/news/stock-market-news/anthropic-secures-nasdaq-100-spot-after-volatile-postipo-ride-5065933",
+      "published_time": "2026-12-04T02:24:51+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The index inclusion may attract passive investors but is unlikely to move the market significantly.",
+      "sectors_affected": [
+        "Technology"
+      ],
+      "category": "IPO",
+      "image_keywords": "anthropic nasdaq ipo",
+      "image": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICAgICAgICAgd2lkdGg9IjEyMDAiCiAgICAgICAgIGhlaWdodD0iNjc1IgogICAgICAgICB2aWV3Qm94PSIwIDAgMTIwMCA2NzUiPgoKICAgICAgPGRlZnM+CiAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJiZyIKICAgICAgICAgIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMxMDFBMkIiLz4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzA3MTExRiIvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYWNjZW50IgogICAgICAgICAgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzVEOTFGRiIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjQThDNUZGIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KCiAgICAgICAgPHBhdHRlcm4gaWQ9ImdyaWQiCiAgICAgICAgICB3aWR0aD0iNTUiIGhlaWdodD0iNTUiCiAgICAgICAgICBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgICAgIDxwYXRoIGQ9Ik0gNTUgMCBMIDAgMCAwIDU1IgogICAgICAgICAgICBmaWxsPSJub25lIgogICAgICAgICAgICBzdHJva2U9IiNGRkZGRkYiCiAgICAgICAgICAgIHN0cm9rZS1vcGFjaXR5PSIuMDQ1IgogICAgICAgICAgICBzdHJva2Utd2lkdGg9IjEiLz4KICAgICAgICA8L3BhdHRlcm4+CiAgICAgIDwvZGVmcz4KCiAgICAgIDxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjY3NSIKICAgICAgICBmaWxsPSJ1cmwoI2JnKSIvPgoKICAgICAgPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNjc1IgogICAgICAgIGZpbGw9InVybCgjZ3JpZCkiLz4KCiAgICAgIDxjaXJjbGUgY3g9IjEwMDAiIGN5PSIxNjAiIHI9IjI2MCIKICAgICAgICBmaWxsPSIjNUQ5MUZGIgogICAgICAgIG9wYWNpdHk9Ii4wOCIvPgoKICAgICAgPGNpcmNsZSBjeD0iMTA1MCIgY3k9IjEyMCIgcj0iMTc1IgogICAgICAgIGZpbGw9Im5vbmUiCiAgICAgICAgc3Ryb2tlPSIjNUQ5MUZGIgogICAgICAgIHN0cm9rZS1vcGFjaXR5PSIuMiIKICAgICAgICBzdHJva2Utd2lkdGg9IjIiLz4KCiAgICAgIDxjaXJjbGUgY3g9IjEwNTAiIGN5PSIxMjAiIHI9IjEyNSIKICAgICAgICBmaWxsPSJub25lIgogICAgICAgIHN0cm9rZT0iI0E4QzVGRiIKICAgICAgICBzdHJva2Utb3BhY2l0eT0iLjE4IgogICAgICAgIHN0cm9rZS13aWR0aD0iMiIvPgoKICAgICAgPHBhdGggZD0iTTY4MCA1MTAKICAgICAgICAgICAgICAgTDc4MCA0MzAKICAgICAgICAgICAgICAgTDg2MCA0NjUKICAgICAgICAgICAgICAgTDk2MCAzNDAKICAgICAgICAgICAgICAgTDEwNTAgMzkwCiAgICAgICAgICAgICAgIEwxMTYwIDIzMCIKICAgICAgICBmaWxsPSJub25lIgogICAgICAgIHN0cm9rZT0idXJsKCNhY2NlbnQpIgogICAgICAgIHN0cm9rZS13aWR0aD0iNSIKICAgICAgICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgICAgICAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKICAgICAgICBvcGFjaXR5PSIuNzUiLz4KCiAgICAgIDxyZWN0IHg9IjYwIiB5PSI2MCIKICAgICAgICB3aWR0aD0iOSIgaGVpZ2h0PSI0MCIKICAgICAgICByeD0iNCIKICAgICAgICBmaWxsPSJ1cmwoI2FjY2VudCkiLz4KCiAgICAgIDx0ZXh0IHg9Ijg4IiB5PSI4OCIKICAgICAgICBmb250LWZhbWlseT0iQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIKICAgICAgICBmb250LXNpemU9IjIyIgogICAgICAgIGZvbnQtd2VpZ2h0PSI3MDAiCiAgICAgICAgbGV0dGVyLXNwYWNpbmc9IjMiCiAgICAgICAgZmlsbD0iI0E4QzVGRiI+CiAgICAgICAgTUFSS0VUUFVMU0UgTkVXUwogICAgICA8L3RleHQ+CgogICAgICA8dGV4dCB4PSI2MCIgeT0iMTY1IgogICAgICAgIGZvbnQtZmFtaWx5PSJBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTciCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBsZXR0ZXItc3BhY2luZz0iMyIKICAgICAgICBmaWxsPSIjOEZBNkMzIj4KICAgICAgICBTVE9DSyBNQVJLRVRTCiAgICAgIDwvdGV4dD4KCiAgICAgIDx0ZXh0IHg9IjYwIiB5PSIyMTAiIGZvbnQtc2l6ZT0iMjkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNGNEY3RkMiPkFudGhyb3BpYyBzZWN1cmVzIE5hc2RhcTwvdGV4dD48dGV4dCB4PSI2MCIgeT0iMjUzIiBmb250LXNpemU9IjI5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjRjRGN0ZDIj4xMDAgc3BvdCBhZnRlciB2b2xhdGlsZTwvdGV4dD48dGV4dCB4PSI2MCIgeT0iMjk2IiBmb250LXNpemU9IjI5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjRjRGN0ZDIj5wb3N0LUlQTyByaWRlPC90ZXh0PgoKICAgICAgPHJlY3QgeD0iNjAiIHk9IjM0MCIKICAgICAgICB3aWR0aD0iMTA1IiBoZWlnaHQ9IjQiCiAgICAgICAgcng9IjIiCiAgICAgICAgZmlsbD0idXJsKCNhY2NlbnQpIi8+CgogICAgICA8dGV4dCB4PSI2MCIgeT0iNTgwIgogICAgICAgIGZvbnQtZmFtaWx5PSJBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTgiCiAgICAgICAgbGV0dGVyLXNwYWNpbmc9IjIiCiAgICAgICAgZmlsbD0iIzgyOTRBQyI+CiAgICAgICAgR0xPQkFMIEZJTkFOQ0lBTCBNQVJLRVRTCiAgICAgIDwvdGV4dD4KCiAgICAgIDx0ZXh0IHg9IjExNDAiIHk9IjU4MCIKICAgICAgICB0ZXh0LWFuY2hvcj0iZW5kIgogICAgICAgIGZvbnQtZmFtaWx5PSJBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTciCiAgICAgICAgZmlsbD0iIzgyOTRBQyI+CiAgICAgICAgTUFSS0VUUFVMU0UKICAgICAgPC90ZXh0PgoKICAgIDwvc3ZnPgogICAg",
+      "image_credit": "MarketPulse News generated category illustration",
+      "summary_method": "Groq",
+      "image_credit_html": ""
+    },
+    {
+      "rank": 4,
+      "article_id": "a4",
+      "headline": "S&P 500 futures are flat as traders await big November jobs report",
+      "summary": "S&P 500 futures traded flat ahead of the November payrolls report due on Friday. Traders are waiting for the jobs data to gauge the direction of U.S. equity markets.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "published_time": "2026-12-04T02:09:20+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The flat futures suggest market uncertainty pending the jobs report.",
+      "sectors_affected": [
+        "Markets"
+      ],
+      "category": "Markets",
+      "image_keywords": "sp500 futures jobs",
+      "image": "https://images.unsplash.com/photo-1782625810186-7c724b92d15b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mnx8c3A1MDAlMjBmdXR1cmVzJTIwam9ic3xlbnwxfDB8fHwxNzk2MzUyNzU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Brecht Corbeel on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@brechtcorbeel?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Brecht Corbeel</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     }
   ],
   "ai_provider": "Groq",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "daily_blog": null,
-  "generated_at_utc": "2026-12-03T11:18:08.854405+00:00",
-  "generated_at_local": "2026-12-03 16:48:08 +0530",
-  "article_count_collected": 30,
+  "generated_at_utc": "2026-12-04T02:50:47.911227+00:00",
+  "generated_at_local": "2026-12-04 08:20:47 +0530",
+  "article_count_collected": 32,
   "feed_status": [
     {
       "source": "BBC Business",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "source": "CNBC Top News",
       "status": "ok",
-      "items": 3
+      "items": 8
     },
     {
       "source": "Federal Reserve",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "source": "SEC Press Releases",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "MarketWatch Top Stories",
@@ -57,27 +117,27 @@
     {
       "source": "Bloomberg Markets",
       "status": "ok",
-      "items": 7
+      "items": 10
     },
     {
       "source": "Investing.com Markets",
       "status": "ok",
-      "items": 0
+      "items": 3
     },
     {
       "source": "Investing.com Crypto",
       "status": "ok",
-      "items": 8
+      "items": 4
     },
     {
       "source": "Investing.com Forex",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "Investing.com Commodities",
       "status": "ok",
-      "items": 3
+      "items": 2
     }
   ]
 }
