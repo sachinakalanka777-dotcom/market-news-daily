@@ -1,0 +1,302 @@
+{
+  "market_overview": "Global markets saw mixed activity with major indices fluctuating amid tech sell‑offs and crypto volatility. Central bank expectations and regulatory actions continue to shape investor sentiment.",
+  "stories": [
+    {
+      "rank": 1,
+      "article_id": "a0",
+      "headline": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+      "summary": "Bitcoin fell below $42,000 for the first time in almost three years, deepening a selloff that wiped gains made since the cryptocurrency market opened. The decline follows concerns that AI could crack Bitcoin’s encryption. The move has added pressure to crypto‑exposed equities.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+      "published_time": "2026-12-04T18:03:45+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Bitcoin’s decline may weigh on crypto‑related stocks, prompting cautious positioning by investors.",
+      "sectors_affected": [
+        "Crypto"
+      ],
+      "category": "Crypto",
+      "image_keywords": "bitcoin crypto market",
+      "image": "https://images.unsplash.com/photo-1641580559176-d4b2b44863b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjh8fGJpdGNvaW4lMjBjcnlwdG8lMjBtYXJrZXR8ZW58MXwwfHx8MTc5NjQzNjAzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Michael Förtsch on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@michael_f?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Michael Förtsch</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a1",
+      "headline": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+      "summary": "The Securities and Exchange Commission announced that Nasdaq will pay an $8 million civil penalty for failing to comply with a listing rule during its review of microcap IPO applications. The settlement addresses regulatory compliance issues in the exchange’s IPO process. It highlights the SEC’s focus on maintaining listing standards.",
+      "source_name": "SEC Press Releases",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "published_time": "2026-12-04T13:55:00+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The penalty may prompt Nasdaq to tighten its IPO review procedures, potentially affecting microcap listings.",
+      "sectors_affected": [
+        "Finance",
+        "Regulation"
+      ],
+      "category": "Regulation",
+      "image_keywords": "sec nasdaq penalty",
+      "image": "https://images.unsplash.com/photo-1594277427579-48d09e82cef0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8c2VjJTIwbmFzZGFxJTIwcGVuYWx0eXxlbnwxfDB8fHwxNzk2NDM2MDM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Nicol on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@nicoljiang?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Nicol</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
+      "article_id": "a3",
+      "headline": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+      "summary": "Nasdaq and NYSE Arca will add an overnight session that expands trading to 23 hours. The change aims to increase liquidity and accommodate global investors. It represents a significant shift in U.S. exchange operating hours.",
+      "source_name": "MarketWatch Top Stories",
+      "source_url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+      "published_time": "2026-12-04T23:55:00+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Extended trading hours could boost volume but may also increase volatility during off‑peak periods.",
+      "sectors_affected": [
+        "Finance",
+        "Exchange"
+      ],
+      "category": "Markets",
+      "image_keywords": "trading hours exchange",
+      "image": "https://images.unsplash.com/photo-1603934631592-40d9f2e67702?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NHx8dHJhZGluZyUyMGhvdXJzJTIwZXhjaGFuZ2V8ZW58MXwwfHx8MTc5NjQzNjAzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Erik Mclean on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@introspectivedsgn?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Erik Mclean</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 4,
+      "article_id": "a6",
+      "headline": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
+      "summary": "The S&P 500 fell as pressure grew on artificial intelligence stocks, with Nvidia’s slide leading to a broader tech sell‑off. The decline reflects investor concerns over AI valuation and market sentiment. The Dow also fell nearly 400 points amid the downturn.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "published_time": "2026-12-04T21:25:21+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "The tech sell‑off may dampen investor confidence in AI‑related equities, potentially pulling down broader indices.",
+      "sectors_affected": [
+        "Technology"
+      ],
+      "category": "Markets",
+      "image_keywords": "dow market decline",
+      "image": "https://images.unsplash.com/photo-1625812346416-ae997372d98e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mnx8ZG93JTIwbWFya2V0JTIwZGVjbGluZXxlbnwxfDB8fHwxNzk2NDM2MDM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Markus Spiske on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@markusspiske?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Markus Spiske</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 5,
+      "article_id": "a7",
+      "headline": "Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead",
+      "summary": "Investors are awaiting the Federal Reserve meeting and upcoming inflation data for clarity on the interest rate outlook entering 2027. The Fed’s policy decisions are expected to influence bond yields and currency markets. Market participants are closely monitoring the data for potential rate changes.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html",
+      "published_time": "2026-12-04T21:09:31+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Fed actions could affect bond yields and currency valuations, prompting cautious positioning by fixed‑income and forex traders.",
+      "sectors_affected": [
+        "Economy",
+        "Finance"
+      ],
+      "category": "Federal Reserve",
+      "image_keywords": "fed meeting inflation",
+      "image": "https://images.unsplash.com/photo-1774362895981-40168c7dd0e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8ZmVkJTIwbWVldGluZyUyMGluZmxhdGlvbnxlbnwxfDB8fHwxNzk2NDM2MDM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Paul ACat on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@paulacat?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Paul ACat</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 6,
+      "article_id": "a18",
+      "headline": "Samsung Nears $15 Billion Acquisition of Modexus Solutions",
+      "summary": "Samsung Electronics is in advanced talks to acquire cooling‑systems maker Modexus Solutions for approximately $15 billion. The deal would expand Samsung’s portfolio in cooling technologies. The acquisition is still subject to regulatory approval and shareholder consent.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
+      "published_time": "2026-12-04T21:07:06+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The acquisition could strengthen Samsung’s competitive position in cooling solutions, potentially impacting related technology stocks.",
+      "sectors_affected": [
+        "Technology"
+      ],
+      "category": "Merger",
+      "image_keywords": "samsung acquisition",
+      "image": "https://images.unsplash.com/photo-1713989901182-0bbd9a981cc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjV8fHNhbXN1bmclMjBhY3F1aXNpdGlvbnxlbnwxfDB8fHwxNzk2NDM2MDM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Andrey Matveev on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@zelebb?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Andrey Matveev</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 7,
+      "article_id": "a4",
+      "headline": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus",
+      "summary": "Bitcoin’s plunge this week may have pushed a $200 million loan taken out by President Donald Trump’s social media company past a threshold that would allow its lender to liquidate. The loan’s condition could affect Trump Media’s liquidity and operations. The situation highlights the intersection of crypto volatility and corporate financing.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus",
+      "published_time": "2026-12-04T21:53:34+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "The loan threshold risk may pressure Trump Media’s financial stability, potentially affecting its stock and related media sector valuations.",
+      "sectors_affected": [
+        "Media",
+        "Finance"
+      ],
+      "category": "Business",
+      "image_keywords": "trump media loan",
+      "image": "https://images.unsplash.com/photo-1752377118125-a0d5d116f764?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjh8fHRydW1wJTIwbWVkaWElMjBsb2FufGVufDF8MHx8fDE3OTY0MzYwMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Logan Voss on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@loganvoss?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Logan Voss</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 8,
+      "article_id": "a15",
+      "headline": "Bitcoin faces a race against time to prepare for quantum threat",
+      "summary": "Bitcoin faces a quantum threat; the challenge is getting its decentralized community to agree on a solution and implement it. The potential vulnerability could undermine confidence in Bitcoin’s security. The community’s response will be critical to the cryptocurrency’s future resilience.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "published_time": "2026-12-04T21:28:07+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Quantum research may spur increased investment in cryptographic solutions, influencing the broader crypto market.",
+      "sectors_affected": [
+        "Crypto"
+      ],
+      "category": "Crypto",
+      "image_keywords": "bitcoin quantum",
+      "image": "https://images.unsplash.com/photo-1629877522005-f0405c013d78?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjh8fGJpdGNvaW4lMjBxdWFudHVtfGVufDF8MHx8fDE3OTY0MzYwMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Kanchanara on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@kanchanara?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kanchanara</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    }
+  ],
+  "ai_provider": "Groq",
+  "date": "2026-12-05",
+  "daily_blog": {
+    "date": "2026-12-05",
+    "topic": "Cryptocurrency Market Selloff and Encryption Security Concerns",
+    "title": "Crypto Markets Slide Below $2 Trillion on AI Encryption Fears and Liquidity Pressure",
+    "slug": "crypto-markets-slide-encryption-concerns-margin-pressures",
+    "meta_description": "Cryptocurrency markets tumble below $2 trillion as Bitcoin slides under $42,000 amid AI encryption security warnings and corporate margin calls.",
+    "excerpt": "A severe selloff has pushed Bitcoin below $42,000 and total crypto market capitalization below $2 trillion, triggered by emerging artificial intelligence encryption concerns and corporate leverage strains.",
+    "introduction": "Digital asset markets have experienced a severe downturn, driving the total market capitalization of cryptocurrencies below the $2 trillion threshold. The broad selloff was headlined by Bitcoin falling below $42,000 for the first time in nearly three years, reversing significant gains accumulated since traditional Wall Street institutions opened crypto markets to wider investor participation.",
+    "sections": [
+      {
+        "heading": "Sharp Price Declines Across Digital Assets",
+        "body": "The rapid downward momentum affected the entire digital asset ecosystem. Bitcoin dropped below key psychological levels, descending through $50,000, $49,000, and ultimately under $42,000 within a compressed timeframe. According to market data platform Glassnode, Bitcoin recorded its largest capitulation day ever, with holders realizing $4 billion in losses during the slide. The downturn extended broadly across major tokens, with Ethereum sliding 11% during the rout and related crypto-exposed equities experiencing corresponding selling pressure."
+      },
+      {
+        "heading": "Technological Headwinds: Artificial Intelligence and Encryption",
+        "body": "The primary catalyst weighing on market sentiment stems from heightened warnings regarding encryption security and artificial intelligence capabilities. Investors took fright following big tech warnings that advancements in AI and emerging computational methods could potentially challenge core cryptographic structures. Market participants have also been forced to evaluate longer-term technological threats, including the quantum computing risks facing Bitcoin. The challenge involves not only identifying cryptographic solutions to mitigate these computational threats, but also managing the coordination required across a decentralized community to agree on upgrades and implement code changes."
+      },
+      {
+        "heading": "Corporate Collateral and Margin Pressures",
+        "body": "The steep drop in token valuations has begun triggering corporate collateral strains. The plunge placed immediate focus on a $200 million loan taken out by President Donald Trump's social media company, Trump Media. Calculations indicated that the decline had pushed the valuation of the cryptocurrency pledged as collateral past a threshold that would allow the lender to liquidate the assets. In response to collateral demands, Trump Media transferred $25 million to satisfy a margin call with lender Blockchain.com."
+      },
+      {
+        "heading": "Broader Tech Weakness and Spillover Effects",
+        "body": "The crypto market contraction coincided with broader pressure across the technology sector on equity markets. The Dow Jones Industrial Average dropped nearly 400 points while the Nasdaq Composite lost 2%, driven in part by an 8% drop in Nvidia shares amid pressure on artificial intelligence stocks. As digital assets face structural questions over cryptographic resilience, the simultaneous retreat in major technology equities highlights a cautious environment across both traditional and alternative speculative assets."
+      }
+    ],
+    "key_takeaways": [
+      "Bitcoin fell below $42,000 for the first time in nearly three years, pushing total crypto market capitalization below $2 trillion.",
+      "Data provider Glassnode reported realized losses of $4 billion on Bitcoin's largest capitulation day on record.",
+      "Technological concerns centered around big tech encryption warnings and the prospective threat of AI and quantum computing to cryptographic algorithms.",
+      "The market drop prompted corporate collateral actions, including Trump Media transferring $25 million to meet a Blockchain.com margin call on a $200 million loan."
+    ],
+    "conclusion": "The swift decline in digital asset values underscores the sensitivity of cryptocurrency markets to both technological security assumptions and institutional leverage. As developers confront the challenges of addressing advanced computational risks within decentralized governance models, corporate entities holding cryptocurrency on their balance sheets remain vulnerable to collateral demands during sudden market contractions.",
+    "sources": [
+      {
+        "article_id": "a0",
+        "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+        "source_name": "Bloomberg Markets",
+        "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+        "published_time": "2026-12-04T18:03:45+00:00"
+      },
+      {
+        "article_id": "a4",
+        "title": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus",
+        "source_name": "Bloomberg Markets",
+        "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus",
+        "published_time": "2026-12-04T21:53:34+00:00"
+      },
+      {
+        "article_id": "a8",
+        "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
+        "source_name": "Investing.com Markets",
+        "source_url": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
+        "published_time": "2026-12-05T00:25:04+00:00"
+      },
+      {
+        "article_id": "a10",
+        "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says",
+        "source_name": "Investing.com Markets",
+        "source_url": "https://www.investing.com/news/stock-market-news/trump-media-transfers-25-million-to-cover-blockchaincom-margin-call-source-says-5068307",
+        "published_time": "2026-12-04T23:30:22+00:00"
+      },
+      {
+        "article_id": "a19",
+        "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+        "source_name": "CNBC Top News",
+        "source_url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+        "published_time": "2026-12-04T20:52:36+00:00"
+      }
+    ],
+    "provider": "Gemini",
+    "featured_image": "https://images.unsplash.com/photo-1627454794047-5e8c5c1e0b06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjV8fENyeXB0b2N1cnJlbmN5JTIwTWFya2V0JTIwU2VsbG9mZiUyMGFuZCUyMEVuY3J5cHRpb24lMjBTZWN1cml0eSUyMENvbmNlcm5zfGVufDF8MHx8fDE3OTY0MzYwMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "featured_image_credit": "Photo by Kanchanara on Unsplash",
+    "featured_image_credit_html": "<a href=\"https://unsplash.com/@kanchanara?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kanchanara</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>",
+    "featured_image_fallback": false
+  },
+  "generated_at_utc": "2026-12-05T01:59:06.943293+00:00",
+  "generated_at_local": "2026-12-05 07:29:06 +0530",
+  "article_count_collected": 38,
+  "feed_status": [
+    {
+      "source": "BBC Business",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "CNBC Top News",
+      "status": "ok",
+      "items": 9
+    },
+    {
+      "source": "Federal Reserve",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "SEC Press Releases",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "MarketWatch Top Stories",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "Bloomberg Markets",
+      "status": "ok",
+      "items": 7
+    },
+    {
+      "source": "Investing.com Markets",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "Investing.com Crypto",
+      "status": "ok",
+      "items": 6
+    },
+    {
+      "source": "Investing.com Forex",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "Investing.com Commodities",
+      "status": "ok",
+      "items": 3
+    }
+  ]
+}
