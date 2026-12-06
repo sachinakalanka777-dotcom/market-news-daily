@@ -2,6 +2,7 @@
 import logging
 import os
 import requests
+import json
 from datetime import datetime, timezone
 
 LOG = logging.getLogger("marketpulse.facebook")
@@ -48,50 +49,97 @@ def log_api_error(response, action):
         )
 
 
+
 def publish_page_post(message, link=None, image_url=None):
     page_id, access_token = get_credentials()
 
     if image_url:
-        url = f"{BASE_URL}/{GRAPH_API_VERSION}/{page_id}/photos"
+        # Step 1: Upload photo without publishing it.
+        photo_url = (
+            f"{BASE_URL}/{GRAPH_API_VERSION}/{page_id}/photos"
+        )
 
-        payload = {
+        photo_payload = {
             "url": image_url,
-            "caption": message,
+            "published": "false",
             "access_token": access_token,
         }
 
-    else:
-        url = f"{BASE_URL}/{GRAPH_API_VERSION}/{page_id}/feed"
+        photo_response = requests.post(
+            photo_url,
+            data=photo_payload,
+            timeout=60,
+        )
 
-        payload = {
+        if not photo_response.ok:
+            log_api_error(photo_response, "photo upload")
+            photo_response.raise_for_status()
+
+        photo_result = photo_response.json()
+        photo_id = photo_result.get("id")
+
+        if not photo_id:
+            raise RuntimeError(
+                "Facebook did not return a photo ID"
+            )
+
+        LOG.info(
+            "Facebook photo uploaded successfully: %s",
+            photo_id,
+        )
+
+        # Step 2: Publish the photo as a Page feed post.
+        feed_url = (
+            f"{BASE_URL}/{GRAPH_API_VERSION}/{page_id}/feed"
+        )
+
+        feed_payload = {
+            "message": message,
+            "attached_media": json.dumps([
+                {"media_fbid": photo_id}
+            ]),
+            "access_token": access_token,
+        }
+
+        feed_response = requests.post(
+            feed_url,
+            data=feed_payload,
+            timeout=60,
+        )
+
+    else:
+        feed_url = (
+            f"{BASE_URL}/{GRAPH_API_VERSION}/{page_id}/feed"
+        )
+
+        feed_payload = {
             "message": message,
             "access_token": access_token,
         }
 
         if link:
-            payload["link"] = link
+            feed_payload["link"] = link
 
-    response = requests.post(
-        url,
-        data=payload,
-        timeout=30,
-    )
+        feed_response = requests.post(
+            feed_url,
+            data=feed_payload,
+            timeout=60,
+        )
 
-    if not response.ok:
-        log_api_error(response, "post publishing")
-        response.raise_for_status()
+    if not feed_response.ok:
+        log_api_error(feed_response, "feed post publishing")
+        feed_response.raise_for_status()
 
-    result = response.json()
-
-    post_id = result.get("post_id") or result.get("id")
+    result = feed_response.json()
+    post_id = result.get("id")
 
     if not post_id:
         raise RuntimeError(
-            "Facebook did not return a post ID"
+            "Facebook did not return a feed post ID"
         )
 
     LOG.info(
-        "Facebook post published successfully: %s",
+        "Facebook feed post published successfully: %s",
         post_id,
     )
 
