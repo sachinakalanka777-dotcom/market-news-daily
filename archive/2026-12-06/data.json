@@ -1,194 +1,98 @@
 {
-  "market_overview": "Global markets saw mixed activity with a decline in major indices and volatility in cryptocurrency markets. Energy commodity prices were pressured by geopolitical tensions and weather forecasts.",
+  "market_overview": "The Federal Reserve is expected to maintain a hawkish stance amid weak jobs data, while U.S. stock exchanges plan to extend trading hours to 23 hours a day. Bitcoin faces security concerns from AI and quantum threats, potentially impacting its price.",
   "stories": [
     {
       "rank": 1,
       "article_id": "a0",
-      "headline": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-      "summary": "The SEC announced that Nasdaq will pay an $8 million civil penalty to settle the investigation into its handling of micro‑cap IPO applications. The action underscores regulatory scrutiny of exchange compliance with listing rules.",
-      "source_name": "SEC Press Releases",
-      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
-      "published_time": "2026-12-04T13:55:00+00:00",
+      "headline": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
+      "summary": "MetLife Investment Management's chief market strategist Drew Matus discusses expectations for a Federal Reserve rate hike despite weak jobs data. He argues that the Fed will likely continue tightening policy. The outlook suggests continued pressure on borrowing costs.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
+      "published_time": "2026-12-06T14:23:08+00:00",
       "impact_type": "Neutral",
-      "market_impact": "The penalty may prompt exchanges to tighten compliance procedures, but is unlikely to move markets significantly.",
+      "market_impact": "The commentary may reinforce expectations of higher rates, potentially weighing on bond and equity markets.",
       "sectors_affected": [
-        "Finance"
+        "Banking"
       ],
-      "category": "Regulation",
-      "image_keywords": "exchange regulation",
-      "image": "https://images.unsplash.com/photo-1628671752585-e014b7901ac1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjB8fGV4Y2hhbmdlJTIwcmVndWxhdGlvbnxlbnwxfDB8fHwxNzk2NTM4ODU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Kanchanara on Unsplash",
+      "category": "Federal Reserve",
+      "image_keywords": "Fed policy rates",
+      "image": "https://images.unsplash.com/photo-1719244210146-e4b1dedf9e52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8M3x8RmVkJTIwcG9saWN5JTIwcmF0ZXN8ZW58MXwwfHx8MTc5NjU4MTc5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Marek Studzinski on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@kanchanara?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kanchanara</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@jccards?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Marek Studzinski</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 2,
       "article_id": "a1",
-      "headline": "Bitcoin drop just triggered a chart pattern that portends further losses",
-      "summary": "Bitcoin fell below its 50‑day moving average and crossed below the $50,000 level, triggering a bearish chart pattern. The decline reflects heightened concerns over AI encryption threats.",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/05/bitcoin-drop-just-triggered-a-chart-pattern-that-portends-further-losses.html",
-      "published_time": "2026-12-05T14:00:27+00:00",
+      "headline": "Wall Street Moves to 23-Hour Trading",
+      "summary": "Bloomberg reports that U.S. stock exchanges plan to extend trading hours to 23 hours a day. The change aims to increase liquidity and accommodate global investors. It represents a shift toward continuous market operations.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-06/wall-street-moves-to-23-hour-trading-video",
+      "published_time": "2026-12-06T15:49:15+00:00",
       "impact_type": "Neutral",
-      "market_impact": "The price drop could lead to short‑term selling pressure in the crypto market.",
+      "market_impact": "Extended trading hours could improve liquidity but may also lead to increased volatility during off-peak periods.",
+      "sectors_affected": [
+        "Banking"
+      ],
+      "category": "Markets",
+      "image_keywords": "stock trading hours",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjJ8fHN0b2NrJTIwdHJhZGluZyUyMGhvdXJzfGVufDF8MHx8fDE3OTY1ODE3OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Maxim Hopman on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@nampoh?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Maxim Hopman</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
+      "article_id": "a3",
+      "headline": "Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?",
+      "summary": "Investors are concerned that Bitcoin may face greater challenges than Ethereum as quantum-security upgrades are implemented. The article examines potential vulnerabilities in Bitcoin's cryptographic protocols. It highlights the impact on investor confidence.",
+      "source_name": "Investing.com Crypto",
+      "source_url": "https://www.investing.com/news/cryptocurrency-news/why-could-bitcoin-struggle-more-than-ethereum-with-quantumsecurity-upgrades-5069528",
+      "published_time": "2026-12-06T07:45:55+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Uncertainty over Bitcoin's security could influence its price and trading volume.",
       "sectors_affected": [
         "Crypto"
       ],
       "category": "Crypto",
-      "image_keywords": "bitcoin decline",
-      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8Yml0Y29pbiUyMGRlY2xpbmV8ZW58MXwwfHx8MTc5NjUzOTc5OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by André François McKenzie on Unsplash",
+      "image_keywords": "bitcoin quantum",
+      "image": "https://images.unsplash.com/photo-1694217363951-f922ec85f7e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjR8fGJpdGNvaW4lMjBxdWFudHVtfGVufDF8MHx8fDE3OTY1ODE3OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Norman Wozny on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@silverhousehd?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">André François McKenzie</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 3,
-      "article_id": "a2",
-      "headline": "Wall Street to launch all-night share trading",
-      "summary": "Five U.S. stock exchanges, including Nasdaq, will begin round‑the‑clock trading starting Sunday. The change aims to increase liquidity and accommodate global investors.",
-      "source_name": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-      "published_time": "2026-12-04T13:26:00+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Extended trading hours may smooth intraday volatility but are unlikely to alter overall market direction.",
-      "sectors_affected": [
-        "Markets"
-      ],
-      "category": "Markets",
-      "image_keywords": "trading hours",
-      "image": "https://images.unsplash.com/photo-1645397925426-cf18e08fc019?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTJ8fHRyYWRpbmclMjBob3Vyc3xlbnwxfDB8fHwxNzk2NTM5Nzk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Erik Mclean on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@introspectivedsgn?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Erik Mclean</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@thewozzvisions?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Norman Wozny</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 4,
-      "article_id": "a3",
-      "headline": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
-      "summary": "An Indian‑flagged tanker carrying crude oil was targeted by a projectile near Fujairah port, raising concerns about shipping safety. The crew was unharmed and the vessel continued its voyage.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
-      "published_time": "2026-12-05T10:35:45+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "The incident could temporarily affect oil supply perceptions but is unlikely to cause a sharp price spike.",
-      "sectors_affected": [
-        "Energy",
-        "Shipping"
-      ],
-      "category": "Commodities",
-      "image_keywords": "tanker attack",
-      "image": "https://images.unsplash.com/photo-1678118481329-64ac3e01f0ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjZ8fHRhbmtlciUyMGF0dGFja3xlbnwxfDB8fHwxNzk2NTM5Nzk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Sonia Dauer on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@stereosonya?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Sonia Dauer</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 5,
-      "article_id": "a5",
-      "headline": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell‑off",
-      "summary": "The S&P 500 fell as pressure grew on AI stocks, with Nvidia driving a broader tech sell‑off. The Dow dropped almost 400 points, reflecting investor caution.",
+      "article_id": "a4",
+      "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "summary": "Bitcoin's price fell below $41,000, halving its value in a month amid fears that AI could break its encryption. The article notes ongoing market distress. The decline reflects heightened security concerns.",
       "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-      "published_time": "2026-12-04T21:25:21+00:00",
+      "source_url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "published_time": "2026-12-05T15:23:35+00:00",
       "impact_type": "Bearish",
-      "market_impact": "The decline may weigh on tech‑heavy indices and prompt risk‑off sentiment.",
+      "market_impact": "The security fears may depress Bitcoin demand and widen price volatility.",
       "sectors_affected": [
-        "Technology"
+        "Crypto"
       ],
-      "category": "Markets",
-      "image_keywords": "dow decline",
-      "image": "https://images.unsplash.com/photo-1618602500188-876e52298659?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8M3x8ZG93JTIwZGVjbGluZXxlbnwxfDB8fHwxNzk2NTM5ODAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Joachim Schnürle on Unsplash",
+      "category": "Crypto",
+      "image_keywords": "bitcoin ai",
+      "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjJ8fGJpdGNvaW4lMjBhaXxlbnwxfDB8fHwxNzk2NTgxNzk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Kanchanara on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@joa70?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Joachim Schnürle</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@kanchanara?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kanchanara</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     }
   ],
   "ai_provider": "Groq",
   "date": "2026-12-06",
-  "daily_blog": {
-    "date": "2026-12-06",
-    "topic": "Cryptocurrency Market Selloff and Encryption Security Concerns",
-    "title": "Bitcoin Plunges Below Key Thresholds as AI Encryption Fears Rattle Digital Asset Markets",
-    "slug": "bitcoin-plunges-ai-encryption-fears-crypto-selloff",
-    "meta_description": "Bitcoin drops below $41,000 to two-year lows as fears over artificial intelligence and quantum encryption risks trigger widespread digital asset losses.",
-    "excerpt": "A severe selloff in digital assets has cut Bitcoin's value in half within a month, driven by emerging concerns over artificial intelligence and quantum threats to cryptographic security.",
-    "introduction": "Digital asset markets have entered a period of sharp volatility, with Bitcoin experiencing steep declines that have brought the leading cryptocurrency to a two-year low. After breaking below the $50,000 benchmark, prices accelerated downward to trade below $41,000, registering a decline of more than 13% during peak selling before attempting to stabilize near $44,000. The broader cryptocurrency space followed suit, highlighted by an 11% tumble in Ethereum.\n\nThe swift downturn reflects growing investor apprehension surrounding technological threats to cryptographic defenses. Market participants have reacted to concerns that rapid advancements in artificial intelligence and quantum computing could undermine foundational encryption protocols, prompting major global technology firms to advocate for system-wide security overhauls.",
-    "sections": [
-      {
-        "heading": "Severe Price Compression Across Major Cryptocurrencies",
-        "body": "The current market retreat represents one of the steepest contractions of the year, with Bitcoin having lost half its value over the span of a single month. After breaching the $50,000 and $49,000 levels, selling pressure pushed the asset as low as $41,399 before it trimmed some losses to hover near $44,000. The rapid sequence of declines has challenged key support levels across the entire digital asset complex.\n\nThe selling was not isolated to Bitcoin alone. Alternative digital assets also faced intense liquidation, with Ethereum falling 11% during the rout. The broad-based liquidation underscores how interconnected digital tokens remain during periods of structural anxiety, with selling momentum affecting both top-tier protocols and associated trading pairs."
-      },
-      {
-        "heading": "Technological Headwinds: AI and Quantum Encryption Risks",
-        "body": "At the core of the market turmoil is what analysts describe as an existential threat rooted in rapid computational advances. Investors have grown increasingly alarmed by the prospect of artificial intelligence and quantum computing compromising established cryptographic standards that secure digital wallets and blockchain networks.\n\nAdding weight to these anxieties, several of the world's largest technology companies have recently advised public and private organizations to upgrade their encryption architectures. While cryptographic modernization is standard practice in enterprise software, the prospect of cryptographic vulnerabilities being exploited at scale has triggered immediate de-risking across crypto markets."
-      },
-      {
-        "heading": "Technical Pressure Mounts as Moving Averages Cross",
-        "body": "Beyond fundamental security anxieties, technical indicators have reinforced negative sentiment across trading venues. Following Bitcoin's drop below the $50,000 threshold, its 50-day moving average descended below its 200-day moving average, completing a technical chart pattern historically associated with continued downward pressure.\n\nChart watchers closely monitor moving-average crossovers as markers of shifting medium- and long-term momentum. The crossover occurred after weeks of distribution, amplifying automated sell programs and exacerbating downside volatility as stop-loss orders were triggered during intraday trading."
-      },
-      {
-        "heading": "Spillover Effects on Crypto-Exposed Equities",
-        "body": "The weakness in digital currency prices quickly transmitted into traditional equity markets, impacting publicly traded companies with exposure to the crypto ecosystem. Equities linked to digital asset mining, holding, and transaction processing retreated alongside underlying token values as risk appetite waned.\n\nThis transmission highlights how deeply digital asset valuations have integrated into select segments of the public equity landscape. When token prices experience rapid drawdowns, equity investors recalibrate revenue projections and balance-sheet values for corporate entities with direct exposure to crypto assets."
-      }
-    ],
-    "key_takeaways": [
-      "Bitcoin fell below $41,000, marking a two-year low and a 50% drop in valuation over one month before stabilizing near $44,000.",
-      "The broader crypto complex experienced sharp declines, including an 11% single-day drop in Ethereum and weakness in crypto-exposed stocks.",
-      "Selling was driven by fears that artificial intelligence and quantum computing could crack foundational encryption, prompting tech leaders to recommend security overhauls.",
-      "A technical chart pattern was triggered as Bitcoin's 50-day moving average crossed below its 200-day moving average."
-    ],
-    "conclusion": "The recent cryptocurrency selloff illustrates how quickly technological advancements can alter market sentiment. As fears regarding artificial intelligence, quantum computing, and cryptographic vulnerability intersect with technical chart breakdowns, digital assets face sustained scrutiny. Whether the market finds lasting footing near the $44,000 level will likely depend on how effectively network security concerns are addressed by developers and the broader technology sector.",
-    "sources": [
-      {
-        "article_id": "a1",
-        "title": "Bitcoin drop just triggered a chart pattern that portends further losses",
-        "source_name": "CNBC Top News",
-        "source_url": "https://www.cnbc.com/2026/12/05/bitcoin-drop-just-triggered-a-chart-pattern-that-portends-further-losses.html",
-        "published_time": "2026-12-05T14:00:27+00:00"
-      },
-      {
-        "article_id": "a4",
-        "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-        "source_name": "CNBC Top News",
-        "source_url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-        "published_time": "2026-12-05T15:23:35+00:00"
-      },
-      {
-        "article_id": "a6",
-        "title": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market",
-        "source_name": "Investing.com Crypto",
-        "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451",
-        "published_time": "2026-12-06T05:34:07+00:00"
-      },
-      {
-        "article_id": "a11",
-        "title": "Bitcoin slumps below $49k, crypto-exposed stocks fall amid AI security fears",
-        "source_name": "Investing.com Crypto",
-        "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
-        "published_time": "2026-12-04T22:00:54+00:00"
-      },
-      {
-        "article_id": "a19",
-        "title": "Bitcoin hits two-year low over AI encryption fears",
-        "source_name": "BBC Business",
-        "source_url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-        "published_time": "2026-12-04T10:09:32+00:00"
-      }
-    ],
-    "provider": "Gemini",
-    "featured_image": "https://images.unsplash.com/photo-1637597384338-61f51fa5cb07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OHx8Q3J5cHRvY3VycmVuY3klMjBNYXJrZXQlMjBTZWxsb2ZmJTIwYW5kJTIwRW5jcnlwdGlvbiUyMFNlY3VyaXR5JTIwQ29uY2VybnN8ZW58MXwwfHx8MTc5NjUzOTgwMHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "featured_image_credit": "Photo by rc.xyz NFT gallery on Unsplash",
-    "featured_image_credit_html": "<a href=\"https://unsplash.com/@moneyphotos?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">rc.xyz NFT gallery</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>",
-    "featured_image_fallback": false
-  },
-  "generated_at_utc": "2026-12-06T06:48:06.365717+00:00",
-  "generated_at_local": "2026-12-06 12:18:06 +0530",
-  "article_count_collected": 24,
+  "daily_blog": null,
+  "generated_at_utc": "2026-12-06T18:27:12.463792+00:00",
+  "generated_at_local": "2026-12-06 23:57:12 +0530",
+  "article_count_collected": 22,
   "feed_status": [
     {
       "source": "BBC Business",
       "status": "ok",
-      "items": 3
+      "items": 0
     },
     {
       "source": "CNBC Top News",
@@ -203,22 +107,22 @@
     {
       "source": "SEC Press Releases",
       "status": "ok",
-      "items": 2
+      "items": 0
     },
     {
       "source": "MarketWatch Top Stories",
       "status": "ok",
-      "items": 0
+      "items": 4
     },
     {
       "source": "Bloomberg Markets",
       "status": "ok",
-      "items": 3
+      "items": 6
     },
     {
       "source": "Investing.com Markets",
       "status": "ok",
-      "items": 0
+      "items": 2
     },
     {
       "source": "Investing.com Crypto",
@@ -228,12 +132,12 @@
     {
       "source": "Investing.com Forex",
       "status": "ok",
-      "items": 4
+      "items": 1
     },
     {
       "source": "Investing.com Commodities",
       "status": "ok",
-      "items": 3
+      "items": 0
     }
   ]
 }
