@@ -1,126 +1,142 @@
 {
-  "market_overview": "U.S. equity markets saw a decline with the Dow falling nearly 400 points and Nasdaq dropping 2% amid tech sell‑off concerns. Bitcoin and other cryptocurrencies also experienced significant losses, falling below $50,000.",
+  "market_overview": "Global markets saw mixed activity with a significant drop in the U.S. equity indices and a shift to all‑night trading. Bitcoin and other cryptocurrencies faced downward pressure amid AI security concerns.",
   "stories": [
     {
       "rank": 1,
       "article_id": "a0",
       "headline": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-      "summary": "The Securities and Exchange Commission announced that Nasdaq will pay an $8 million civil penalty to settle the SEC’s complaint. The penalty relates to Nasdaq’s handling of microcap IPO applications. The action highlights regulatory scrutiny over exchange compliance.",
+      "summary": "The SEC announced that Nasdaq will pay an $8 million civil penalty to settle the investigation into its review of microcap IPO applications. The settlement follows allegations that Nasdaq failed to comply with a listing rule.",
       "source_name": "SEC Press Releases",
       "source_url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
       "published_time": "2026-12-04T13:55:00+00:00",
-      "impact_type": "Bearish",
-      "market_impact": "The penalty may weigh on investor confidence in Nasdaq and could lead to tighter regulatory oversight.",
+      "impact_type": "Neutral",
+      "market_impact": "The penalty may prompt Nasdaq to tighten its IPO review procedures, potentially affecting microcap listings.",
       "sectors_affected": [
-        "Financial Services",
-        "Technology"
+        "Financial Services"
       ],
       "category": "Regulation",
-      "image_keywords": "exchange penalty regulation",
-      "image": "https://images.unsplash.com/photo-1629877465687-ab382a0da067?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjF8fGV4Y2hhbmdlJTIwcGVuYWx0eSUyMHJlZ3VsYXRpb258ZW58MXwwfHx8MTc5NjUzODM5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_keywords": "exchange regulation",
+      "image": "https://images.unsplash.com/photo-1626763986201-74d0da50326d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTV8fGV4Y2hhbmdlJTIwcmVndWxhdGlvbnxlbnwxfDB8fHwxNzk2NTM4ODU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "image_credit": "Photo by Kanchanara on Unsplash",
       "summary_method": "Groq",
       "image_credit_html": "<a href=\"https://unsplash.com/@kanchanara?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kanchanara</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 2,
+      "article_id": "a1",
+      "headline": "Bitcoin drop just triggered a chart pattern that portends further losses",
+      "summary": "Bitcoin fell below the $50,000 level, causing its 50-day moving average to drop below the 200-day moving average. Technical analysis suggests a bearish trend may continue.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/05/bitcoin-drop-just-triggered-a-chart-pattern-that-portends-further-losses.html",
+      "published_time": "2026-12-05T14:00:27+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "The chart pattern could lead to further selling pressure on Bitcoin.",
+      "sectors_affected": [
+        "Crypto"
+      ],
+      "category": "Crypto",
+      "image_keywords": "bitcoin chart",
+      "image": "https://images.unsplash.com/photo-1639754390580-2e7437267698?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjd8fGJpdGNvaW4lMjBjaGFydHxlbnwxfDB8fHwxNzk2NTM4ODU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Behnam Norouzi on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@behy_studio?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Behnam Norouzi</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
       "article_id": "a2",
       "headline": "Wall Street to launch all-night share trading",
-      "summary": "Five U.S. stock exchanges, including Nasdaq, will begin round‑the‑clock trading starting this Sunday. The change expands trading hours to accommodate global investors. It is expected to increase market liquidity.",
+      "summary": "Five U.S. stock exchanges, including Nasdaq, will begin round‑the‑clock trading starting Sunday. The move aims to improve liquidity and accommodate global investors.",
       "source_name": "BBC Business",
       "source_url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
       "published_time": "2026-12-04T13:26:00+00:00",
       "impact_type": "Neutral",
-      "market_impact": "Extended trading hours may modestly improve liquidity but are unlikely to shift overall market direction.",
+      "market_impact": "Extended trading hours may increase after‑hours volatility but are unlikely to shift long‑term market direction.",
       "sectors_affected": [
-        "Financial Services"
+        "Markets"
       ],
       "category": "Markets",
-      "image_keywords": "trading hours exchange",
-      "image": "https://images.unsplash.com/photo-1696332223162-6a0e4e50e7ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTB8fHRyYWRpbmclMjBob3VycyUyMGV4Y2hhbmdlfGVufDF8MHx8fDE3OTY1MzgzOTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Xuancong Meng on Unsplash",
+      "image_keywords": "stock trading",
+      "image": "https://images.unsplash.com/photo-1691643158804-d3f02eb456a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTJ8fHN0b2NrJTIwdHJhZGluZ3xlbnwxfDB8fHwxNzk2NTM4ODU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Yashowardhan Singh on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@quarkpixel?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Xuancong Meng</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@ysdnsingh?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Yashowardhan Singh</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "article_id": "a3",
       "headline": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
-      "summary": "An Indian-flagged tanker carrying crude oil was targeted by an unidentified projectile near the UAE’s Fujairah port. The crew was unharmed. The incident raises concerns over the safety of oil shipping routes.",
+      "summary": "An Indian‑flagged tanker carrying crude oil was struck by a projectile near Fujairah port, raising concerns over shipping safety. The crew was unharmed and the vessel continued its voyage.",
       "source_name": "Bloomberg Markets",
       "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
       "published_time": "2026-12-05T10:35:45+00:00",
       "impact_type": "Bearish",
-      "market_impact": "The attack could tighten oil supply expectations and support higher crude prices.",
+      "market_impact": "The incident could heighten geopolitical risk sentiment and pressure crude oil prices.",
       "sectors_affected": [
-        "Energy",
-        "Transportation"
+        "Commodities"
       ],
       "category": "Geopolitics",
-      "image_keywords": "tanker attack oil",
-      "image": "https://images.unsplash.com/photo-1706388486546-aaf9dc2f408b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjN8fHRhbmtlciUyMGF0dGFjayUyMG9pbHxlbnwxfDB8fHwxNzk2NTM4Mzk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Matias Luge on Unsplash",
+      "image_keywords": "oil tanker attack",
+      "image": "https://images.unsplash.com/photo-1743515961456-96ed32ac4b02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjR8fG9pbCUyMHRhbmtlciUyMGF0dGFja3xlbnwxfDB8fHwxNzk2NTM4ODU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Khristina Sergeychik on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@matiasluge?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Matias Luge</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@khris_serg?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Khristina Sergeychik</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "article_id": "a5",
       "headline": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
-      "summary": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks. Nvidia was a key driver of the tech sell‑off. The Dow dropped nearly 400 points, and Nasdaq fell 2%.",
+      "summary": "The S&P 500 fell as pressure grew on AI stocks, with Nvidia driving a significant sell‑off. The Dow dropped almost 400 points and Nasdaq fell 2%.",
       "source_name": "CNBC Top News",
       "source_url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
       "published_time": "2026-12-04T21:25:21+00:00",
       "impact_type": "Bearish",
-      "market_impact": "The tech sell‑off may dampen investor sentiment in the broader equity market.",
+      "market_impact": "The tech‑heavy sell‑off may weigh on broader equity indices for the week.",
       "sectors_affected": [
-        "Technology",
-        "Financial Services"
+        "Technology"
       ],
       "category": "Markets",
-      "image_keywords": "stock market decline tech",
-      "image": "https://images.unsplash.com/flagged/photo-1579225818168-858da8667fae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjh8fHN0b2NrJTIwbWFya2V0JTIwZGVjbGluZSUyMHRlY2h8ZW58MXwwfHx8MTc5NjUzODM5NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Adam Nowakowski on Unsplash",
+      "image_keywords": "stock market",
+      "image": "https://images.unsplash.com/photo-1737301214226-3f959016436f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjl8fHN0b2NrJTIwbWFya2V0fGVufDF8MHx8fDE3OTY1Mzg4NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Jakub Żerdzicki on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@studentofprana?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Adam Nowakowski</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@jakubzerdzicki?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jakub Żerdzicki</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     }
   ],
   "ai_provider": "Groq",
   "date": "2026-12-06",
   "daily_blog": {
     "date": "2026-12-06",
-    "topic": "Cryptocurrency Market Sell-Off Driven by AI Encryption Concerns",
-    "title": "Bitcoin Plunges to Two-Year Low as AI Encryption Threats Shake Crypto Markets",
-    "slug": "bitcoin-plunges-two-year-low-ai-encryption-threats",
-    "meta_description": "Bitcoin drops below $41,000 and hits a two-year low as artificial intelligence and quantum computing encryption threats trigger a severe market sell-off.",
-    "excerpt": "A sharp downturn has swept the cryptocurrency market, pushing Bitcoin to a two-year low below $41,000 as emerging threats from artificial intelligence and quantum computing trigger security concerns across digital assets.",
-    "introduction": "The digital asset market has entered a period of intense turbulence, characterized by steep price declines and heightened volatility. Over the past month, Bitcoin has seen its valuation halved, breaking below multiple critical psychological and technical price thresholds to hit its lowest level in two years. The downturn reflects deep structural anxieties taking root among market participants regarding foundational cryptographic security.\n\nAt the center of the recent sell-off are mounting concerns surrounding the capabilities of artificial intelligence and quantum computing to compromise standard encryption protocols. With major technology firms actively urging organizations to upgrade their security systems, the narrative has shifted from speculative trading dynamics to fundamental technological resilience, sparking widespread liquidations across both digital currencies and related equities.",
+    "topic": "Cryptocurrency Market Selloff Driven by Encryption Concerns",
+    "title": "Bitcoin and Crypto Assets Tumble as AI Encryption Concerns Rattle Markets",
+    "slug": "bitcoin-crypto-tumble-ai-encryption-concerns",
+    "meta_description": "Bitcoin falls sharply toward multi-year lows as fears over artificial intelligence and quantum encryption threats trigger broad digital asset declines.",
+    "excerpt": "A severe downturn in digital asset markets has pushed Bitcoin to two-year lows, driven by mounting anxieties over artificial intelligence and quantum threats to cryptographic security.",
+    "introduction": "Digital asset markets have experienced an intense wave of selling pressure, pulling Bitcoin down toward levels not seen in two years. The sharp decline has cut the value of the leading cryptocurrency in half over the span of a single month, taking it below the $50,000 threshold and briefly under $41,000 before stabilizing near $44,000.\n\nUnlike traditional market pullbacks prompted solely by monetary policy or liquidity conditions, this rout has been heavily influenced by structural anxieties. Emerging reports and discussions surrounding the capacity of advanced artificial intelligence and quantum computing to threaten cryptographic standards have shaken confidence across the crypto ecosystem, dragging down Ethereum and publicly traded crypto-exposed equities as well.",
     "sections": [
       {
-        "heading": "AI and Quantum Computing Fears Spark Cryptographic Anxieties",
-        "body": "The primary catalyst behind the recent market plunge is an existential crisis centered on artificial intelligence and quantum computing. Market participants have grown increasingly alarmed that rapid advancements in artificial intelligence could potentially crack established encryption methods that underpin digital ledger security. These security concerns gained further urgency as leading global technology firms issued warnings urging organizations worldwide to update their encryption infrastructures.\n\nFears that quantum computing advancements could undermine conventional cryptographic safeguards added further momentum to the sell-off. Although digital assets have historically weathered macroeconomic shifts and regulatory headwinds, doubts directed at the core cryptographic mechanisms securing blockchain transactions represent a distinct, highly disruptive challenge for the entire asset class."
+        "heading": "Sharp Price Declines and Technical Breakdown",
+        "body": "The speed and magnitude of Bitcoin's downturn have caused significant technical damage to its market structure. As prices plummeted below $50,000, Bitcoin's 50-day moving average crossed beneath its 200-day moving average, completing a widely monitored chart pattern that often signals sustained downward momentum. In rapid succession, the token recorded double-digit single-session drops, including declines exceeding 10% and a 13.8% plunge that dragged the price down to $41,399.\n\nAlthough Bitcoin subsequently trimmed losses to hover near $44,000, the broader market remains deeply unsettled. The drawdown represents a roughly 50% decline over thirty days, reversing substantial prior gains and reinforcing risk aversion across speculative asset classes."
       },
       {
-        "heading": "Precipitous Price Declines and Technical Breakdown",
-        "body": "The wave of selling pressure resulted in severe price erosion across trading sessions. Bitcoin broke below the $50,000 threshold and continued its slide past $49,000 and $44,000, eventually dropping below $41,000—registering single-day declines exceeding 13% and reaching intraday levels near $41,399 before trimming some losses to hover around $44,000. Over a one-month span, the asset's market value was cut in half, marking a decisive retreat to two-year lows.\n\nThis rapid decline also caused significant damage to Bitcoin's technical posture. On Friday, Bitcoin's 50-day moving average fell below its 200-day moving average, completing a classic technical chart pattern often interpreted by market analysts as a signal of sustained downward momentum. The technical breakdown reinforced ongoing selling pressure as automated strategies and trend-following participants responded to the deteriorating price action."
+        "heading": "The Catalyst: AI and Quantum Cryptographic Fears",
+        "body": "At the core of the market turmoil is an existential concern regarding the underlying security of digital assets. Investors have reacted defensively to the prospective threat that rapid advances in artificial intelligence and quantum computing could crack the encryption protocols that secure blockchain networks.\n\nHeightening these concerns, several of the world's largest technology companies have recently advised organizations to update their encryption architectures. While cryptographic research and potential upgrades have long been debated theoretically within computer science circles, the immediate call for upgraded security systems appears to have crystallized market worries, prompting a swift reassessment of long-term protocol resilience."
       },
       {
-        "heading": "Broad-Based Impact Across Digital Assets and Equities",
-        "body": "The fallout from the cryptographic security scare was not confined to Bitcoin alone. Broader digital asset markets experienced widespread distress, with Ethereum sliding 11% during the rout as risk aversion spread throughout decentralized ecosystems. The synchronized downturn indicates that market participants are evaluating encryption risks across the entire spectrum of public blockchains.\n\nFurthermore, the negative sentiment quickly spilled over into traditional financial markets. Publicly traded companies with direct business exposure to cryptocurrency operations, treasury holdings, or blockchain infrastructure saw their share prices fall alongside the underlying tokens. This transmission highlights the growing interconnections between conventional equity markets and digital asset valuations."
+        "heading": "Spillover Across Altcoins and Crypto Equities",
+        "body": "The selling pressure has not remained confined to Bitcoin alone. Ethereum suffered an 11% drop during the rout, underscoring that fears over cryptographic vulnerability and risk liquidation are systemic across major smart contract platforms and decentralized finance tokens.\n\nPublic equities connected to the sector have also felt the impact. Crypto-exposed stocks declined in tandem with the spot market selloff, reflecting how closely institutional balance sheets, mining operations, and trading intermediaries remain linked to prevailing token valuations."
       },
       {
-        "heading": "Security Overhauls and the Search for Market Stability",
-        "body": "In response to mounting losses, discussions across the sector have increasingly focused on the necessity of comprehensive security overhauls. As tech giants urge institutions to transition toward more resilient cryptographic frameworks, the digital asset ecosystem faces the complex operational challenge of upgrading foundational protocols to withstand advanced computational threats.\n\nWhile Bitcoin managed to trim portions of its intraday losses following initial waves of panic selling, trading remains volatile. Market participants continue to weigh the technical feasibility and timeline of deploying updated security defenses against the immediate risk of technological obsolescence, leaving the asset class in an uncertain posture."
+        "heading": "Market Response and Security Overhaul Discussions",
+        "body": "In response to the market drop, the conversation around digital asset infrastructure has shifted toward security overhauls and post-quantum cryptographic standards. Developing and implementing protocol-level adjustments across decentralized networks, however, represents a complex and potentially contentious coordination challenge.\n\nWhile market participants watch for signs of technical stabilization around the $44,000 mark, the need to demonstrate robust resistance against evolving computational tools has emerged as a central operational test for blockchain developers and network stakeholders."
       }
     ],
     "key_takeaways": [
-      "Bitcoin's price has been cut in half over a one-month span, sliding below $41,000 to reach a two-year low.",
-      "Fears that artificial intelligence and quantum computing could crack existing encryption systems have triggered an existential crisis for digital assets.",
-      "Major global technology firms have urged organizations to update their encryption systems, compounding market anxiety.",
-      "Technical indicators deteriorated significantly as Bitcoin's 50-day moving average crossed below its 200-day moving average.",
-      "The sell-off extended across the digital asset space, driving Ethereum down 11% and depressing share prices of crypto-exposed equities."
+      "Bitcoin fell to a two-year low, sliding under $41,000 and losing roughly half its value within one month.",
+      "A key technical indicator was triggered as Bitcoin's 50-day moving average fell below its 200-day moving average.",
+      "Selling was heavily driven by fears that advancements in artificial intelligence and quantum computing could compromise encryption protocols.",
+      "The downturn impacted the broader sector, with Ethereum falling 11% and crypto-exposed equities posting parallel declines."
     ],
-    "conclusion": "The sharp decline across cryptocurrency markets underscores how technological shifts can rapidly alter the risk landscape for digital assets. As concerns regarding artificial intelligence and quantum computational power intersect with traditional cryptographic defenses, market participants face unprecedented questions about foundational security.\n\nWhile efforts toward comprehensive security upgrades are being discussed, the immediate aftermath has inflicted severe technical and financial damage across tokens and related equities alike. Moving forward, the market's trajectory will likely depend not only on broader sentiment, but on the digital asset community's concrete ability to address and mitigate these emerging encryption challenges.",
+    "conclusion": "The recent cryptocurrency selloff underscores the sensitivity of digital assets to technological and cryptographic risk factors alongside traditional financial variables. As the sector navigates technical chart damage and attempts to stabilize around the $44,000 level, the focus of market participants is increasingly centered on cryptographic security, technology firm advisories, and the timeline required for protocols to fortify their networks against advanced computational threats.",
     "sources": [
       {
         "article_id": "a1",
@@ -137,11 +153,11 @@
         "published_time": "2026-12-05T15:23:35+00:00"
       },
       {
-        "article_id": "a8",
-        "title": "Bitcoin trims losses to trade 5% lower after quantum computing fears spark selloff",
+        "article_id": "a6",
+        "title": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market",
         "source_name": "Investing.com Crypto",
-        "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
-        "published_time": "2026-12-05T22:40:58+00:00"
+        "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451",
+        "published_time": "2026-12-06T05:34:07+00:00"
       },
       {
         "article_id": "a11",
@@ -159,13 +175,13 @@
       }
     ],
     "provider": "Gemini",
-    "featured_image": "https://images.unsplash.com/photo-1631897641570-91326d87caf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjB8fENyeXB0b2N1cnJlbmN5JTIwTWFya2V0JTIwU2VsbCUyME9mZiUyMERyaXZlbiUyMGJ5JTIwQUklMjBFbmNyeXB0aW9uJTIwQ29uY2VybnN8ZW58MXwwfHx8MTc5NjUzODM5NXww&ixlib=rb-4.1.0&q=80&w=1080",
-    "featured_image_credit": "Photo by Michael Förtsch on Unsplash",
-    "featured_image_credit_html": "<a href=\"https://unsplash.com/@michael_f?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Michael Förtsch</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>",
+    "featured_image": "https://images.unsplash.com/photo-1640161704729-cbe966a08476?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mnx8Q3J5cHRvY3VycmVuY3klMjBNYXJrZXQlMjBTZWxsb2ZmJTIwRHJpdmVuJTIwYnklMjBFbmNyeXB0aW9uJTIwQ29uY2VybnN8ZW58MXwwfHx8MTc5NjUzODg1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "featured_image_credit": "Photo by Traxer on Unsplash",
+    "featured_image_credit_html": "<a href=\"https://unsplash.com/@traxer?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Traxer</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>",
     "featured_image_fallback": false
   },
-  "generated_at_utc": "2026-12-06T06:24:12.820410+00:00",
-  "generated_at_local": "2026-12-06 11:54:12 +0530",
+  "generated_at_utc": "2026-12-06T06:32:54.195591+00:00",
+  "generated_at_local": "2026-12-06 12:02:54 +0530",
   "article_count_collected": 24,
   "feed_status": [
     {
