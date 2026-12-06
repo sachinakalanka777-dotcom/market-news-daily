@@ -1,226 +1,260 @@
 {
-  "market_overview": "Global markets saw mixed activity with major indices fluctuating amid regulatory developments and commodity price shifts. Bitcoin and other cryptocurrencies experienced significant volatility following technical and security concerns.",
+  "market_overview": "Global markets saw tech-led equities retreat alongside a sharp downturn across major cryptocurrencies. Regulatory actions and geopolitical concerns in energy shipping routes also drew investor focus.",
   "stories": [
     {
       "rank": 1,
-      "article_id": "a0",
-      "headline": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-      "summary": "The SEC announced that Nasdaq will pay an $8 million civil penalty to settle the charges. This action highlights regulatory scrutiny over microcap IPO applications.",
-      "source_name": "SEC Press Releases",
-      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
-      "published_time": "2026-12-04T13:55:00+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "The penalty may prompt exchanges to tighten compliance procedures, potentially affecting microcap listings.",
-      "sectors_affected": [
-        "Finance"
-      ],
-      "category": "Regulation",
-      "image_keywords": "exchange regulation",
-      "image": "https://images.unsplash.com/photo-1627625522307-ae5fc89f5481?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTh8fGV4Y2hhbmdlJTIwcmVndWxhdGlvbnxlbnwxfDB8fHwxNzk2NTIxNzUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Kanchanara on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@kanchanara?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kanchanara</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 2,
-      "article_id": "a1",
-      "headline": "Bitcoin drop just triggered a chart pattern that portends further losses",
-      "summary": "Bitcoin's 50-day moving average fell below its 200-day on Friday after the cryptocurrency fell below the $50k mark. This technical pattern suggests potential further losses.",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/05/bitcoin-drop-just-triggered-a-chart-pattern-that-portends-further-losses.html",
-      "published_time": "2026-12-05T14:00:27+00:00",
-      "impact_type": "Bearish",
-      "market_impact": "The pattern may lead to increased selling pressure on Bitcoin and related crypto assets.",
-      "sectors_affected": [
-        "Crypto"
-      ],
-      "category": "Crypto",
-      "image_keywords": "bitcoin chart",
-      "image": "https://images.unsplash.com/photo-1627978342312-b85f6300fb7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OXx8Yml0Y29pbiUyMGNoYXJ0fGVufDF8MHx8fDE3OTY1MjE3NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Kanchanara on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@kanchanara?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kanchanara</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 3,
-      "article_id": "a2",
-      "headline": "Wall Street to launch all-night share trading",
-      "summary": "Round the clock trading will begin this Sunday for five US stock exchanges, including Nasdaq. This expands trading hours for investors worldwide.",
-      "source_name": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-      "published_time": "2026-12-04T13:26:00+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Extended trading may provide more liquidity but could also increase volatility.",
-      "sectors_affected": [
-        "Finance"
-      ],
-      "category": "Markets",
-      "image_keywords": "stock trading",
-      "image": "https://images.unsplash.com/photo-1560221328-12fe60f83ab8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OXx8c3RvY2slMjB0cmFkaW5nfGVufDF8MHx8fDE3OTY1MjE3NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Nicholas Cappello on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@bash__profile?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Nicholas Cappello</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 4,
-      "article_id": "a3",
-      "headline": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
-      "summary": "An Indian-flagged tanker carrying crude oil was targeted by an unidentified projectile near the UAE’s Fujairah port. The incident raises concerns over the safety of crude oil shipping.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
-      "published_time": "2026-12-05T10:35:45+00:00",
-      "impact_type": "Bearish",
-      "market_impact": "The attack could tighten shipping routes and push crude oil prices higher.",
-      "sectors_affected": [
-        "Oil & Gas"
-      ],
-      "category": "Geopolitics",
-      "image_keywords": "oil tanker attack",
-      "image": "https://images.unsplash.com/photo-1616421004055-e6c780c51241?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NHx8b2lsJTIwdGFua2VyJTIwYXR0YWNrfGVufDF8MHx8fDE3OTY1MjE3NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Marcus Dall Col on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@marcusdallcol?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Marcus Dall Col</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 5,
       "article_id": "a5",
-      "headline": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
-      "summary": "The S&P 500 fell as pressure grew on AI stocks, with Nvidia leading a tech sell-off. The Dow dropped nearly 400 points and Nasdaq fell 2%.",
+      "headline": "Tech sell-off pulls Dow down nearly 400 points as Nasdaq loses 2%",
+      "summary": "The S&P 500 fell on Friday as selling pressure intensified across artificial intelligence stocks. The tech-heavy Nasdaq dropped 2%, led lower by declines in Nvidia, while the Dow lost nearly 400 points.",
       "source_name": "CNBC Top News",
       "source_url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
       "published_time": "2026-12-04T21:25:21+00:00",
       "impact_type": "Bearish",
-      "market_impact": "The sell-off may dampen investor sentiment in technology sectors.",
+      "market_impact": "Heightened pressure on major chipmakers and artificial intelligence names may continue to weigh on broader equity indexes.",
       "sectors_affected": [
-        "Technology"
+        "Technology",
+        "Equities"
       ],
       "category": "Markets",
-      "image_keywords": "tech selloff",
-      "image": "https://images.unsplash.com/photo-1793496953467-121154f46e41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTJ8fHRlY2glMjBzZWxsb2ZmfGVufDF8MHx8fDE3OTY1MjE3NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by The Bhullar on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@thebhullar?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">The Bhullar</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_keywords": "stock market trading floor",
+      "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTd8fFRlY2glMjBzZWxsJTIwcHVsbHMlMjBkb3duJTIwbmVhcmx5JTIwcG9pbnRzfGVufDF8MHx8fDE3OTY1MzY2OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Nick Chong on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@nick604?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Nick Chong</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a0",
+      "headline": "SEC charges Nasdaq with listing rule violations in microcap IPO reviews",
+      "summary": "The Securities and Exchange Commission announced that The Nasdaq Stock Market LLC will pay an $8 million civil penalty. The settlement addresses charges over failures to comply with listing rules during reviews of microcap IPO applications.",
+      "source_name": "SEC Press Releases",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "published_time": "2026-12-04T13:55:00+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Stricter regulatory oversight may influence exchange compliance procedures and listing scrutiny for microcap firms.",
+      "sectors_affected": [
+        "Financial Services",
+        "Banking"
+      ],
+      "category": "Regulation",
+      "image_keywords": "regulators stock exchange gavel",
+      "image": "https://images.unsplash.com/photo-1643962579371-ba03eec77f87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTJ8fHJlZ3VsYXRvcnMlMjBzdG9jayUyMGV4Y2hhbmdlJTIwZ2F2ZWx8ZW58MXwwfHx8MTc5NjUzNjY5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by lonely blue on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@lonelyblue?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">lonely blue</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
+      "article_id": "a3",
+      "headline": "Indian-flagged tanker targeted near UAE port of Fujairah",
+      "summary": "An Indian-flagged commercial tanker carrying crude oil was struck by an unidentified projectile near the UAE port of Fujairah. The crew was reported safe following the incident.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
+      "published_time": "2026-12-05T10:35:45+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Heightened security risks in key Middle Eastern maritime corridors could introduce volatility into crude oil transport markets.",
+      "sectors_affected": [
+        "Energy",
+        "Shipping",
+        "Commodities"
+      ],
+      "category": "Geopolitics",
+      "image_keywords": "oil tanker ocean port",
+      "image": "https://images.unsplash.com/photo-1758743527706-aeadd691d100?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTR8fG9pbCUyMHRhbmtlciUyMG9jZWFuJTIwcG9ydHxlbnwxfDB8fHwxNzk2NTM2Njk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Logan Voss on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@loganvoss?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Logan Voss</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 4,
+      "article_id": "a4",
+      "headline": "Bitcoin drops below $41,000 amid AI encryption concerns",
+      "summary": "Bitcoin fell below the $41,000 level, cutting its value roughly in half over the span of a month. Market sentiment has deteriorated amid concerns surrounding artificial intelligence threats to cryptographic security.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "published_time": "2026-12-05T15:23:35+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Ongoing security worries could sustain volatility and downward pressure across major digital asset markets.",
+      "sectors_affected": [
+        "Cryptocurrency",
+        "Technology",
+        "Financial Services"
+      ],
+      "category": "Crypto",
+      "image_keywords": "bitcoin cryptocurrency digital token",
+      "image": "https://images.unsplash.com/photo-1641580559176-d4b2b44863b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjV8fGJpdGNvaW4lMjBjcnlwdG9jdXJyZW5jeSUyMGRpZ2l0YWwlMjB0b2tlbnxlbnwxfDB8fHwxNzk2NTM2Njk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Michael Förtsch on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@michael_f?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Michael Förtsch</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 5,
+      "article_id": "a2",
+      "headline": "Wall Street exchanges launch round-the-clock trading",
+      "summary": "Five US stock exchanges, including the Nasdaq, are introducing all-night share trading. The expanded round-the-clock schedule provides extended access for global market participants.",
+      "source_name": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+      "published_time": "2026-12-04T13:26:00+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "24-hour trading hours may alter liquidity distributions and price discovery across international time zones.",
+      "sectors_affected": [
+        "Financial Services",
+        "Technology",
+        "Equities"
+      ],
+      "category": "Business",
+      "image_keywords": "stock trading monitors night",
+      "image": "https://images.unsplash.com/photo-1734503937317-3b88a42ac50c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjd8fHN0b2NrJTIwdHJhZGluZyUyMG1vbml0b3JzJTIwbmlnaHR8ZW58MXwwfHx8MTc5NjUzNjY5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Jakub Żerdzicki on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@jakubzerdzicki?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jakub Żerdzicki</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 6,
-      "article_id": "a14",
-      "headline": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-      "summary": "OpenAI's memo indicates the company is preparing for a potentially massive IPO next year. The memo reflects internal focus on public company pressures.",
+      "article_id": "a13",
+      "headline": "OpenAI prepares for anticipated public offering",
+      "summary": "OpenAI leadership communicated to employees that the organization must prepare for the pressures of operating as a public company. The internal memo comes ahead of an anticipated major IPO expected next year.",
       "source_name": "CNBC Top News",
       "source_url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
       "published_time": "2026-12-04T20:51:32+00:00",
       "impact_type": "Neutral",
-      "market_impact": "The announcement may signal upcoming market activity if the IPO proceeds.",
+      "market_impact": "Progress toward a large technology public offering could influence market sentiment and valuation benchmarks across the artificial intelligence sector.",
       "sectors_affected": [
-        "Technology"
+        "Technology",
+        "Financial Services"
       ],
       "category": "IPO",
-      "image_keywords": "openai ipo",
-      "image": "https://images.unsplash.com/photo-1782511795361-03fe29c538cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTR8fE9wZW5BSSUyMHRlbGxzJTIwZW1wbG95ZWVzJTIwbXVzdCUyMGxlYW4lMjBpbnRvfGVufDF8MHx8fDE3OTY1MjE3NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Brecht Corbeel on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@brechtcorbeel?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Brecht Corbeel</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_keywords": "artificial intelligence corporate office",
+      "image": "https://images.unsplash.com/photo-1748256467077-c75ef01579aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjJ8fGFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBjb3Jwb3JhdGUlMjBvZmZpY2V8ZW58MXwwfHx8MTc5NjUzNjY5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by TECNIC Bioprocess Solutions on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@tecnic?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">TECNIC Bioprocess Solutions</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 7,
-      "article_id": "a15",
-      "headline": "US natural gas futures fall on mild weather forecast",
-      "summary": "Natural gas futures fell due to a forecast of mild weather. The decline reflects expectations of lower demand.",
-      "source_name": "Investing.com Commodities",
-      "source_url": "https://www.investing.com/news/commodities-news/us-natural-gas-futures-fall-on-mild-weather-forecast-93CH-5067664",
-      "published_time": "2026-12-04T15:44:33+00:00",
+      "article_id": "a18",
+      "headline": "SEC charges Freedom Holding Corp. and CEO with fraud",
+      "summary": "The Securities and Exchange Commission filed fraud charges against US-listed Freedom Holding Corp. and its CEO Timur Turlov. The charges allege that the company and executive misled investors.",
+      "source_name": "SEC Press Releases",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "published_time": "2026-12-04T11:47:02+00:00",
       "impact_type": "Bearish",
-      "market_impact": "The drop may affect energy sector valuations and trading strategies.",
+      "market_impact": "Legal actions targeting listed holding companies may affect investor confidence and scrutiny toward cross-border financial entities.",
       "sectors_affected": [
-        "Energy"
+        "Financial Services",
+        "Banking"
       ],
-      "category": "Commodities",
-      "image_keywords": "natural gas futures",
-      "image": "https://images.unsplash.com/photo-1677069009892-b4db02514f7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjV8fG5hdHVyYWwlMjBnYXMlMjBmdXR1cmVzfGVufDF8MHx8fDE3OTY1MjE3NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Johanan Suarez on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@540shots?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Johanan Suarez</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "category": "Regulation",
+      "image_keywords": "legal fraud court building",
+      "image": "https://images.unsplash.com/photo-1577959806710-fac46f21e12d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTh8fGxlZ2FsJTIwZnJhdWQlMjBjb3VydCUyMGJ1aWxkaW5nfGVufDF8MHx8fDE3OTY1MzY2OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Carlos Torres on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@elcarito?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Carlos Torres</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 8,
-      "article_id": "a16",
-      "headline": "What should forex traders watch as Fed and SNB decisions loom? UBS weighs in",
-      "summary": "UBS provides guidance for forex traders ahead of Federal Reserve and Swiss National Bank decisions. The advice focuses on potential currency movements.",
-      "source_name": "Investing.com Forex",
-      "source_url": "https://www.investing.com/news/forex-news/what-should-forex-traders-watch-as-fed-and-snb-decisions-loom-ubs-weighs-in-5067348",
-      "published_time": "2026-12-04T13:10:38+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Traders may adjust positions based on upcoming central bank announcements.",
-      "sectors_affected": [
-        "Finance"
-      ],
-      "category": "Forex",
-      "image_keywords": "forex trading",
-      "image": "https://images.unsplash.com/photo-1745270917449-c2e2c5806586?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjJ8fGZvcmV4JTIwdHJhZGluZ3xlbnwxfDB8fHwxNzk2NTIxNzU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Arturo Añez on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@americanaez225?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Arturo Añez</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 9,
-      "article_id": "a12",
-      "headline": "Federal Reserve Board announces approval of application by First Bancorp",
-      "summary": "The Fed Board approved First Bancorp's application. The approval allows the bank to operate under regulatory oversight.",
+      "article_id": "a11",
+      "headline": "Federal Reserve Board approves application by First Bancorp",
+      "summary": "The Federal Reserve Board announced its formal regulatory approval of an application submitted by First Bancorp.",
       "source_name": "Federal Reserve",
       "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
       "published_time": "2026-12-04T21:30:00+00:00",
       "impact_type": "Neutral",
-      "market_impact": "The decision may influence banking sector regulatory dynamics.",
+      "market_impact": "Regulatory clearances of bank applications reflect ongoing administrative operations under Federal Reserve supervision.",
       "sectors_affected": [
-        "Banking"
+        "Banking",
+        "Financial Services"
       ],
       "category": "Federal Reserve",
-      "image_keywords": "federal reserve",
-      "image": "https://images.unsplash.com/photo-1722312445847-f34a7cfc3e8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8N3x8ZmVkZXJhbCUyMHJlc2VydmV8ZW58MXwwfHx8MTc5NjUyMTc1NHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Vihan Dalal on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@vihan_?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Vihan Dalal</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_keywords": "federal reserve bank building",
+      "image": "https://images.unsplash.com/photo-1723534791930-1dfe85c8d96b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NXx8ZmVkZXJhbCUyMHJlc2VydmUlMjBiYW5rJTIwYnVpbGRpbmd8ZW58MXwwfHx8MTc5NjUzNjY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Zoshua Colah on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@zoshuacolah?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Zoshua Colah</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 9,
+      "article_id": "a14",
+      "headline": "US natural gas futures slide on forecasts of mild weather",
+      "summary": "US natural gas futures traded lower as updated weather forecasts pointed toward milder conditions. Reduced anticipated heating demand typically dampens near-term fuel consumption expectations.",
+      "source_name": "Investing.com Commodities",
+      "source_url": "https://www.investing.com/news/commodities-news/us-natural-gas-futures-fall-on-mild-weather-forecast-93CH-5067664",
+      "published_time": "2026-12-04T15:44:33+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Milder seasonal temperature projections may continue to limit upward price momentum in regional gas contracts.",
+      "sectors_affected": [
+        "Energy",
+        "Utilities",
+        "Commodities"
+      ],
+      "category": "Commodities",
+      "image_keywords": "natural gas pipeline facility",
+      "image": "https://images.unsplash.com/photo-1780232579749-352522ed8a17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mnx8bmF0dXJhbCUyMGdhcyUyMHBpcGVsaW5lJTIwZmFjaWxpdHl8ZW58MXwwfHx8MTc5NjUzNjY5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Anton Borzenkov on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@borzenkov?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Anton Borzenkov</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 10,
+      "article_id": "a15",
+      "headline": "Currency markets look ahead to Federal Reserve and SNB rate decisions",
+      "summary": "Foreign exchange participants are preparing for upcoming policy announcements from the Federal Reserve and the Swiss National Bank. Analysts at UBS have outlined key considerations for traders tracking both central bank decisions.",
+      "source_name": "Investing.com Forex",
+      "source_url": "https://www.investing.com/news/forex-news/what-should-forex-traders-watch-as-fed-and-snb-decisions-loom-ubs-weighs-in-5067348",
+      "published_time": "2026-12-04T13:10:38+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Anticipation of major central bank policy paths may contribute to shifting volatility across key currency pairs.",
+      "sectors_affected": [
+        "Banking",
+        "Financial Services"
+      ],
+      "category": "Forex",
+      "image_keywords": "forex currency exchange chart",
+      "image": "https://images.unsplash.com/photo-1719464521902-4dc9595b182d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjN8fGZvcmV4JTIwY3VycmVuY3klMjBleGNoYW5nZSUyMGNoYXJ0fGVufDF8MHx8fDE3OTY1MzY2OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Jakub Żerdzicki on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@jakubzerdzicki?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jakub Żerdzicki</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     }
   ],
-  "ai_provider": "Groq",
+  "ai_provider": "Gemini",
   "date": "2026-12-06",
   "daily_blog": {
     "date": "2026-12-06",
-    "topic": "Cryptocurrency Market Sell-Off and Security Concerns",
-    "title": "Crypto Markets Face Sharp Downturn as AI and Security Fears Trigger Heavy Selling",
-    "slug": "crypto-markets-face-sharp-downturn-ai-security-fears",
-    "meta_description": "Bitcoin drops below $41,000 and breaches technical levels as emerging fears over AI encryption threats spark a broad cryptocurrency market sell-off.",
-    "excerpt": "A steep sell-off across digital assets has pushed Bitcoin below $41,000 and hit related equities, driven by mounting investor concerns over artificial intelligence and cryptographic security.",
-    "introduction": "Cryptocurrency markets experienced a sharp downturn heading into the weekend of December 6, 2026, marked by steep declines across major digital tokens and related equity names. Bitcoin slid below key thresholds, trading below $41,000 after dropping beneath the $50,000 mark and experiencing sharp percentage drops over consecutive sessions.\n\nThe swift retreat reflects both intensifying technical deterioration and widespread concern surrounding the security resilience of cryptographic networks. Investors responded to perceived threats that artificial intelligence capabilities could crack underlying encryption protocols, generating an abrupt shift in sentiment across the asset class.",
+    "topic": "Cryptocurrency Market Sell-Off and Cryptographic Security Concerns",
+    "title": "Cryptocurrency Rout Accelerates as Technical Signals and Security Fears Mount",
+    "slug": "bitcoin-crypto-selloff-ai-encryption-fears",
+    "meta_description": "Bitcoin drops below $41,000 as technical chart breakdowns and fears surrounding AI and quantum threats to encryption spark a broad digital asset rout.",
+    "excerpt": "A severe sell-off has swept across cryptocurrency markets, driving Bitcoin below $41,000 and triggering technical breakdown signals amid emerging concerns over cryptographic security.",
+    "introduction": "Digital asset markets experienced sharp downward volatility heading into the weekend, marked by steep declines across major cryptocurrencies and related equities. Bitcoin dropped below the $41,000 threshold, extending a rapid retreat that has seen the digital currency's value cut in half over the course of a single month and sink to a two-year low.\n\nThe widespread decline has not been limited to Bitcoin alone. Broad selling pressure quickly spilled over into the wider digital asset ecosystem, pulling down alternative tokens like Ethereum as well as publicly traded companies with direct cryptocurrency exposure. The downturn reflects a confluence of deteriorating technical market indicators and heightened fundamental anxieties regarding data security.",
     "sections": [
       {
-        "heading": "Severe Price Compression Across Digital Assets",
-        "body": "The scale of the retreat has significantly diminished market valuations across the digital asset ecosystem. Bitcoin was reported down 13.8% at $41,399, with prices cut in half over the span of a single month. The selling momentum extended through the weekend as prices traded below $41,000.\n\nThe decline was not confined to Bitcoin alone. Broader digital asset markets faced widespread pressure, illustrated by Ethereum falling 11% in a parallel rout. The synchronized downward moves demonstrate how quickly broad-based risk aversion can envelop the crypto sector once selling takes hold."
+        "heading": "Severe Price Compression Across the Crypto Complex",
+        "body": "The speed of the recent pullback has caught market participants' attention as Bitcoin broke through multiple key psychological levels in rapid succession. After slipping beneath $50,000 and $49,000, the token continued its downward slide, recording double-digit intraday drops—including single-session declines of 10% and 13.8%—to trade near $41,399 before dipping below $41,000.\n\nWhile Bitcoin later trimmed some losses to trade approximately 5% lower at points during the weekend session, overall momentum remained heavily skewed to the downside. The selling was echoed across other prominent cryptocurrencies, with Ethereum tumbling 11% during the rout, signaling broad-based liquidation rather than an isolated move in a single asset."
       },
       {
-        "heading": "Technical Deterioration and Moving Average Crossovers",
-        "body": "Alongside fundamental security concerns, technical signals reinforced negative market sentiment. On Friday, Bitcoin's 50-day moving average dropped below its 200-day moving average after the asset slipped below the $50,000 level.\n\nSuch moving average crossovers are closely watched by market technicians and systematic traders as indicators of ongoing momentum shifts. In this instance, the indicator triggered after a succession of declines, signaling that the intermediate trend had deteriorated relative to longer-term price patterns and portending potential for additional weakness."
+        "heading": "Technical Deterioration and Moving Average Crosses",
+        "body": "From a technical analysis perspective, the decline has triggered notable chart patterns watched closely by market analysts. Following the break below the $50,000 level, Bitcoin's 50-day moving average fell below its 200-day moving average. In market technical analysis, this specific moving average crossover is widely monitored by chartists as a pattern that portends the potential for further price losses.\n\nThe manifestation of this technical indicator after weeks of sustained selling reinforces the downward trend that has halved Bitcoin's market valuation over the past month. For systematic trading models and trend-following strategies, such technical triggers often contribute to automated de-risking or reduced exposure, exacerbating downward pressure during periods of thin liquidity."
       },
       {
-        "heading": "Emergence of AI and Quantum Security Concerns",
-        "body": "The primary catalyst cited in market reports for the accelerated sell-off is the emergence of security concerns tied to advanced computing capabilities. Specifically, market reports highlighted fears of artificial intelligence cracking encryption protocols, leading to what observers described as an existential crisis for the cryptocurrency.\n\nRelated fears concerning quantum computing also contributed to sharp market volatility, causing Bitcoin to trim some losses to trade 5% lower following an earlier wave of selling. The confluence of anxiety around AI capabilities and cryptographic vulnerability struck at the core technological assumptions underpinning decentralized networks."
+        "heading": "AI and Quantum Security Concerns Fuel Fundamental Anxiety",
+        "body": "Beyond purely technical chart dynamics, the market downturn has been heavily influenced by fundamental concerns regarding technological threats to cryptographic integrity. Reports indicate that Bitcoin has faced intensified pressure due to fears surrounding artificial intelligence and quantum computing capabilities potentially cracking the encryption structures that underpin blockchain networks.\n\nThese anxieties have been amplified as some of the world's largest technology companies have publicly urged organizations to update their encryption systems to defend against emerging computational capabilities. Because blockchain architecture relies fundamentally on cryptographic algorithms to secure transactions and wallet addresses, the prospect of advanced AI or quantum tools challenging these safeguards has introduced significant uncertainty among digital asset investors."
       },
       {
-        "heading": "Spillover Effects on Crypto-Exposed Equities",
-        "body": "The volatility in underlying token prices quickly reverberated into traditional equity markets. Stocks with direct business or balance sheet exposure to the cryptocurrency sector experienced declines alongside the slump below $49,000.\n\nThis transmission mechanism highlights the growing financial integration between digital assets and listed companies. When institutional or retail sentiment shifts sharply against core crypto assets, publicly traded businesses reliant on digital asset valuations and transaction activity frequently face immediate secondary market pressure."
+        "heading": "Spillover into Equities and Broader Financial Markets",
+        "body": "The ramifications of the cryptocurrency slump have extended into equity markets, particularly affecting shares of companies with balance sheet or operational exposure to the sector. Crypto-exposed stocks fell as token prices dropped below $49,000 and continued lower, highlighting the interconnectedness between digital asset valuations and related corporate equity pricing.\n\nAt the same time, broader equity markets have faced their own headwinds, with artificial intelligence-related technology stocks also experiencing pressure. The parallel declines across high-beta technology shares and digital assets demonstrate an environment where risk appetite has become increasingly sensitive to structural and technological uncertainties."
       },
       {
-        "heading": "Market Uncertainties and Evolving Dynamics",
-        "body": "While market participants have reacted swiftly to perceived cryptographic threats, the exact timeline, operational feasibility, and systemic countermeasures regarding artificial intelligence and quantum computing challenges remain active areas of uncertainty. Price action reflected sharp swings, with Bitcoin trimming losses during volatile trading intervals.\n\nThe speed and severity of the pullback illustrate how sensitive speculative asset classes remain to technological disruption narratives. Whether markets stabilize or face extended volatility will depend on how security developments and technical support levels evolve over coming trading cycles."
+        "heading": "Market Uncertainties and Structural Considerations",
+        "body": "The confluence of technical deterioration and security-related headlines presents significant uncertainties for market participants. While some market segments saw brief stabilization—such as Bitcoin paring losses from deeper intraday lows—the ongoing weekend trading showed that security concerns have not dissipated quickly.\n\nWhether organizations and blockchain developers can provide reassurance or implement updated encryption protocols remains an open question for the sector. Until clarity emerges regarding the real-world timeline and defensive countermeasures against AI- and quantum-driven encryption risks, price discovery across the digital asset space is likely to remain turbulent."
       }
     ],
     "key_takeaways": [
-      "Bitcoin fell below $41,000, cutting its value in half over the course of one month.",
-      "Concerns that artificial intelligence and quantum computing could crack encryption protocols drove intense market anxiety.",
-      "Bitcoin's 50-day moving average fell below its 200-day moving average following a drop beneath the $50,000 threshold.",
-      "The broader crypto complex weakened significantly, with Ethereum dropping 11% and crypto-exposed equities experiencing declines."
+      "Bitcoin fell below $41,000, having lost roughly half its value over the past month and touching a two-year low.",
+      "A major technical warning signal was triggered when Bitcoin's 50-day moving average crossed below its 200-day moving average following a break under $50,000.",
+      "Selling was driven in part by fears that advancements in artificial intelligence and quantum computing could threaten cryptographic encryption systems.",
+      "The downturn spread across the sector, pulling Ethereum down 11% and weighing on publicly traded, crypto-exposed stocks."
     ],
-    "conclusion": "The December 2026 cryptocurrency retreat highlights how structural and technical vulnerabilities can rapidly converge to pressure digital asset valuations. Driven by profound questions regarding encryption integrity in an era of advancing artificial intelligence, alongside clear technical breakdowns, the downturn underscores the distinct risk profile of the crypto sector. Market participants continue to navigate these swift revaluations as the industry confronts both theoretical technological threats and practical market liquidity shifts.",
+    "conclusion": "The sharp drop in cryptocurrency valuations underscores the acute sensitivity of digital asset markets to both mechanical technical triggers and fundamental security perceptions. With Bitcoin falling below $41,000 and key moving averages signaling prolonged weakness, the sector faces a challenging combination of chart-based momentum loss and technological scrutiny. As major tech companies emphasize the need to update encryption systems, the digital asset ecosystem faces an important test in addressing computational risks while navigating sustained market volatility.",
     "sources": [
       {
         "article_id": "a1",
@@ -245,28 +279,28 @@
       },
       {
         "article_id": "a10",
-        "title": "Ethereum Falls 11% In Rout",
-        "source_name": "Investing.com Crypto",
-        "source_url": "https://www.investing.com/news/cryptocurrency-news/ethereum-falls-11-in-rout-5068257",
-        "published_time": "2026-12-04T22:47:03+00:00"
-      },
-      {
-        "article_id": "a11",
         "title": "Bitcoin slumps below $49k, crypto-exposed stocks fall amid AI security fears",
         "source_name": "Investing.com Crypto",
         "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
         "published_time": "2026-12-04T22:00:54+00:00"
+      },
+      {
+        "article_id": "a19",
+        "title": "Bitcoin hits two-year low over AI encryption fears",
+        "source_name": "BBC Business",
+        "source_url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+        "published_time": "2026-12-04T10:09:32+00:00"
       }
     ],
     "provider": "Gemini",
-    "featured_image": "https://images.unsplash.com/photo-1622790698141-94e30457ef12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTh8fENyeXB0b2N1cnJlbmN5JTIwTWFya2V0JTIwU2VsbCUyME9mZiUyMGFuZCUyMFNlY3VyaXR5JTIwQ29uY2VybnN8ZW58MXwwfHx8MTc5NjUyMTc1NHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "featured_image_credit": "Photo by Kanchanara on Unsplash",
-    "featured_image_credit_html": "<a href=\"https://unsplash.com/@kanchanara?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kanchanara</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>",
+    "featured_image": "https://images.unsplash.com/photo-1744473534558-efcd1664d14f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjJ8fENyeXB0b2N1cnJlbmN5JTIwTWFya2V0JTIwU2VsbCUyME9mZiUyMGFuZCUyMENyeXB0b2dyYXBoaWMlMjBTZWN1cml0eSUyMENvbmNlcm5zfGVufDF8MHx8fDE3OTY1MzY2OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "featured_image_credit": "Photo by Jakub Żerdzicki on Unsplash",
+    "featured_image_credit_html": "<a href=\"https://unsplash.com/@jakubzerdzicki?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jakub Żerdzicki</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>",
     "featured_image_fallback": false
   },
-  "generated_at_utc": "2026-12-06T01:48:18.469975+00:00",
-  "generated_at_local": "2026-12-06 07:18:18 +0530",
-  "article_count_collected": 25,
+  "generated_at_utc": "2026-12-06T05:56:22.318027+00:00",
+  "generated_at_local": "2026-12-06 11:26:22 +0530",
+  "article_count_collected": 24,
   "feed_status": [
     {
       "source": "BBC Business",
@@ -296,7 +330,7 @@
     {
       "source": "Bloomberg Markets",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "source": "Investing.com Markets",
