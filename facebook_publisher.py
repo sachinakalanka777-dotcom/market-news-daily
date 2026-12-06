@@ -1,3 +1,4 @@
+
 import logging
 import os
 import requests
@@ -20,47 +21,86 @@ def get_credentials():
     return page_id, access_token
 
 
+def log_api_error(response, action):
+    """Log Facebook API errors without exposing access tokens."""
+
+    try:
+        error_data = response.json().get("error", {})
+        error_message = error_data.get("message", response.text[:1000])
+        error_code = error_data.get("code", "unknown")
+        error_subcode = error_data.get("error_subcode", "unknown")
+
+        LOG.error(
+            "Facebook %s failed: HTTP %s | Code: %s | Subcode: %s | Message: %s",
+            action,
+            response.status_code,
+            error_code,
+            error_subcode,
+            error_message,
+        )
+
+    except (ValueError, AttributeError):
+        LOG.error(
+            "Facebook %s failed: HTTP %s | %s",
+            action,
+            response.status_code,
+            response.text[:1000],
+        )
+
+
 def publish_page_post(message, link=None, image_url=None):
     page_id, access_token = get_credentials()
 
     if image_url:
         url = f"{BASE_URL}/{GRAPH_API_VERSION}/{page_id}/photos"
+
         payload = {
             "url": image_url,
             "caption": message,
             "access_token": access_token,
         }
+
     else:
         url = f"{BASE_URL}/{GRAPH_API_VERSION}/{page_id}/feed"
+
         payload = {
             "message": message,
             "access_token": access_token,
         }
+
         if link:
             payload["link"] = link
 
-    response = requests.post(url, data=payload, timeout=30)
+    response = requests.post(
+        url,
+        data=payload,
+        timeout=30,
+    )
 
     if not response.ok:
-        LOG.error(
-            "Facebook API error: HTTP %s - %s",
-            response.status_code,
-            response.text[:1000],
-        )
-
-    response.raise_for_status()
+        log_api_error(response, "post publishing")
+        response.raise_for_status()
 
     result = response.json()
+
     post_id = result.get("post_id") or result.get("id")
 
     if not post_id:
-        raise RuntimeError("Facebook did not return a post ID")
+        raise RuntimeError(
+            "Facebook did not return a post ID"
+        )
 
-    LOG.info("Facebook post published: %s", post_id)
+    LOG.info(
+        "Facebook post published successfully: %s",
+        post_id,
+    )
+
     return post_id
 
 
 def already_published(marker):
+    """Check whether a matching post already exists."""
+
     page_id, access_token = get_credentials()
 
     url = f"{BASE_URL}/{GRAPH_API_VERSION}/{page_id}/feed"
@@ -74,26 +114,41 @@ def already_published(marker):
         },
         timeout=30,
     )
-    response.raise_for_status()
 
-    for post in response.json().get("data", []):
-        if marker in (post.get("message") or ""):
-            LOG.info("Facebook post already exists: %s", marker)
+    if not response.ok:
+        log_api_error(response, "duplicate post check")
+        response.raise_for_status()
+
+    posts = response.json().get("data", [])
+
+    for post in posts:
+        message = post.get("message") or ""
+
+        if marker in message:
+            LOG.info(
+                "Facebook post already exists: %s",
+                marker,
+            )
             return True
 
     return False
 
 
 def publish_daily_posts(data):
+
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
     stories = data.get("stories", [])
     published = []
 
     # 1. Daily News post
+
     if stories:
+
         marker = f"[MarketPulse-News-{today}]"
 
         if not already_published(marker):
+
             lines = [
                 "🌍 MARKETPULSE DAILY MARKET BRIEFING",
                 f"📅 {today}",
@@ -101,13 +156,22 @@ def publish_daily_posts(data):
             ]
 
             for story in stories[:5]:
-                headline = story.get("headline", "").strip()
-                summary = story.get("summary", "").strip()
+
+                headline = (
+                    story.get("headline") or ""
+                ).strip()
+
+                summary = (
+                    story.get("summary") or ""
+                ).strip()
 
                 if headline:
+
                     lines.append(f"🔹 {headline}")
+
                     if summary:
                         lines.append(summary)
+
                     lines.append("")
 
             lines.extend([
@@ -126,54 +190,75 @@ def publish_daily_posts(data):
             )
 
             if not news_image:
+
                 LOG.warning(
-                    "No news image available. Facebook news post skipped."
+                    "No news image available. "
+                    "Facebook news post skipped."
                 )
+
             else:
+
                 post_id = publish_page_post(
                     "\n".join(lines),
                     image_url=news_image,
                 )
+
                 published.append(post_id)
 
     # 2. Daily Blog post
+
     blog = data.get("daily_blog")
 
     if blog and blog.get("slug") and blog.get("title"):
-        blog_url = f"{SITE_URL}/blog/{blog['slug']}/"
-        marker = f"[MarketPulse-Blog-{blog['slug']}]"
+
+        blog_url = (
+            f"{SITE_URL}/blog/{blog['slug']}/"
+        )
+
+        marker = (
+            f"[MarketPulse-Blog-{blog['slug']}]"
+        )
 
         if not already_published(marker):
+
             message = (
                 "📊 MARKETPULSE DAILY MARKET ANALYSIS\n\n"
                 f"{blog['title']}\n\n"
                 f"{blog.get('excerpt', '')}\n\n"
-                f"Read the full analysis:\n{blog_url}\n\n"
+                f"Read the full analysis:\n"
+                f"{blog_url}\n\n"
                 f"{marker}"
             )
 
             blog_image = blog.get("featured_image")
 
             if not blog_image:
+
                 LOG.warning(
-                    "No blog featured image available. Blog post skipped."
+                    "No blog featured image available. "
+                    "Facebook blog post skipped."
                 )
+
             else:
+
                 post_id = publish_page_post(
                     message,
                     link=blog_url,
                     image_url=blog_image,
                 )
+
                 published.append(post_id)
 
     LOG.info(
         "Facebook publishing completed. New posts: %d",
         len(published),
     )
+
     return published
 
 
 if __name__ == "__main__":
+
     import json
     import sys
 
@@ -189,11 +274,21 @@ if __name__ == "__main__":
     )
 
     try:
-        with open(payload_file, "r", encoding="utf-8") as file:
+
+        with open(
+            payload_file,
+            "r",
+            encoding="utf-8",
+        ) as file:
+
             data = json.load(file)
 
         publish_daily_posts(data)
 
     except Exception:
-        LOG.exception("Facebook publishing failed.")
+
+        LOG.exception(
+            "Facebook publishing failed."
+        )
+
         sys.exit(1)
