@@ -87,3 +87,10 @@ jobs:
           publish_branch: gh-pages
           cname: marketpulsenews.online
           force_orphan: false
+
+      - name: Publish News and Blog to Facebook
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+        run: python facebook_publisher.py data/facebook_payload.json
+        continue-on-error: true

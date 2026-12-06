@@ -109,5 +109,12 @@ def main():
     build_site(data, date_str)
     LOG.info("MarketPulse website generated successfully.")
 
+    # Save public news/blog data for the Facebook publishing step
+    os.makedirs("data", exist_ok=True)
+    with open("data/facebook_payload.json", "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+    LOG.info("Facebook publishing payload prepared.")
+
 if __name__ == "__main__":
     main()
