@@ -1,9 +1,17 @@
 
+import json
 import logging
 import os
+import sys
+from datetime import datetime, date, time, timedelta, timezone
+from zoneinfo import ZoneInfo
+
 import requests
-import json
-from datetime import datetime, timezone
+
+
+# --------------------------------------------------
+# CONFIGURATION
+# --------------------------------------------------
 
 LOG = logging.getLogger("marketpulse.facebook")
 
@@ -11,322 +19,713 @@ GRAPH_API_VERSION = "v27.0"
 BASE_URL = "https://graph.facebook.com"
 SITE_URL = "https://marketpulsenews.online"
 
+US_TZ = ZoneInfo("America/New_York")
+SL_TZ = ZoneInfo("Asia/Colombo")
 
-def get_credentials():
+REQUEST_TIMEOUT = 40
+
+NEWS_START_HOUR = 9
+NEWS_START_MINUTE = 0
+NEWS_INTERVAL_MINUTES = 30
+
+BLOG_HOUR = 16
+BLOG_MINUTE = 30
+
+MAX_IMAGE_AGE_HOURS = 23
+
+
+# --------------------------------------------------
+# LOGGING
+# --------------------------------------------------
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s %(levelname)s: %(message)s"
+)
+
+
+# --------------------------------------------------
+# FACEBOOK CONFIGURATION
+# --------------------------------------------------
+
+def get_facebook_config():
+
     page_id = os.getenv("FB_PAGE_ID")
     access_token = os.getenv("FB_PAGE_ACCESS_TOKEN")
 
     if not page_id or not access_token:
-        raise RuntimeError("Facebook Page credentials are missing")
+        raise RuntimeError(
+            "FB_PAGE_ID or FB_PAGE_ACCESS_TOKEN is missing"
+        )
 
     return page_id, access_token
 
 
-def log_api_error(response, action):
-    """Log Facebook API errors without exposing access tokens."""
+def graph_url(endpoint):
 
-    try:
-        error_data = response.json().get("error", {})
-        error_message = error_data.get("message", response.text[:1000])
-        error_code = error_data.get("code", "unknown")
-        error_subcode = error_data.get("error_subcode", "unknown")
+    return (
+        f"{BASE_URL}/{GRAPH_API_VERSION}/"
+        f"{endpoint.lstrip('/')}"
+    )
 
+
+# --------------------------------------------------
+# FACEBOOK API REQUEST
+# --------------------------------------------------
+
+def graph_get(endpoint, params=None):
+
+    _, access_token = get_facebook_config()
+
+    request_params = dict(params or {})
+    request_params["access_token"] = access_token
+
+    response = requests.get(
+        graph_url(endpoint),
+        params=request_params,
+        timeout=REQUEST_TIMEOUT
+    )
+
+    if not response.ok:
         LOG.error(
-            "Facebook %s failed: HTTP %s | Code: %s | Subcode: %s | Message: %s",
-            action,
+            "Facebook GET failed: HTTP %s | %s",
             response.status_code,
-            error_code,
-            error_subcode,
-            error_message,
+            response.text[:1500]
         )
 
-    except (ValueError, AttributeError):
+    response.raise_for_status()
+
+    result = response.json()
+
+    if "error" in result:
+        raise RuntimeError(
+            f"Facebook API error: {result['error']}"
+        )
+
+    return result
+
+
+def graph_post(endpoint, data):
+
+    _, access_token = get_facebook_config()
+
+    post_data = dict(data)
+    post_data["access_token"] = access_token
+
+    response = requests.post(
+        graph_url(endpoint),
+        data=post_data,
+        timeout=REQUEST_TIMEOUT
+    )
+
+    if not response.ok:
         LOG.error(
-            "Facebook %s failed: HTTP %s | %s",
-            action,
+            "Facebook POST failed: HTTP %s | %s",
             response.status_code,
-            response.text[:1000],
+            response.text[:1500]
         )
 
+    response.raise_for_status()
 
+    result = response.json()
 
-def publish_page_post(message, link=None, image_url=None):
-    page_id, access_token = get_credentials()
-
-    if image_url:
-        # Step 1: Upload photo without publishing it.
-        photo_url = (
-            f"{BASE_URL}/{GRAPH_API_VERSION}/{page_id}/photos"
+    if "error" in result:
+        raise RuntimeError(
+            f"Facebook API error: {result['error']}"
         )
 
-        photo_payload = {
+    return result
+
+
+# --------------------------------------------------
+# DUPLICATE POST CHECK
+# --------------------------------------------------
+
+def get_edge_posts(endpoint, params=None):
+
+    posts = []
+
+    result = graph_get(endpoint, params=params)
+
+    posts.extend(result.get("data", []))
+
+    # Read additional pages if Facebook provides them.
+    next_url = result.get("paging", {}).get("next")
+
+    page_count = 0
+
+    while next_url and page_count < 10:
+
+        response = requests.get(
+            next_url,
+            timeout=REQUEST_TIMEOUT
+        )
+
+        response.raise_for_status()
+
+        result = response.json()
+
+        posts.extend(result.get("data", []))
+
+        next_url = result.get("paging", {}).get("next")
+        page_count += 1
+
+    return posts
+
+
+def get_existing_markers():
+
+    page_id, _ = get_facebook_config()
+
+    LOG.info("Checking existing Facebook posts...")
+
+    published_posts = get_edge_posts(
+        f"{page_id}/feed",
+        params={
+            "fields": "id,message",
+            "limit": 100
+        }
+    )
+
+    scheduled_posts = get_edge_posts(
+        f"{page_id}/scheduled_posts"
+    )
+
+    existing_markers = set()
+
+    all_posts = published_posts + scheduled_posts
+
+    for post in all_posts:
+
+        message = post.get("message", "")
+
+        # Scheduled posts may return only their IDs.
+        if not message and post.get("id"):
+
+            try:
+                details = graph_get(
+                    post["id"],
+                    params={"fields": "message"}
+                )
+
+                message = details.get("message", "")
+
+            except Exception:
+
+                LOG.warning(
+                    "Could not read scheduled post: %s",
+                    post.get("id")
+                )
+
+                continue
+
+        if message:
+
+            for line in message.splitlines():
+
+                marker = line.strip()
+
+                if marker.startswith("[MarketPulse-"):
+                    existing_markers.add(marker)
+
+    LOG.info(
+        "Existing published/scheduled markers found: %d",
+        len(existing_markers)
+    )
+
+    return existing_markers
+
+
+# --------------------------------------------------
+# SCHEDULE TIME
+# --------------------------------------------------
+
+def get_target_date():
+
+    # Workflow runs at 06:00 Sri Lanka time.
+    # At that time, the US Eastern calendar date
+    # is normally the previous date.
+    current_et = datetime.now(US_TZ)
+
+    return current_et.date() + timedelta(days=1)
+
+
+def get_schedule_datetime(target_date, hour, minute):
+
+    return datetime.combine(
+        target_date,
+        time(hour, minute),
+        tzinfo=US_TZ
+    )
+
+
+def get_schedule_timestamp(schedule_datetime):
+
+    now_utc = datetime.now(timezone.utc)
+
+    schedule_utc = schedule_datetime.astimezone(timezone.utc)
+
+    seconds_until_post = (
+        schedule_utc - now_utc
+    ).total_seconds()
+
+    if seconds_until_post < 600:
+        raise ValueError(
+            "Scheduled time must be at least 10 minutes ahead"
+        )
+
+    timestamp = int(schedule_utc.timestamp())
+
+    return timestamp, seconds_until_post
+
+
+# --------------------------------------------------
+# PHOTO UPLOAD
+# --------------------------------------------------
+
+def upload_temporary_photo(image_url):
+
+    page_id, _ = get_facebook_config()
+
+    result = graph_post(
+        f"{page_id}/photos",
+        {
             "url": image_url,
             "published": "false",
-            "access_token": access_token,
+            "temporary": "true"
         }
+    )
 
-        photo_response = requests.post(
-            photo_url,
-            data=photo_payload,
-            timeout=60,
+    photo_id = result.get("id")
+
+    if not photo_id:
+        raise RuntimeError(
+            "Facebook photo upload returned no photo ID"
         )
 
-        if not photo_response.ok:
-            log_api_error(photo_response, "photo upload")
-            photo_response.raise_for_status()
+    LOG.info(
+        "Facebook temporary photo uploaded: %s",
+        photo_id
+    )
 
-        photo_result = photo_response.json()
-        photo_id = photo_result.get("id")
+    return photo_id
 
-        if not photo_id:
-            raise RuntimeError(
-                "Facebook did not return a photo ID"
+
+# --------------------------------------------------
+# SCHEDULE FACEBOOK POST
+# --------------------------------------------------
+
+def schedule_facebook_post(
+    message,
+    schedule_datetime,
+    link=None,
+    image_url=None
+):
+
+    page_id, _ = get_facebook_config()
+
+    timestamp, seconds_until_post = (
+        get_schedule_timestamp(schedule_datetime)
+    )
+
+    post_data = {
+        "message": message,
+        "published": "false",
+        "scheduled_publish_time": timestamp,
+        "unpublished_content_type": "SCHEDULED"
+    }
+
+    photo_id = None
+
+    if image_url and image_url.startswith(("https://", "http://")):
+
+        if seconds_until_post <= MAX_IMAGE_AGE_HOURS * 3600:
+
+            try:
+                photo_id = upload_temporary_photo(image_url)
+
+            except Exception:
+                LOG.exception(
+                    "Photo upload failed. "
+                    "Trying to schedule this post without an image."
+                )
+
+        else:
+            LOG.warning(
+                "Photo not uploaded because the scheduled time "
+                "is more than %d hours away.",
+                MAX_IMAGE_AGE_HOURS
             )
 
-        LOG.info(
-            "Facebook photo uploaded successfully: %s",
-            photo_id,
-        )
+    if photo_id:
 
-        # Step 2: Publish the photo as a Page feed post.
-        feed_url = (
-            f"{BASE_URL}/{GRAPH_API_VERSION}/{page_id}/feed"
-        )
-
-        feed_payload = {
-            "message": message,
-            "attached_media": json.dumps([
-                {"media_fbid": photo_id}
-            ]),
-            "access_token": access_token,
-        }
-
-        feed_response = requests.post(
-            feed_url,
-            data=feed_payload,
-            timeout=60,
-        )
-
-    else:
-        feed_url = (
-            f"{BASE_URL}/{GRAPH_API_VERSION}/{page_id}/feed"
-        )
-
-        feed_payload = {
-            "message": message,
-            "access_token": access_token,
-        }
+        post_data["attached_media"] = json.dumps([
+            {"media_fbid": photo_id}
+        ])
 
         if link:
-            feed_payload["link"] = link
+            post_data["message"] += f"\n\nRead more: {link}"
 
-        feed_response = requests.post(
-            feed_url,
-            data=feed_payload,
-            timeout=60,
-        )
+    elif link:
 
-    if not feed_response.ok:
-        log_api_error(feed_response, "feed post publishing")
-        feed_response.raise_for_status()
+        post_data["link"] = link
 
-    result = feed_response.json()
+    result = graph_post(
+        f"{page_id}/feed",
+        post_data
+    )
+
     post_id = result.get("id")
 
     if not post_id:
         raise RuntimeError(
-            "Facebook did not return a feed post ID"
+            "Facebook did not return a scheduled post ID"
         )
 
     LOG.info(
-        "Facebook feed post published successfully: %s",
+        "Facebook post scheduled successfully: %s | %s",
         post_id,
+        schedule_datetime.strftime(
+            "%Y-%m-%d %I:%M %p %Z"
+        )
     )
 
     return post_id
 
 
-def already_published(marker):
-    """Check whether a matching post already exists."""
+# --------------------------------------------------
+# STORY CONTENT
+# --------------------------------------------------
 
-    page_id, access_token = get_credentials()
+def build_story_message(story, marker, archive_url):
 
-    url = f"{BASE_URL}/{GRAPH_API_VERSION}/{page_id}/feed"
+    headline = story.get("headline", "Market Update")
+    summary = story.get("summary", "")
 
-    response = requests.get(
-        url,
-        params={
-            "fields": "id,message",
-            "limit": 50,
-            "access_token": access_token,
-        },
-        timeout=30,
+    source_name = story.get("source_name", "")
+
+    category = story.get("category", "Markets")
+
+    market_impact = story.get("market_impact", "")
+
+    lines = [
+        marker,
+        f"🌍 {headline}",
+        "",
+        summary
+    ]
+
+    if market_impact:
+        lines.extend([
+            "",
+            f"📊 Market Impact: {market_impact}"
+        ])
+
+    if source_name:
+        lines.extend([
+            "",
+            f"📰 Source: {source_name}"
+        ])
+
+    lines.extend([
+        "",
+        f"📌 Category: {category}",
+        "",
+        f"Read the latest market briefing:",
+        archive_url,
+        "",
+        "#MarketPulseNews #GlobalMarkets #FinancialNews"
+    ])
+
+    return "\n".join(
+        line for line in lines if line is not None
     )
 
-    if not response.ok:
-        log_api_error(response, "duplicate post check")
-        response.raise_for_status()
 
-    posts = response.json().get("data", [])
+# --------------------------------------------------
+# BLOG CONTENT
+# --------------------------------------------------
 
-    for post in posts:
-        message = post.get("message") or ""
+def build_blog_message(blog, marker, blog_url):
 
-        if marker in message:
-            LOG.info(
-                "Facebook post already exists: %s",
-                marker,
-            )
-            return True
+    title = blog.get("title", "Daily Market Analysis")
 
-    return False
+    excerpt = blog.get("excerpt", "")
 
+    lines = [
+        marker,
+        f"📈 {title}",
+        "",
+        excerpt,
+        "",
+        "Read today's market analysis:",
+        blog_url,
+        "",
+        "#MarketPulseNews #MarketAnalysis #Investing"
+    ]
+
+    return "\n".join(
+        line for line in lines if line is not None
+    )
+
+
+# --------------------------------------------------
+# PUBLISH ALL DAILY POSTS
+# --------------------------------------------------
 
 def publish_daily_posts(data):
 
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-
     stories = data.get("stories", [])
-    published = []
-
-    # 1. Daily News post
-
-    if stories:
-
-        marker = f"[MarketPulse-News-{today}]"
-
-        if not already_published(marker):
-
-            lines = [
-                "🌍 MARKETPULSE DAILY MARKET BRIEFING",
-                f"📅 {today}",
-                "",
-            ]
-
-            for story in stories[:5]:
-
-                headline = (
-                    story.get("headline") or ""
-                ).strip()
-
-                summary = (
-                    story.get("summary") or ""
-                ).strip()
-
-                if headline:
-
-                    lines.append(f"🔹 {headline}")
-
-                    if summary:
-                        lines.append(summary)
-
-                    lines.append("")
-
-            lines.extend([
-                "Read the latest global financial market news:",
-                SITE_URL,
-                marker,
-            ])
-
-            news_image = next(
-                (
-                    story.get("image")
-                    for story in stories[:5]
-                    if story.get("image")
-                ),
-                None,
-            )
-
-            if not news_image:
-
-                LOG.warning(
-                    "No news image available. "
-                    "Facebook news post skipped."
-                )
-
-            else:
-
-                post_id = publish_page_post(
-                    "\n".join(lines),
-                    image_url=news_image,
-                )
-
-                published.append(post_id)
-
-    # 2. Daily Blog post
 
     blog = data.get("daily_blog")
 
-    if blog and blog.get("slug") and blog.get("title"):
+    if not isinstance(stories, list):
+        raise ValueError(
+            "Facebook payload stories must be a list"
+        )
 
-        blog_url = (
-            f"{SITE_URL}/blog/{blog['slug']}/"
+    if not stories and not blog:
+        LOG.warning("No news stories or blog available.")
+        return
+
+    page_id, _ = get_facebook_config()
+
+    existing_markers = get_existing_markers()
+
+    target_date = get_target_date()
+
+    current_sl_date = datetime.now(SL_TZ).date()
+
+    archive_date = (
+        data.get("date")
+        or data.get("date_str")
+        or current_sl_date.isoformat()
+    )
+
+    archive_url = (
+        f"{SITE_URL}/archive/{archive_date}/"
+    )
+
+    LOG.info(
+        "Target US Eastern date: %s",
+        target_date.isoformat()
+    )
+
+    LOG.info(
+        "Stories received: %d",
+        len(stories)
+    )
+
+    scheduled_count = 0
+    skipped_count = 0
+    failed_count = 0
+
+    # --------------------------------------------------
+    # NEWS POSTS
+    # --------------------------------------------------
+
+    for index, story in enumerate(stories):
+
+        if not isinstance(story, dict):
+            LOG.warning(
+                "Skipping invalid story at position %d",
+                index + 1
+            )
+            skipped_count += 1
+            continue
+
+        headline = story.get(
+            "headline",
+            f"Market Update {index + 1}"
         )
 
         marker = (
-            f"[MarketPulse-Blog-{blog['slug']}]"
+            f"[MarketPulse-News-{archive_date}-{index + 1:02d}]"
         )
 
-        if not already_published(marker):
+        if marker in existing_markers:
 
-            message = (
-                "📊 MARKETPULSE DAILY MARKET ANALYSIS\n\n"
-                f"{blog['title']}\n\n"
-                f"{blog.get('excerpt', '')}\n\n"
-                f"Read the full analysis:\n"
-                f"{blog_url}\n\n"
-                f"{marker}"
+            LOG.info(
+                "Skipping duplicate news post: %s",
+                headline
             )
 
-            blog_image = blog.get("featured_image")
+            skipped_count += 1
+            continue
 
-            if not blog_image:
+        schedule_minutes = (
+            NEWS_START_HOUR * 60
+            + NEWS_START_MINUTE
+            + index * NEWS_INTERVAL_MINUTES
+        )
 
-                LOG.warning(
-                    "No blog featured image available. "
-                    "Facebook blog post skipped."
-                )
+        schedule_hour = schedule_minutes // 60
+        schedule_minute = schedule_minutes % 60
 
-            else:
+        if schedule_hour >= 24:
+            LOG.error(
+                "No available schedule slot for story %d",
+                index + 1
+            )
+            failed_count += 1
+            continue
 
-                post_id = publish_page_post(
-                    message,
+        schedule_datetime = get_schedule_datetime(
+            target_date,
+            schedule_hour,
+            schedule_minute
+        )
+
+        image_url = story.get("image")
+
+        message = build_story_message(
+            story,
+            marker,
+            archive_url
+        )
+
+        LOG.info(
+            "Scheduling news %d/%d: %s",
+            index + 1,
+            len(stories),
+            headline
+        )
+
+        try:
+
+            schedule_facebook_post(
+                message=message,
+                schedule_datetime=schedule_datetime,
+                link=archive_url,
+                image_url=image_url
+            )
+
+            scheduled_count += 1
+            existing_markers.add(marker)
+
+        except Exception:
+
+            LOG.exception(
+                "Failed to schedule news post: %s",
+                headline
+            )
+
+            failed_count += 1
+
+    # --------------------------------------------------
+    # DAILY BLOG POST
+    # --------------------------------------------------
+
+    if isinstance(blog, dict) and blog.get("slug"):
+
+        blog_slug = blog["slug"]
+
+        marker = f"[MarketPulse-Blog-{archive_date}-{blog_slug}]"
+
+        if marker in existing_markers:
+
+            LOG.info(
+                "Skipping duplicate blog post: %s",
+                blog_slug
+            )
+
+            skipped_count += 1
+
+        else:
+
+            blog_url = (
+                f"{SITE_URL}/blog/{blog_slug}/"
+            )
+
+            blog_schedule = get_schedule_datetime(
+                target_date,
+                BLOG_HOUR,
+                BLOG_MINUTE
+            )
+
+            message = build_blog_message(
+                blog,
+                marker,
+                blog_url
+            )
+
+            image_url = blog.get("featured_image")
+
+            LOG.info(
+                "Scheduling daily blog: %s",
+                blog.get("title", blog_slug)
+            )
+
+            try:
+
+                schedule_facebook_post(
+                    message=message,
+                    schedule_datetime=blog_schedule,
                     link=blog_url,
-                    image_url=blog_image,
+                    image_url=image_url
                 )
 
-                published.append(post_id)
+                scheduled_count += 1
+                existing_markers.add(marker)
 
-    LOG.info(
-        "Facebook publishing completed. New posts: %d",
-        len(published),
-    )
+            except Exception:
 
-    return published
+                LOG.exception(
+                    "Failed to schedule daily blog"
+                )
+
+                failed_count += 1
+
+    else:
+
+        LOG.info(
+            "No daily blog available. Blog scheduling skipped."
+        )
+
+    # --------------------------------------------------
+    # SUMMARY
+    # --------------------------------------------------
+
+    LOG.info("------------------------------------")
+    LOG.info("FACEBOOK SCHEDULING SUMMARY")
+    LOG.info("Scheduled successfully: %d", scheduled_count)
+    LOG.info("Skipped: %d", skipped_count)
+    LOG.info("Failed: %d", failed_count)
+    LOG.info("------------------------------------")
 
 
-if __name__ == "__main__":
+# --------------------------------------------------
+# MAIN
+# --------------------------------------------------
 
-    import json
-    import sys
+def main():
 
-    logging.basicConfig(
-        level=logging.INFO,
-        format="%(asctime)s %(levelname)s: %(message)s",
-    )
+    if len(sys.argv) < 2:
 
-    payload_file = (
-        sys.argv[1]
-        if len(sys.argv) > 1
-        else "data/facebook_payload.json"
-    )
+        print(
+            "Usage: python facebook_publisher.py "
+            "data/facebook_payload.json"
+        )
+
+        sys.exit(1)
+
+    payload_path = sys.argv[1]
+
+    if not os.path.exists(payload_path):
+
+        LOG.error(
+            "Facebook payload file not found: %s",
+            payload_path
+        )
+
+        sys.exit(1)
 
     try:
 
         with open(
-            payload_file,
+            payload_path,
             "r",
-            encoding="utf-8",
+            encoding="utf-8"
         ) as file:
 
             data = json.load(file)
@@ -336,7 +735,11 @@ if __name__ == "__main__":
     except Exception:
 
         LOG.exception(
-            "Facebook publishing failed."
+            "Facebook publishing process failed"
         )
 
         sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
