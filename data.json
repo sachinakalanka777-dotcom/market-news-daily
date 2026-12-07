@@ -1,160 +1,198 @@
 {
-  "market_overview": "The Federal Reserve is expected to raise rates by 25 basis points this week, while Asian stocks fell for a second day amid weak AI sentiment. Gold and Bitcoin have seen gains, reflecting concerns over higher borrowing costs and security upgrades.",
+  "market_overview": "The Federal Reserve is expected to raise rates by 25 basis points this week, reflecting gradual disinflation. Global markets are monitoring the Fed’s stance closely as it could influence bond yields and commodity prices.",
   "stories": [
     {
       "rank": 1,
       "article_id": "a0",
       "headline": "Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike",
-      "summary": "Oxford Economics forecasts a 25 basis point Fed rate hike this week. The outlook is based on gradual disinflation. Market participants are watching for confirmation.",
+      "summary": "Oxford Economics’ Louise Loo forecasts a 25 basis point Fed rate hike this week, citing gradual disinflation. The outlook reflects uncertainty in the path of U.S. monetary policy. Market participants are monitoring the Fed's stance closely.",
       "source_name": "Bloomberg Markets",
       "source_url": "https://www.bloomberg.com/news/videos/2026-12-07/oxford-economics-loo-sees-quarter-point-fed-rate-hike-video",
       "published_time": "2026-12-07T00:40:00+00:00",
       "impact_type": "Neutral",
-      "market_impact": "The anticipated rate hike could influence bond yields and equity valuations, but the exact effect remains uncertain.",
+      "market_impact": "Could influence bond yields and market volatility.",
       "sectors_affected": [
-        "Banking",
-        "Financial Services"
+        "Banking"
       ],
       "category": "Federal Reserve",
-      "image_keywords": "Fed rate hike",
-      "image": "https://images.unsplash.com/photo-1583752028088-91e3e9880b46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OHx8RmVkJTIwcmF0ZSUyMGhpa2V8ZW58MXwwfHx8MTc5NjYwODQ1MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Jamie Street on Unsplash",
+      "image_keywords": "Fed building rates",
+      "image": "https://images.unsplash.com/photo-1615505451683-2c3d99c54bfc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTh8fEZlZCUyMGJ1aWxkaW5nJTIwcmF0ZXN8ZW58MXwwfHx8MTc5NjYxOTIxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Melinda Szilagyi on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@jamie452?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jamie Street</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@mzscreations?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Melinda Szilagyi</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 2,
       "article_id": "a1",
-      "headline": "Stocks Drop With Nasdaq Futures, Bitcoin Steady: Markets Wrap",
-      "summary": "Asian stocks fell for a second day, driven by weak AI sentiment amid a Nvidia scandal. Nasdaq futures also declined. Bitcoin remained flat.",
+      "headline": "India's Stock Market Bulls Retain Upper Hand After Rate Hike",
+      "summary": "Indian stock market continued to rise after the RBI's large rate hike, focusing on an upgraded full-year growth forecast. The market's resilience suggests confidence in domestic economic prospects. Investors remain optimistic despite higher borrowing costs.",
       "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
-      "published_time": "2026-12-06T22:12:43+00:00",
-      "impact_type": "Bearish",
-      "market_impact": "The selloff may weigh on tech-heavy indices, though Bitcoin's stability suggests limited spillover.",
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-07/indian-market-bulls-retain-upper-hand-after-rate-hike-video",
+      "published_time": "2026-12-07T02:54:30+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "May support continued equity rally in India.",
       "sectors_affected": [
-        "Technology",
-        "Equities"
+        "Banking"
       ],
       "category": "Markets",
-      "image_keywords": "stock market decline",
-      "image": "https://images.unsplash.com/photo-1649003515353-c58a239cf662?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Nnx8c3RvY2slMjBtYXJrZXQlMjBkZWNsaW5lfGVufDF8MHx8fDE3OTY2MDg0NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Tötös Ádám on Unsplash",
+      "image_keywords": "Indian stock exchange",
+      "image": "https://images.unsplash.com/photo-1748335354035-1c0462335fce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8SW5kaWFuJTIwc3RvY2slMjBleGNoYW5nZXxlbnwxfDB8fHwxNzk2NjE5MjE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Zoshua Colah on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@toti1996?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Tötös Ádám</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@zoshuacolah?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Zoshua Colah</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 3,
       "article_id": "a2",
-      "headline": "Gold Climbs as Traders Assess Fed’s Appetite for Rate Hikes",
-      "summary": "Gold prices climbed for a fourth consecutive day as investors monitor Fed rate hike expectations. The rise reflects concerns about higher borrowing costs.",
+      "headline": "NYSE President on 23-Hour Trading Day",
+      "summary": "NYSE President Lynn Martin announced the launch of a 23-hour trading session in Asia, providing investors with overnight access to U.S. stocks. The move aims to increase liquidity and align trading hours with global markets. The session will operate Monday through Friday.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-07/nyse-president-on-23-hour-trading-day-video",
+      "published_time": "2026-12-07T03:49:43+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Expands trading hours could increase liquidity.",
+      "sectors_affected": [
+        "Banking"
+      ],
+      "category": "Markets",
+      "image_keywords": "NYSE trading",
+      "image": "https://images.unsplash.com/photo-1650698814448-1d394daca14c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8TllTRSUyMHRyYWRpbmd8ZW58MXwwfHx8MTc5NjYxOTIxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by teleterapia.fi on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@teleterapia_fi?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">teleterapia.fi</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 4,
+      "article_id": "a3",
+      "headline": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+      "summary": "Bitcoin rebounded past $46,000 after falling to oversold levels, with analysts citing a short-term relief rally. The cryptocurrency's recovery follows concerns over encryption security. Market sentiment remains cautious amid broader crypto volatility.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+      "published_time": "2026-12-07T03:22:58+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "May provide short-term relief for crypto markets.",
+      "sectors_affected": [
+        "Crypto"
+      ],
+      "category": "Crypto",
+      "image_keywords": "Bitcoin chart",
+      "image": "https://images.unsplash.com/photo-1579623261984-41f9a81d4044?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTB8fEJpdGNvaW4lMjBjaGFydHxlbnwxfDB8fHwxNzk2NjE5MjE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by micheile henderson on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@micheile?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">micheile henderson</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 5,
+      "article_id": "a4",
+      "headline": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
+      "summary": "Bond traders are divided over the Fed's future path, with some expecting further rate hikes while others anticipate a pause. The uncertainty reflects doubts about the Fed's ability to control inflation. The debate is influencing bond market expectations.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
+      "published_time": "2026-12-06T19:53:07+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Could heighten bond market volatility.",
+      "sectors_affected": [
+        "Banking"
+      ],
+      "category": "Federal Reserve",
+      "image_keywords": "bond market",
+      "image": "https://images.unsplash.com/photo-1583052840820-a88204753e18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8Ym9uZCUyMG1hcmtldHxlbnwxfDB8fHwxNzk2NjE5MjE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Cristiano Pinto on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@crispinto?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Cristiano Pinto</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 6,
+      "article_id": "a7",
+      "headline": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+      "summary": "Gold fell after three days of gains as investors weighed the prospects for interest-rate hikes ahead of the Fed's final meeting of the year. The decline followed a broader market slowdown. Gold's price movement reflects sensitivity to monetary policy.",
       "source_name": "Bloomberg Markets",
       "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
       "published_time": "2026-12-06T23:32:20+00:00",
-      "impact_type": "Bullish",
-      "market_impact": "Gold may continue to benefit from expectations of tighter monetary policy.",
+      "impact_type": "Bearish",
+      "market_impact": "Gold may see downward pressure amid rate hike expectations.",
       "sectors_affected": [
-        "Commodities",
-        "Precious Metals"
+        "Commodities"
       ],
       "category": "Commodities",
-      "image_keywords": "gold price rise",
-      "image": "https://images.unsplash.com/photo-1709295208567-ce817387e977?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTh8fGdvbGQlMjBwcmljZSUyMHJpc2V8ZW58MXwwfHx8MTc5NjYwODQ1MXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Aslı Yaren Peker Kaya on Unsplash",
+      "image_keywords": "gold bars",
+      "image": "https://images.unsplash.com/photo-1772770176973-1af1089ff373?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjh8fGdvbGQlMjBiYXJzfGVufDF8MHx8fDE3OTY2MTkyMjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Andy Wang on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@asliyarenpekerkaya?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Aslı Yaren Peker Kaya</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@space_launch_system?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Andy Wang</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 7,
+      "article_id": "a8",
+      "headline": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
+      "summary": "The Malaysian ringgit risks extending its slide past a one-year low due to U.S. tariff threats, tighter chip curbs, and Fed rate-hike bets. Analysts warn that negative sentiment could weigh on the currency. The situation highlights the impact of global policy on emerging markets.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount",
+      "published_time": "2026-12-06T23:00:00+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Malaysian currency could weaken further.",
+      "sectors_affected": [
+        "Forex"
+      ],
+      "category": "Forex",
+      "image_keywords": "ringgit currency",
+      "image": "https://images.unsplash.com/photo-1645536569949-5b6cd4c1f6b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MzB8fHJpbmdnaXQlMjBjdXJyZW5jeXxlbnwxfDB8fHwxNzk2NjE5MjIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Karyna Panchenko on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@karyna_panchenko?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Karyna Panchenko</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 8,
+      "article_id": "a13",
+      "headline": "Bain-backed software firm WHI cancels IPO after cyberattack",
+      "summary": "Bain-backed software firm WHI cancelled its IPO after a cyberattack disrupted its operations. The company is focusing on responding to the breach rather than proceeding with the listing. The incident underscores the vulnerability of IPO plans to cyber risks.",
+      "source_name": "Investing.com Markets",
+      "source_url": "https://www.investing.com/news/stock-market-news/exclusivecyberattack-disrupts-bainbacked-software-firm-whis-ipo-plan-sources-say-5069908",
+      "published_time": "2026-12-07T04:24:41+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Shows cyber risk can derail IPO plans.",
+      "sectors_affected": [
+        "IPO"
+      ],
+      "category": "IPO",
+      "image_keywords": "IPO cancellation",
+      "image": "https://images.unsplash.com/photo-1593510987046-1f8fcfc512a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mnx8SVBPJTIwY2FuY2VsbGF0aW9ufGVufDF8MHx8fDE3OTY2MTkyMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Markus Winkler on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@markuswinkler?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Markus Winkler</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 9,
+      "article_id": "a16",
+      "headline": "Oil prices steady after two-day decline as Gulf tensions persist",
+      "summary": "Oil prices remained steady after a two-day decline, as Gulf tensions persisted. The market is holding at current levels amid geopolitical uncertainty. Traders are monitoring developments in the region for potential price movements.",
+      "source_name": "Investing.com Commodities",
+      "source_url": "https://www.investing.com/news/commodities-news/oil-prices-steady-after-twoday-decline-as-gulf-tensions-persist-5069814",
+      "published_time": "2026-12-07T00:35:09+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Oil may remain flat amid geopolitical tensions.",
+      "sectors_affected": [
+        "Commodities"
+      ],
+      "category": "Commodities",
+      "image_keywords": "oil barrels",
+      "image": "https://images.unsplash.com/photo-1774361751404-49b2e7df7238?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTV8fG9pbCUyMGJhcnJlbHN8ZW58MXwwfHx8MTc5NjYxOTIyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Veruca Björk on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@verucabjork?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Veruca Björk</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     }
   ],
   "ai_provider": "Groq",
   "date": "2026-12-07",
-  "daily_blog": {
-    "date": "2026-12-07",
-    "topic": "Federal Reserve Monetary Policy and Market Division",
-    "title": "Fed Rate Hike Expectations and Mixed Economic Data Divide Global Markets",
-    "slug": "fed-rate-hike-expectations-mixed-economic-data-divide-markets",
-    "meta_description": "As the Fed approaches its final meeting of the year, traders weigh a potential rate hike against conflicting US labor data and divided bond forecasts.",
-    "excerpt": "Financial markets face renewed uncertainty ahead of the Federal Reserve's final policy meeting of the year, as mixed labor data, rate hike bets, and diverging bond expectations ripple across global assets.",
-    "introduction": "Global financial markets are entering the final month of the year under a cloud of monetary policy uncertainty. As the Federal Reserve prepares for its final rate-setting meeting of the year, market participants are grappling with conflicting macroeconomic indicators, including an unexpected contraction in payrolls alongside low unemployment.\n\nThe divergence between steady economic expansion and uneven hiring has left market participants questioning how long monetary tightening might persist. With bond investors divided on the direction of interest rates into the coming years, central bank expectations are reverberating across fixed income, foreign exchange, commodities, and equities.",
-    "sections": [
-      {
-        "heading": "Rate Decision Outlook: Quarter-Point Hike in View",
-        "body": "Heading into this week's policy announcement, prominent economic forecasters are anticipating a continuation of interest-rate adjustments. Oxford Economics Head of Asia Economics Louise Loo projected that the Federal Reserve will implement a 25-basis-point interest-rate increase, noting that gradual disinflation makes a larger half-point move unlikely.\n\nThis outlook suggests that while policymakers remain focused on curbing elevated price pressures, the pace of policy tightening is being tempered by the ongoing disinflationary trend. However, the expectation of even a quarter-point hike highlights that the central bank's inflation battle is not yet concluded."
-      },
-      {
-        "heading": "Conflicting Labor Signals Challenge Policy Consensus",
-        "body": "The policy debate has been intensified by paradoxical data emerging from the United States labor market. In November, employers unexpectedly shed jobs, yet the unemployment rate fell. This continues a broader stretch of uneven hiring throughout the year, occurring alongside an otherwise strong economic expansion.\n\nThese conflicting signals create a challenging landscape for policymakers. An outright loss of jobs typically signals softening demand, but a declining jobless rate suggests persistent tightness in the workforce, complicating efforts to balance employment risks against price stability."
-      },
-      {
-        "heading": "Bond Traders Face Deepest Policy Split Since 2023",
-        "body": "The uncertain economic backdrop has produced significant friction within fixed-income markets. Bond investors are now more divided over the direction of US interest rates heading into the new year than at any point since 2023. Traders are actively guessing the trajectory of borrowing costs and attempting to forecast where rates will stand in 2027.\n\nThis division reflects escalating doubts about whether the central bank can successfully bring down inflation without derailing broader economic growth. Without a unified consensus on the monetary horizon, market participants are casting a wide net across different maturity profiles and scenario models."
-      },
-      {
-        "heading": "Currency Pressures and Commodity Defenses",
-        "body": "Expectations of continued Federal Reserve tightening are spilling directly into international foreign exchange and commodity markets. In Asia, the Malaysian ringgit risks extending its decline past a one-year low, pressured by mounting Fed rate-hike bets in conjunction with US tariff threats and tighter semiconductor curbs.\n\nConcurrently, precious metals have seen renewed demand amid the uncertainty. Gold prices climbed for a fourth consecutive session as traders tracked the central bank's appetite for further interest-rate hikes ahead of the year-end policy meeting, reflecting defensive positioning against potential policy shocks."
-      },
-      {
-        "heading": "Equity Sentiment Caught Between Rates and Sector Turmoil",
-        "body": "Equity markets have experienced heightened volatility as traders balance corporate headlines with central bank speculation. While Nasdaq futures registered modest gains as investors waited for rate decisions and guidance regarding 2027 borrowing costs, underlying sentiment has faced headwinds.\n\nBroader stock sentiment, particularly in Asian trading, was dampened by ongoing weakness in artificial intelligence trades alongside corporate scrutiny at key industry players. The confluence of expensive valuations, tech-sector anxieties, and uncertain rate trajectories keeps equity markets in a cautious posture."
-      }
-    ],
-    "key_takeaways": [
-      "Oxford Economics projects a 25-basis-point Fed rate hike this week, citing gradual disinflation as a barrier to a larger 50-basis-point increase.",
-      "US employers unexpectedly shed jobs in November while the unemployment rate declined, highlighting persistent labor market divergence.",
-      "Bond investors are the most divided on the direction of interest rates heading into the new year since 2023, with uncertainty extending into 2027.",
-      "Gold advanced for a fourth straight day as investors assessed central bank policy, while the Malaysian ringgit faced pressure from rate bets, tariffs, and chip curbs."
-    ],
-    "conclusion": "The Federal Reserve's upcoming policy meeting represents a critical juncture for global financial assets. With forecasters anticipating an incremental quarter-point rate hike against a backdrop of conflicting employment data, central bankers face the delicate task of addressing inflation without undermining economic stability.\n\nAs bond traders remain deeply split on the medium-term path of borrowing costs and international markets absorb currency and trade pressures, volatility across asset classes is likely to persist. Clear forward guidance from policymakers will be essential for markets seeking clarity on the duration of monetary restraint.",
-    "sources": [
-      {
-        "article_id": "a0",
-        "title": "Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike",
-        "source_name": "Bloomberg Markets",
-        "source_url": "https://www.bloomberg.com/news/videos/2026-12-07/oxford-economics-loo-sees-quarter-point-fed-rate-hike-video",
-        "published_time": "2026-12-07T00:40:00+00:00"
-      },
-      {
-        "article_id": "a2",
-        "title": "Gold Climbs as Traders Assess Fed’s Appetite for Rate Hikes",
-        "source_name": "Bloomberg Markets",
-        "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
-        "published_time": "2026-12-06T23:32:20+00:00"
-      },
-      {
-        "article_id": "a3",
-        "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
-        "source_name": "Bloomberg Markets",
-        "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
-        "published_time": "2026-12-06T19:53:07+00:00"
-      },
-      {
-        "article_id": "a7",
-        "title": "Nasdaq futures gain as traders eye tech trade and wait for Fed rate decision: Live updates",
-        "source_name": "CNBC Top News",
-        "source_url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-        "published_time": "2026-12-07T00:35:00+00:00"
-      },
-      {
-        "article_id": "a8",
-        "title": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
-        "source_name": "Bloomberg Markets",
-        "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount",
-        "published_time": "2026-12-06T23:00:00+00:00"
-      }
-    ],
-    "provider": "Gemini",
-    "featured_image": "https://images.unsplash.com/photo-1781748203817-f79cf63593de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTN8fEZlZGVyYWwlMjBSZXNlcnZlJTIwTW9uZXRhcnklMjBQb2xpY3klMjBhbmQlMjBNYXJrZXQlMjBEaXZpc2lvbnxlbnwxfDB8fHwxNzk2NjA4NDUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "featured_image_credit": "Photo by Lucas on Unsplash",
-    "featured_image_credit_html": "<a href=\"https://unsplash.com/@steinman_photography?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Lucas</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>",
-    "featured_image_fallback": false
-  },
-  "generated_at_utc": "2026-12-07T01:53:28.032452+00:00",
-  "generated_at_local": "2026-12-07 07:23:28 +0530",
-  "article_count_collected": 22,
+  "daily_blog": null,
+  "generated_at_utc": "2026-12-07T04:52:25.318539+00:00",
+  "generated_at_local": "2026-12-07 10:22:25 +0530",
+  "article_count_collected": 27,
   "feed_status": [
     {
       "source": "BBC Business",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "CNBC Top News",
@@ -179,12 +217,12 @@
     {
       "source": "Bloomberg Markets",
       "status": "ok",
-      "items": 10
+      "items": 11
     },
     {
       "source": "Investing.com Markets",
       "status": "ok",
-      "items": 0
+      "items": 3
     },
     {
       "source": "Investing.com Crypto",
