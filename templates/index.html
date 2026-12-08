@@ -127,6 +127,103 @@
     </div>
   </section>
 
+  <!-- Market Overview -->
+  <section class="market-overview">
+    <div class="section-heading">
+      <div>
+        <div class="section-kicker">GLOBAL MARKETS</div>
+        <h2>Market Overview</h2>
+      </div>
+    </div>
+
+    <div class="market-grid">
+
+      <!-- Bitcoin -->
+      <article class="market-card">
+        <div class="market-card-header">
+          <h3>Bitcoin</h3>
+          <span class="market-symbol">BTC / USD</span>
+        </div>
+
+        {% if market_data and market_data.bitcoin and market_data.bitcoin.price is not none %}
+          <div class="market-value">
+            ${{ "{:,.2f}".format(market_data.bitcoin.price|float) }}
+          </div>
+
+          {% if market_data.bitcoin.change_24h is not none %}
+            {% if market_data.bitcoin.change_24h|float >= 0 %}
+              <div class="market-change positive">
+                ▲ +{{ "%.2f"|format(market_data.bitcoin.change_24h|float) }}% · 24h
+              </div>
+            {% else %}
+              <div class="market-change negative">
+                ▼ {{ "%.2f"|format(market_data.bitcoin.change_24h|float) }}% · 24h
+              </div>
+            {% endif %}
+          {% endif %}
+
+          <div class="market-source">
+            Source:
+            <a href="{{ market_data.bitcoin.source_url }}" target="_blank" rel="noopener">CoinGecko</a>
+          </div>
+        {% else %}
+          <div class="market-empty">Bitcoin data currently unavailable.</div>
+        {% endif %}
+      </article>
+
+      <!-- Gold -->
+      <article class="market-card">
+        <div class="market-card-header">
+          <h3>Gold</h3>
+          <span class="market-symbol">XAU / USD</span>
+        </div>
+
+        {% if market_data and market_data.gold and market_data.gold.price is not none %}
+          <div class="market-value">
+            ${{ "{:,.2f}".format(market_data.gold.price|float) }}
+          </div>
+
+          <div class="market-change neutral">Spot price · USD / troy ounce</div>
+
+          <div class="market-source">
+            {% if market_data.gold.updated_at_readable %}
+              Updated: {{ market_data.gold.updated_at_readable }}<br>
+            {% endif %}
+            Source:
+            <a href="{{ market_data.gold.source_url }}" target="_blank" rel="noopener">Gold API</a>
+          </div>
+        {% else %}
+          <div class="market-empty">Gold data currently unavailable.</div>
+        {% endif %}
+      </article>
+
+      <!-- EUR/USD -->
+      <article class="market-card">
+        <div class="market-card-header">
+          <h3>EUR / USD</h3>
+          <span class="market-symbol">FOREX</span>
+        </div>
+
+        {% if market_data and market_data.forex and market_data.forex.rate is not none %}
+          <div class="market-value">
+            {{ "%.4f"|format(market_data.forex.rate|float) }}
+          </div>
+
+          <div class="market-change neutral">Daily reference rate</div>
+
+          <div class="market-source">
+            Rate date: {{ market_data.forex.date or 'Not available' }}<br>
+            Source:
+            <a href="{{ market_data.forex.source_url }}" target="_blank" rel="noopener">Frankfurter</a>
+          </div>
+        {% else %}
+          <div class="market-empty">EUR/USD data currently unavailable.</div>
+        {% endif %}
+      </article>
+
+    </div>
+  </section>
+
   <!-- Top Market Drivers -->
   <div class="section-heading">
     <div>

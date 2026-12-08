@@ -11,6 +11,7 @@ from summarizer import summarize_articles
 from image_fetcher import get_image_for_story
 from site_builder import build_site
 from blog_generator import generate_daily_blog
+from market_data import get_market_data
 
 logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"), format="%(asctime)s %(levelname)s: %(message)s")
 LOG = logging.getLogger("marketpulse")
@@ -39,6 +40,8 @@ def main():
 
     data = summarize_articles(articles)
     data["date"] = date_str
+    # Fetch free market data (individual failures will not stop publishing)
+    data["market_data"] = get_market_data()
     # Generate daily financial blog safely
     try:
         daily_blog = generate_daily_blog(
