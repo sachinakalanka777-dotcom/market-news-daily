@@ -1,95 +1,246 @@
 {
-  "market_overview": "The S&P 500 is expected to return 7.1% this year, slightly below the century average. Oil prices have risen as shipping risk through the Strait of Hormuz outweighs surplus concerns.",
+  "market_overview": "Global markets displayed caution as investors monitored monetary policy expectations ahead of the Federal Reserve's interest-rate decision. Concurrently, geopolitical tensions supported energy commodities while scrutiny around artificial intelligence investments weighed on tech shares.",
   "stories": [
     {
       "rank": 1,
-      "article_id": "a0",
-      "headline": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
-      "summary": "The S&P 500 is projected to deliver an annualized total return of 7.1% this year, slightly below the 8% average for the current century. The outlook follows recent volatility involving Nvidia, Tesla, and Bitcoin. The forecast suggests a modest performance for the index.",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html",
-      "published_time": "2026-12-08T13:35:52+00:00",
+      "article_id": "a5",
+      "headline": "Bond Traders Position for Fed Rate Hike While Hedging for Potential Pivot",
+      "summary": "Bond traders are preparing for a Federal Reserve interest-rate increase on Wednesday while purchasing protection against a potential future policy reversal. Derivatives markets reflect expectations of tightening alongside precautions should policymakers backtrack.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-08/traders-bet-on-fed-hikes-while-hedging-against-a-pivot-video",
+      "published_time": "2026-12-08T22:02:05+00:00",
       "impact_type": "Neutral",
-      "market_impact": "Investors may view the modest return as a signal to adjust expectations for equity performance.",
+      "market_impact": "Hedging activity suggests persistent uncertainty regarding the Fed's ultimate interest-rate trajectory.",
       "sectors_affected": [
-        "Banking"
+        "Banking",
+        "Financial Services"
       ],
-      "category": "Markets",
-      "image_keywords": "stock market index",
-      "image": "https://images.unsplash.com/photo-1745270917233-65e776a47547?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8N3x8c3RvY2slMjBtYXJrZXQlMjBpbmRleHxlbnwxfDB8fHwxNzk2NzQ2Njc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Arturo Añez on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@americanaez225?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Arturo Añez</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "category": "Federal Reserve",
+      "image_keywords": "bonds interest rates",
+      "image": "https://images.unsplash.com/photo-1740645581653-068ad8fa2765?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8M3x8Ym9uZHMlMjBpbnRlcmVzdCUyMHJhdGVzfGVufDF8MHx8fDE3OTY3ODEzMDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Markus Winkler on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@markuswinkler?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Markus Winkler</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 2,
-      "article_id": "a1",
-      "headline": "Dollar Tree Evolves at 40",
-      "summary": "Dollar Tree is expanding beyond its traditional $1 price point to attract higher-income shoppers as it celebrates its 40th anniversary. The retailer is repositioning itself to broaden its customer base. This shift may influence the discount retail sector.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/videos/2026-12-08/dollar-tree-evolves-at-40-video",
-      "published_time": "2026-12-08T15:04:58+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "The expansion could affect the discount retail segment and related supply chains.",
+      "article_id": "a16",
+      "headline": "Oil Prices Advance on Middle East Tanker Attack Concerns",
+      "summary": "Crude oil prices moved higher following tanker attacks in the Middle East that revived supply disruption worries. The development has refocused market attention on potential logistical risks in key energy transit regions.",
+      "source_name": "Investing.com Commodities",
+      "source_url": "https://www.investing.com/news/commodities-news/oil-slips-for-4th-straight-session-as-resilient-gulf-exports-weigh-5072308",
+      "published_time": "2026-12-08T21:23:32+00:00",
+      "impact_type": "Bullish",
+      "market_impact": "Escalating supply disruptions could place upward pressure on near-term energy prices.",
       "sectors_affected": [
-        "Retail"
+        "Energy",
+        "Commodities",
+        "Transportation"
       ],
-      "category": "Business",
-      "image_keywords": "discount retailer",
-      "image": "https://images.unsplash.com/photo-1780242020392-7e4d3d9c99a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTB8fGRpc2NvdW50JTIwcmV0YWlsZXJ8ZW58MXwwfHx8MTc5Njc0NjY3NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Kelvin Zyteng on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@zyteng?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kelvin Zyteng</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "category": "Commodities",
+      "image_keywords": "oil tanker barrel",
+      "image": "https://images.unsplash.com/photo-1726796827237-abb307d99515?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTR8fFByaWNlcyUyMEFkdmFuY2UlMjBNaWRkbGUlMjBFYXN0JTIwVGFua2VyJTIwQXR0YWNrfGVufDF8MHx8fDE3OTY3ODEzMDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Kate Trysh on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@katetrysh?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kate Trysh</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 3,
-      "article_id": "a2",
-      "headline": "Oil prices rise as Hormuz shipping risk outweighs surplus concern",
-      "summary": "Oil prices have risen as the risk of shipping disruptions through the Strait of Hormuz outweighs concerns about global oil surplus. The market reaction reflects geopolitical tensions in the Middle East. The increase may impact energy markets and related sectors.",
-      "source_name": "Investing.com Commodities",
-      "source_url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
-      "published_time": "2026-12-08T14:06:19+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Higher oil prices could raise input costs for energy-dependent industries.",
+      "article_id": "a7",
+      "headline": "Samsung Agrees to $14.5 Billion Acquisition of Modexus Solutions",
+      "summary": "Samsung is expanding its artificial intelligence data center cooling operations by acquiring U.S.-based Modexus Solutions for $14.5 billion. Following the announcement of the multi-billion dollar buyout deal, Samsung shares declined.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "published_time": "2026-12-09T00:45:54+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "The large cash outlay could weigh on Samsung's near-term balance sheet flexibility despite strategic expansion.",
       "sectors_affected": [
-        "Energy"
+        "Technology",
+        "Semiconductors"
       ],
-      "category": "Commodities",
-      "image_keywords": "oil barrel",
-      "image": "https://images.unsplash.com/photo-1739963093157-fd4f13898774?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NHx8b2lsJTIwYmFycmVsfGVufDF8MHx8fDE3OTY3NDY2NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Mohamed Marey on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@abushihabmarey?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Mohamed Marey</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "category": "Merger",
+      "image_keywords": "data center chip",
+      "image": "https://images.unsplash.com/photo-1782338938412-78d94891a3a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjh8fGRhdGElMjBjZW50ZXIlMjBjaGlwfGVufDF8MHx8fDE3OTY3ODEzMDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Brecht Corbeel on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@brechtcorbeel?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Brecht Corbeel</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 4,
-      "article_id": "a4",
-      "headline": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-      "summary": "Microsoft's president has called for safety regulation of artificial intelligence, stating that governments will step in to protect people from unsafe AI. The statement highlights growing concerns over AI governance. It may influence regulatory discussions on technology.",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-      "published_time": "2026-12-08T15:07:35+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Regulatory developments could affect technology companies involved in AI.",
+      "article_id": "a0",
+      "headline": "NOTA Shares Drop Following $156 Million Tokyo Debut",
+      "summary": "Shares of luxury villa operator NOTA Inc. declined upon trading debut in Tokyo. The company and its backers, including Hillhouse, raised approximately ¥25 billion ($156 million) in the initial public offering.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/hillhouse-backed-nota-shares-fall-after-160-million-tokyo-ipo",
+      "published_time": "2026-12-09T00:18:45+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "The weak debut highlights selective investor demand for newly listed consumer and hospitality equities.",
       "sectors_affected": [
-        "Technology"
+        "Consumer Discretionary",
+        "Real Estate"
+      ],
+      "category": "IPO",
+      "image_keywords": "tokyo stock exchange",
+      "image": "https://images.unsplash.com/photo-1648275913341-7973ae7bc9b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTJ8fGludGVybmF0aW9uYWwlMjBmaW5hbmNpYWwlMjBtYXJrZXRzJTIwYnVzaW5lc3N8ZW58MXwwfHx8MTc5Njc4MTMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Tyler Prahm on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@tprahm?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Tyler Prahm</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 5,
+      "article_id": "a4",
+      "headline": "Gold Prices Hold Steady Ahead of Federal Reserve Decision",
+      "summary": "Gold traded in a narrow range ahead of the Federal Reserve's final policy meeting of the year. Market participants maintained steady positions while evaluating the central bank's upcoming rate path.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision",
+      "published_time": "2026-12-08T23:26:45+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Precious metals may remain range-bound until policy guidance offers greater clarity on interest rates.",
+      "sectors_affected": [
+        "Mining",
+        "Commodities"
+      ],
+      "category": "Commodities",
+      "image_keywords": "gold bullion bars",
+      "image": "https://images.unsplash.com/photo-1762463176319-8416bf1e6a8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTl8fGdvbGQlMjBidWxsaW9uJTIwYmFyc3xlbnwxfDB8fHwxNzk2NzgxMzA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Scottsdale Mint on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@scottsdalemint?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Scottsdale Mint</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 6,
+      "article_id": "a13",
+      "headline": "US Prosecutors Charge Three in Nvidia AI Chip Smuggling Scheme",
+      "summary": "The U.S. Department of Justice charged three individuals with smuggling Nvidia chips into China, noting that none of the accused worked for the company. The charges come amid heightened regulatory scrutiny regarding export-control compliance for restricted semiconductors.",
+      "source_name": "MarketWatch Top Stories",
+      "source_url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+      "published_time": "2026-12-08T22:20:00+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Stricter export enforcement could introduce additional legal and operational scrutiny across the semiconductor supply chain.",
+      "sectors_affected": [
+        "Technology",
+        "Semiconductors"
       ],
       "category": "Regulation",
-      "image_keywords": "AI regulation",
-      "image": "https://images.unsplash.com/photo-1749006590324-d6b2e90ab1c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTd8fEFJJTIwcmVndWxhdGlvbnxlbnwxfDB8fHwxNzk2NzQ2Njc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Omar:. Lopez-Rincon on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@procopiopi?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Omar:. Lopez-Rincon</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_keywords": "semiconductor computer chip",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTB8fHNlbWljb25kdWN0b3IlMjBjb21wdXRlciUyMGNoaXB8ZW58MXwwfHx8MTc5Njc4MTMwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Adi Goldstein on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@adigold1?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Adi Goldstein</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 7,
+      "article_id": "a3",
+      "headline": "Citi Lowers South Korea Kospi Target on Earnings Uncertainty",
+      "summary": "Citigroup reduced its Kospi target for 2027 by 25%, following other Wall Street institutions in dialing back bullish forecasts. The downgrade reflects growing doubts regarding artificial intelligence earnings contributions.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty",
+      "published_time": "2026-12-09T01:23:06+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Lower target benchmarks may dampen institutional appetite for South Korean equities.",
+      "sectors_affected": [
+        "Financial Services",
+        "Technology"
+      ],
+      "category": "Markets",
+      "image_keywords": "stock chart display",
+      "image": "https://images.unsplash.com/photo-1652180785831-911ebe69b68d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MzB8fHN0b2NrJTIwY2hhcnQlMjBkaXNwbGF5fGVufDF8MHx8fDE3OTY3ODEzMDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Veli Yunus Ünal on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@veliyunusunal?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Veli Yunus Ünal</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 8,
+      "article_id": "a11",
+      "headline": "Japan Corporate Law Overhaul Raises Concerns Among Foreign Investors",
+      "summary": "Japan is advancing plans to curtail select shareholder rights under a contentious reform of its corporate law framework. Critics warn the proposal risks undermining foreign investor sentiment toward the Japanese equity market.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-s-corporate-law-overhaul-risks-foreign-investor-backlash",
+      "published_time": "2026-12-08T23:00:05+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Revisions to governance laws might prompt foreign funds to reassess Japanese equity exposure.",
+      "sectors_affected": [
+        "Financial Services"
+      ],
+      "category": "Economy",
+      "image_keywords": "japan corporate boardroom",
+      "image": "https://images.unsplash.com/photo-1473167146081-90eecb675695?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8N3x8SmFwYW4lMjBDb3Jwb3JhdGUlMjBPdmVyaGF1bCUyMFJhaXNlcyUyMENvbmNlcm5zJTIwQW1vbmd8ZW58MXwwfHx8MTc5Njc4MTMwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Daryan Shamkhali on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@daryan?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Daryan Shamkhali</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 9,
+      "article_id": "a12",
+      "headline": "BMO US Reports 7% Revenue Growth and Commercial Loan Expansion",
+      "summary": "BMO US President Aron Levine noted solid year-end momentum across the bank's U.S. operations, including 7% revenue growth and 5% commercial loan expansion. The executive also cited higher core operating performance heading into the Federal Reserve policy decision.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-08/bmo-us-president-on-4q-fed-preview-bank-outlook-video",
+      "published_time": "2026-12-08T22:28:35+00:00",
+      "impact_type": "Bullish",
+      "market_impact": "Resilient commercial borrowing indicates steady lending demand despite higher interest-rate conditions.",
+      "sectors_affected": [
+        "Banking",
+        "Financial Services"
+      ],
+      "category": "Banking",
+      "image_keywords": "bank building facade",
+      "image": "https://images.unsplash.com/photo-1617609054795-95d49ea2f4ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjZ8fGJhbmslMjBidWlsZGluZyUyMGZhY2FkZXxlbnwxfDB8fHwxNzk2NzgxMzA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Markus Spiske on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@markusspiske?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Markus Spiske</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 10,
+      "article_id": "a10",
+      "headline": "Tesla Shares Face Scrutiny After SpaceX Merger Discussions End",
+      "summary": "Tesla has experienced a loss of over $180 billion in market value since prospective merger talks with SpaceX were called off. Analysts note that valuation multiples face pressure in the absence of a tie-up between the two entities.",
+      "source_name": "MarketWatch Top Stories",
+      "source_url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+      "published_time": "2026-12-08T23:15:00+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "The termination of deal prospects may keep Tesla shares under continued valuation scrutiny.",
+      "sectors_affected": [
+        "Automotive",
+        "Technology"
+      ],
+      "category": "Business",
+      "image_keywords": "electric vehicle manufacturing",
+      "image": "https://images.unsplash.com/photo-1607171028974-319ba56cb013?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OHx8ZWxlY3RyaWMlMjB2ZWhpY2xlJTIwbWFudWZhY3R1cmluZ3xlbnwxfDB8fHwxNzk2NzgxMzA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Ernest Ojeh on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@namzo?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Ernest Ojeh</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 11,
+      "article_id": "a2",
+      "headline": "Microsoft President Urges AI Safety Regulation",
+      "summary": "Microsoft President Brad Smith warned that artificial intelligence is slipping beyond control and argued that government safety regulation will be necessary. Smith stated that public authorities will inevitably step in to protect citizens from unsafe systems.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "published_time": "2026-12-08T17:13:26+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Calls for oversight could signal forthcoming compliance mandates for major technology developers.",
+      "sectors_affected": [
+        "Technology",
+        "Software"
+      ],
+      "category": "Technology",
+      "image_keywords": "artificial intelligence code",
+      "image": "https://images.unsplash.com/photo-1677442135131-4d7c123aef1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTl8fGFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBjb2RlfGVufDF8MHx8fDE3OTY3ODEzMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Steve A Johnson on Unsplash",
+      "summary_method": "Gemini",
+      "image_credit_html": "<a href=\"https://unsplash.com/@steve_j?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Steve A Johnson</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     }
   ],
-  "ai_provider": "Groq",
-  "date": "2026-12-08",
+  "ai_provider": "Gemini",
+  "date": "2026-12-09",
   "market_data": {
     "bitcoin": {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 46421,
-      "change_24h": -3.2277616271738885,
+      "price": 47680,
+      "change_24h": 1.7838882471163866,
       "currency": "USD",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/"
@@ -97,9 +248,9 @@
     "gold": {
       "name": "Gold",
       "symbol": "XAU",
-      "price": 3774.0,
+      "price": 3746.100098,
       "currency": "USD",
-      "updated_at": "2026-12-08T16:17:25Z",
+      "updated_at": "2026-12-09T01:53:56Z",
       "updated_at_readable": "a few seconds ago",
       "source": "Gold API",
       "source_url": "https://gold-api.com/"
@@ -108,16 +259,96 @@
       "name": "Euro / US Dollar",
       "symbol": "EUR/USD",
       "rate": 1.0852,
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/",
       "data_type": "Daily reference rate"
     }
   },
-  "daily_blog": null,
-  "generated_at_utc": "2026-12-08T16:17:16.480514+00:00",
-  "generated_at_local": "2026-12-08 21:47:16 +0530",
-  "article_count_collected": 37,
+  "daily_blog": {
+    "date": "2026-12-09",
+    "topic": "AI Trade Scrutiny and Global Technology Sector Reassessment",
+    "title": "Tech Sector Faces AI Trade Reassessment Amid Scrutiny and Global Downgrades",
+    "slug": "tech-sector-faces-ai-trade-reassessment-amid-scrutiny-and-global-downgrades",
+    "meta_description": "Scrutiny over Nvidia, chip smuggling, and earnings uncertainty sparks a pullback in tech stocks and prompts target cuts across global AI markets.",
+    "excerpt": "A combination of delayed financial reporting, export-control legal actions, and major valuation reassessments has triggered a sharp pullback across global artificial intelligence equities.",
+    "introduction": "Financial markets are undergoing a noticeable reassessment of the artificial intelligence boom as multiple headwinds converge on the technology sector. After months of driving equity benchmarks higher, the AI trade has encountered intensifying skepticism from Wall Street analysts, regulatory enforcement actions, and corporate reporting complications.\n\nIn the United States, the S&P 500 technology sector has plunged during the current quarter as scrutiny has deepened around market leaders and related supply chains. At the same time, international equity benchmarks are beginning to reflect this caution, signaling that concerns over AI monetization, governance, and infrastructure costs are no longer confined to domestic trading desks.",
+    "sections": [
+      {
+        "heading": "Divergence in U.S. Benchmarks and Delayed Reporting",
+        "body": "The recent performance of U.S. equities highlights a stark divide within broader market benchmarks. While the S&P 500 technology sector has experienced a sharp quarterly decline, performance data indicates that stripping out Nvidia Corp. and struggling technology shares leaves the remainder of the index looking resilient. This divergence underscores how heavily concentrated market performance had become in mega-cap semiconductor and computing names.\n\nAdding to investor hesitation, Nvidia delayed its quarterly financial filing. The postponement has prolonged uncertainty and kept market focus tightly locked on the underlying fundamentals and operational challenges of the artificial intelligence trade at a critical juncture for the broader market."
+      },
+      {
+        "heading": "Export-Control Enforcement and Chip Smuggling Charges",
+        "body": "Regulatory scrutiny has introduced further operational friction into the semiconductor sector. The U.S. Department of Justice recently charged three individuals with smuggling Nvidia chips into China, though authorities noted that none of the defendants were employed by the company. The legal action followed weeks of intense focus across Washington, Silicon Valley, and Wall Street regarding potential violations of U.S. export-control regulations.\n\nThese enforcement actions bring geopolitical and compliance risks to the forefront of market analysis. As governments enforce tighter restrictions on high-performance semiconductor distribution, market participants must navigate the reality of complex supply chain compliance and the potential operational limitations imposed on global hardware sales."
+      },
+      {
+        "heading": "International Repercussions and Kospi Target Reductions",
+        "body": "The cooling sentiment surrounding artificial intelligence is rapidly spilling across international borders. In South Korea, Citigroup Inc. reduced its target for the benchmark Kospi index by 25% for 2027. The move aligned Citi with several other Wall Street banks that have recently dialed back their bullish expectations for the South Korean equity market.\n\nCiti pointed directly to corporate earnings uncertainty and growing doubts over the sustainability of the AI trade as the primary catalysts for the downgrade. Because major Asian indexes carry significant exposure to memory chipmakers and technology manufacturing chains, shifting sentiment on AI demand poses direct challenges to regional earnings visibility."
+      },
+      {
+        "heading": "M&A Costs and Valuation Risks in AI Infrastructure",
+        "body": "Corporate balance sheets are also being tested as companies commit substantial capital to build out supporting AI infrastructure. Samsung Electronics saw its shares fall following the announcement of a $14.5 billion buyout of U.S.-based Modexus Solutions, an acquisition aimed at expanding its AI data center cooling operations.\n\nThe negative share price reaction demonstrates that equity investors are scrutinizing high-dollar acquisitions more aggressively. As technology firms direct significant resources toward specialized data center infrastructure, such as advanced thermal management, markets are balancing the long-term strategic benefits against immediate integration costs and valuation risks."
+      },
+      {
+        "heading": "Evaluating Uncertainties in the Broader AI Ecosystem",
+        "body": "For market participants, the recent wave of developments marks a transition from uncritical optimism to a more disciplined phase of analysis. The combination of delayed regulatory filings, international benchmark downgrades, and high-stakes infrastructure acquisitions has broadened the scope of risk factors facing tech investors.\n\nWhile non-technology segments of the broader equity market have shown relative stability, the trajectory of the tech sector remains clouded by unresolved questions. Market participants face ongoing uncertainty surrounding earnings timelines, regulatory constraints on hardware delivery, and the pace at which massive corporate infrastructure outlays will generate tangible returns."
+      }
+    ],
+    "key_takeaways": [
+      "The S&P 500 tech sector has plunged this quarter amid scrutiny of Nvidia, chip smuggling, and the AI trade, even as non-tech sectors remain resilient.",
+      "Nvidia delayed its quarterly financial filing, maintaining market uncertainty around the artificial intelligence trade.",
+      "The U.S. Department of Justice charged three individuals with smuggling restricted Nvidia chips into China.",
+      "Citigroup lowered its 2027 Kospi target by 25%, citing earnings uncertainty and doubts surrounding AI demand.",
+      "Samsung shares declined following a $14.5 billion deal to acquire U.S. cooling firm Modexus Solutions for AI data centers."
+    ],
+    "conclusion": "The global artificial intelligence trade is confronting an array of structural and legal challenges, moving market sentiment into a more discerning phase. As analysts downgrade major regional targets and scrutinize capital-intensive corporate transactions, financial markets are adjusting to a landscape where technology sector outperformance is no longer guaranteed.",
+    "sources": [
+      {
+        "article_id": "a3",
+        "title": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty",
+        "source_name": "Bloomberg Markets",
+        "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty",
+        "published_time": "2026-12-09T01:23:06+00:00"
+      },
+      {
+        "article_id": "a6",
+        "title": "Asian Stocks Decline, Bonds Steady in Runup to Fed: Markets Wrap",
+        "source_name": "Bloomberg Markets",
+        "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
+        "published_time": "2026-12-08T22:08:46+00:00"
+      },
+      {
+        "article_id": "a7",
+        "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+        "source_name": "CNBC Top News",
+        "source_url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+        "published_time": "2026-12-09T00:45:54+00:00"
+      },
+      {
+        "article_id": "a13",
+        "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+        "source_name": "MarketWatch Top Stories",
+        "source_url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+        "published_time": "2026-12-08T22:20:00+00:00"
+      },
+      {
+        "article_id": "a14",
+        "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+        "source_name": "MarketWatch Top Stories",
+        "source_url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+        "published_time": "2026-12-08T22:16:00+00:00"
+      }
+    ],
+    "provider": "Gemini",
+    "featured_image": "https://images.unsplash.com/photo-1649003515353-c58a239cf662?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTV8fFRlY2glMjBTZWN0b3IlMjBGYWNlcyUyMFRyYWRlJTIwUmVhc3Nlc3NtZW50JTIwQW1pZHxlbnwxfDB8fHwxNzk2NzgxMzA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "featured_image_credit": "Photo by Tötös Ádám on Unsplash",
+    "featured_image_credit_html": "<a href=\"https://unsplash.com/@toti1996?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Tötös Ádám</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>",
+    "featured_image_fallback": false
+  },
+  "generated_at_utc": "2026-12-09T01:53:38.963183+00:00",
+  "generated_at_local": "2026-12-09 07:23:38 +0530",
+  "article_count_collected": 46,
   "feed_status": [
     {
       "source": "BBC Business",
@@ -127,7 +358,7 @@
     {
       "source": "CNBC Top News",
       "status": "ok",
-      "items": 10
+      "items": 8
     },
     {
       "source": "Federal Reserve",
@@ -142,17 +373,17 @@
     {
       "source": "MarketWatch Top Stories",
       "status": "ok",
-      "items": 1
+      "items": 5
     },
     {
       "source": "Bloomberg Markets",
       "status": "ok",
-      "items": 7
+      "items": 12
     },
     {
       "source": "Investing.com Markets",
       "status": "ok",
-      "items": 0
+      "items": 2
     },
     {
       "source": "Investing.com Crypto",
@@ -162,12 +393,12 @@
     {
       "source": "Investing.com Forex",
       "status": "ok",
-      "items": 4
+      "items": 5
     },
     {
       "source": "Investing.com Commodities",
       "status": "ok",
-      "items": 4
+      "items": 3
     }
   ]
 }
