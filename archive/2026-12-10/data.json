@@ -1,0 +1,341 @@
+{
+  "market_overview": "The Federal Reserve raised rates for the second time in four months, signaling further hikes. Equity futures fell while Treasury yields rose, reflecting market uncertainty.",
+  "stories": [
+    {
+      "rank": 1,
+      "article_id": "a0",
+      "headline": "US Stock Futures Decline, Treasuries Extend Gains: Markets Wrap",
+      "summary": "US equity-index futures retreated, bonds extended their gains, and Bitcoin fell as initial optimism about the Federal Reserve containing inflation gave way to concerns about tightening.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+      "published_time": "2026-12-09T23:05:36+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The mixed movement suggests market uncertainty following the Fed's recent policy signals.",
+      "sectors_affected": [
+        "Banking"
+      ],
+      "category": "Markets",
+      "image_keywords": "stock market futures",
+      "image": "https://images.unsplash.com/photo-1629963918958-1b62cfe3fe92?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MzB8fHN0b2NrJTIwbWFya2V0JTIwZnV0dXJlc3xlbnwxfDB8fHwxNzk2ODY5NDMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Kanchanara on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@kanchanara?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kanchanara</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a2",
+      "headline": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+      "summary": "The Federal Reserve raised its benchmark interest rate and signaled further increases to bring stubborn U.S. inflation under control.",
+      "source_name": "MarketWatch Top Stories",
+      "source_url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+      "published_time": "2026-12-09T22:27:00+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The rate hike may weigh on equity valuations while supporting inflation control.",
+      "sectors_affected": [
+        "Banking",
+        "Finance"
+      ],
+      "category": "Federal Reserve",
+      "image_keywords": "Federal Reserve rate hike",
+      "image": "https://images.unsplash.com/photo-1781743450053-58176d1bd83c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NXx8RmVkZXJhbCUyMFJlc2VydmUlMjByYXRlJTIwaGlrZXxlbnwxfDB8fHwxNzk2ODY5NDMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Lucas on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@steinman_photography?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Lucas</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
+      "article_id": "a5",
+      "headline": "Gold prices mixed as Fed signals further rate hikes, investors await CPI data",
+      "summary": "Gold prices were mixed as the Fed signaled additional rate hikes, while investors awaited upcoming CPI data.",
+      "source_name": "Investing.com Markets",
+      "source_url": "https://www.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5077954",
+      "published_time": "2026-12-10T01:29:12+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Gold may remain volatile amid conflicting signals from monetary policy and inflation expectations.",
+      "sectors_affected": [
+        "Commodities"
+      ],
+      "category": "Commodities",
+      "image_keywords": "gold prices",
+      "image": "https://images.unsplash.com/photo-1755369346546-a33a261cac38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjZ8fGdvbGQlMjBwcmljZXN8ZW58MXwwfHx8MTc5Njg2OTQzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Anthony Aird on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@anthonyaird?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Anthony Aird</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 4,
+      "article_id": "a12",
+      "headline": "Bitcoin pares gains after Fed forecasts two rate hikes in 2027, remains above $50k",
+      "summary": "Bitcoin fell after the Fed forecasted two rate hikes in 2027, though it stayed above $50,000.",
+      "source_name": "Investing.com Crypto",
+      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-at-47k-with-fed-rate-hike-in-focus-gamestop-dumps-all-its-coins-5075286",
+      "published_time": "2026-12-09T22:33:00+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Crypto markets may react to Fed projections, reflecting sensitivity to monetary policy.",
+      "sectors_affected": [
+        "Crypto"
+      ],
+      "category": "Crypto",
+      "image_keywords": "bitcoin price",
+      "image": "https://images.unsplash.com/photo-1639133893916-a711d8af8c0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjB8fGJpdGNvaW4lMjBwcmljZXxlbnwxfDB8fHwxNzk2ODY5NDMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Yiğit Ali Atasoy on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@yigitaliatasoy?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Yiğit Ali Atasoy</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 5,
+      "article_id": "a6",
+      "headline": "Hong Kong Follows Federal Reserve and Raises Interest Rate",
+      "summary": "The Hong Kong Monetary Authority raised its key interest rate following the US Federal Reserve’s decision to tighten policy to tackle inflationary pressures.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
+      "published_time": "2026-12-09T23:48:38+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The rate hike may influence regional financial markets and currency valuations.",
+      "sectors_affected": [
+        "Banking"
+      ],
+      "category": "Banking",
+      "image_keywords": "hong kong rate",
+      "image": "https://images.unsplash.com/photo-1589369125493-4a4e829208ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjJ8fGhvbmclMjBrb25nJTIwcmF0ZXxlbnwxfDB8fHwxNzk2ODY5NDMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by pat pat on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@patpat25?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">pat pat</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 6,
+      "article_id": "a14",
+      "headline": "Asia Stocks Sentiment Upbeat After Fed Hikes Rates, Analysts Say",
+      "summary": "Asian stock markets showed upbeat sentiment after the Fed raised rates, with analysts noting a less hawkish tone from the Fed.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/asia-stocks-sentiment-upbeat-after-fed-hikes-rates-analysts-say",
+      "published_time": "2026-12-09T23:33:29+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Positive sentiment may support equity gains in Asia amid global rate tightening.",
+      "sectors_affected": [
+        "Banking",
+        "Finance"
+      ],
+      "category": "Markets",
+      "image_keywords": "asia stocks",
+      "image": "https://images.unsplash.com/photo-1761114611865-7a5b6fcfee8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjR8fGFzaWElMjBzdG9ja3N8ZW58MXwwfHx8MTc5Njg2OTQzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Farhan WJ on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@farhanwj?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Farhan WJ</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 7,
+      "article_id": "a17",
+      "headline": "Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027",
+      "summary": "Short-term U.S. Treasury yields rose as the Fed signaled additional rate hikes for 2027.",
+      "source_name": "Investing.com Forex",
+      "source_url": "https://www.investing.com/news/forex-news/euro-yields-hold-near-4month-lows-ahead-of-fed-rate-call-5075615",
+      "published_time": "2026-12-09T19:26:22+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Higher yields could affect borrowing costs and currency markets.",
+      "sectors_affected": [
+        "Banking"
+      ],
+      "category": "Markets",
+      "image_keywords": "treasury yields",
+      "image": "https://images.unsplash.com/photo-1745270917233-65e776a47547?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjN8fHRyZWFzdXJ5JTIweWllbGRzfGVufDF8MHx8fDE3OTY4Njk0MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Arturo Añez on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@americanaez225?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Arturo Añez</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 8,
+      "article_id": "a19",
+      "headline": "Treasuries Hold Gains as Fed’s Inflation Focus Buoys Confidence",
+      "summary": "U.S. Treasuries held gains after the Fed’s focus on inflation boosted confidence, with Chairman Kevin Warsh adopting a less hawkish tone.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/short-end-treasuries-fall-as-fed-hikes-rates-signals-more",
+      "published_time": "2026-12-09T19:12:20+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Stable Treasury gains may support broader market sentiment amid policy uncertainty.",
+      "sectors_affected": [
+        "Banking"
+      ],
+      "category": "Markets",
+      "image_keywords": "treasury bonds",
+      "image": "https://images.unsplash.com/photo-1574607408180-3b72da2969bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjF8fHRyZWFzdXJ5JTIwYm9uZHN8ZW58MXwwfHx8MTc5Njg2OTQzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Annie Spratt on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@anniespratt?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Annie Spratt</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    }
+  ],
+  "ai_provider": "Groq",
+  "date": "2026-12-10",
+  "market_data": {
+    "bitcoin": {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price": 49077,
+      "change_24h": 3.5372750481955073,
+      "currency": "USD",
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/"
+    },
+    "gold": {
+      "name": "Gold",
+      "symbol": "XAU",
+      "price": 3761.389893,
+      "currency": "USD",
+      "updated_at": "2026-12-10T02:22:37Z",
+      "updated_at_readable": "a few seconds ago",
+      "source": "Gold API",
+      "source_url": "https://gold-api.com/"
+    },
+    "forex": {
+      "name": "Euro / US Dollar",
+      "symbol": "EUR/USD",
+      "rate": 1.0866,
+      "date": "2026-12-10",
+      "source": "Frankfurter",
+      "source_url": "https://frankfurter.dev/",
+      "data_type": "Daily reference rate"
+    }
+  },
+  "daily_blog": {
+    "date": "2026-12-10",
+    "topic": "Federal Reserve Rate Decision and Monetary Tightening Outlook",
+    "title": "Fed Hikes Rates and Projects More Increases in 2027 Despite Political Headwinds",
+    "slug": "fed-hikes-rates-inflation-tightening-2027-analysis",
+    "meta_description": "The Federal Reserve raises interest rates for the second time in four months, signaling further 2027 hikes amid political pressure and market shifts.",
+    "excerpt": "Federal Reserve Chairman Kevin Warsh led the central bank in raising interest rates and projecting further increases for 2027, signaling a commitment to controlling inflation despite political pushback and stock market volatility.",
+    "introduction": "The Federal Reserve enacted an interest rate increase on Wednesday, marking its second rate hike within four months. In accompanying economic projections, the central bank signaled that additional monetary tightening is likely on the horizon, forecasting two further rate increases in 2027 to address persistent inflationary pressures.\n\nThe policy move unfolded against a backdrop of escalating tension between monetary authorities and the executive branch. Federal Reserve Chairman Kevin Warsh defended the rate increase despite sustained public demands from President Donald Trump for lower borrowing costs, reinforcing the central bank's operational independence in its ongoing battle to tame stubborn inflation.\n\nFinancial markets across multiple asset classes experienced immediate volatility following the announcement and press conference. While bond markets found support in the central bank's inflation-fighting stance, equity futures retreated and digital assets pared gains as investors adjusted to the prospect of higher interest rates extending well into the coming year.",
+    "sections": [
+      {
+        "heading": "Monetary Tightening to Curb Persistent Inflation",
+        "body": "The Federal Reserve's latest policy action underscores its resolve to bring U.S. inflation under control. By delivering its second rate hike in four months, the central bank communicated to both Wall Street and consumers that borrowing costs must rise further to extinguish stubborn price pressures.\n\nAlongside the immediate rate increase, official projections signaled that two additional hikes could follow in 2027. Some market observers have noted that fully taming inflationary pressures might ultimately require up to three more rate adjustments, underscoring that the tightening cycle remains actively underway."
+      },
+      {
+        "heading": "Political Pressures and Central Bank Independence",
+        "body": "The rate decision occurred amid heightened political scrutiny. President Donald Trump publicly criticized the central bank's stance, describing higher interest rates as unfair, arguing that borrowing costs are far too high, and asserting that lower rates are needed to assist the government in paying down debt.\n\nEfforts to sway the central bank extended beyond public statements. Natalie Harp, an aide to President Trump, sent an email directly to Federal Reserve board members to demand interest rate cuts. Despite these escalated calls for a major rate reduction, Chairman Warsh moved forward with the planned policy hike, defending the decision as necessary for long-term economic stability."
+      },
+      {
+        "heading": "Wall Street Reassesses the 'Fed Put'",
+        "body": "Investor sentiment shifted as Chairman Warsh signaled a clear departure from market expectations of monetary intervention. During Wednesday's proceedings, Warsh declared that he is not particularly focused on swings in equity markets, prompting market participants to re-evaluate the traditional assumption that the Fed would step in to cushion falling share prices.\n\nThis explicit stance sent a direct message to Wall Street that equity valuations will not dictate monetary policy. The Dow Jones Industrial Average finished Wednesday's volatile session marginally below the flatline, while stock index futures subsequently retreated as initial optimism gave way to concerns about the potential pace of monetary tightening."
+      },
+      {
+        "heading": "Divergent Reactions Across Asset Classes",
+        "body": "The Fed's announcement generated mixed responses across global asset classes. U.S. Treasuries rallied and yields retreated as investors viewed the rate hike and inflation focus as a credible commitment to restoring price stability, though short-term Treasury yields later turned higher as traders priced in the projected 2027 rate hikes.\n\nIn risk assets, digital currencies felt the impact of sustained higher rates, with Bitcoin paring earlier gains following the 2027 forecast, while remaining above $50,000. In equity trading, individual mega-cap tech shares such as Nvidia Corp. declined in overnight sessions, reflecting caution among growth-oriented equity investors."
+      },
+      {
+        "heading": "International Repercussions and Regional Spillovers",
+        "body": "The Fed's tightening path immediately reverberated across international financial centers. The Hong Kong Monetary Authority raised its key interest rate on Thursday, moving in tandem with the U.S. central bank to manage domestic inflationary dynamics within its currency framework.\n\nConcurrently, market sentiment across Asian equities remained resilient. Some regional analysts noted that Chairman Warsh's broader press commentary struck a tone that was viewed as less aggressively hawkish than feared, which helped temper risk aversion across Asian markets despite the higher cost of global capital."
+      }
+    ],
+    "key_takeaways": [
+      "The Federal Reserve delivered an interest rate increase—its second in four months—and signaled two more hikes in 2027 to combat stubborn inflation.",
+      "Chairman Kevin Warsh defended the policy decision in the face of direct pressure from President Donald Trump, who demanded lower rates and rate cuts.",
+      "Warsh indicated that he is not focused on stock market swings, prompting Wall Street to reassess assumptions regarding the central bank stepping in to support share prices.",
+      "Cross-asset reactions included a rally in long-term Treasuries, pullbacks in equity futures and Bitcoin, and an immediate rate hike by the Hong Kong Monetary Authority."
+    ],
+    "conclusion": "The Federal Reserve's December policy move highlights an unwavering priority: subduing stubborn inflation regardless of political demands or equity market wobbles. By charting an explicit path for additional tightening into 2027, the central bank has reaffirmed its mandate of price stability over market appeasement.\n\nAs investors navigate an extended environment of elevated borrowing costs, attention shifts toward incoming economic data, including key consumer inflation reports, to gauge whether the Fed's projected path will sufficiently anchor prices without generating excessive economic strain.",
+    "sources": [
+      {
+        "article_id": "a0",
+        "title": "US Stock Futures Decline, Treasuries Extend Gains: Markets Wrap",
+        "source_name": "Bloomberg Markets",
+        "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+        "published_time": "2026-12-09T23:05:36+00:00"
+      },
+      {
+        "article_id": "a1",
+        "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+        "source_name": "CNBC Top News",
+        "source_url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+        "published_time": "2026-12-09T22:59:12+00:00"
+      },
+      {
+        "article_id": "a2",
+        "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+        "source_name": "MarketWatch Top Stories",
+        "source_url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+        "published_time": "2026-12-09T22:27:00+00:00"
+      },
+      {
+        "article_id": "a3",
+        "title": "Warsh’s Stock-Market Jab Prompts Wall Street to Reassess Fed Put",
+        "source_name": "Bloomberg Markets",
+        "source_url": "https://www.bloomberg.com/news/articles/2026-12-10/warsh-s-stock-market-jab-prompts-wall-street-to-reassess-fed-put",
+        "published_time": "2026-12-10T01:14:46+00:00"
+      },
+      {
+        "article_id": "a9",
+        "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
+        "source_name": "CNBC Top News",
+        "source_url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+        "published_time": "2026-12-09T22:53:22+00:00"
+      },
+      {
+        "article_id": "a11",
+        "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+        "source_name": "CNBC Top News",
+        "source_url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+        "published_time": "2026-12-09T20:11:16+00:00"
+      }
+    ],
+    "provider": "Gemini",
+    "featured_image": "https://images.unsplash.com/photo-1771736007142-e1348a02f006?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8RmVkZXJhbCUyMFJlc2VydmUlMjBSYXRlJTIwRGVjaXNpb24lMjBhbmQlMjBNb25ldGFyeSUyMFRpZ2h0ZW5pbmclMjBPdXRsb29rfGVufDF8MHx8fDE3OTY4Njk0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "featured_image_credit": "Photo by Giorgio Trovato on Unsplash",
+    "featured_image_credit_html": "<a href=\"https://unsplash.com/@giorgiotrovato?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Giorgio Trovato</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>",
+    "featured_image_fallback": false
+  },
+  "generated_at_utc": "2026-12-10T02:22:59.124774+00:00",
+  "generated_at_local": "2026-12-10 07:52:59 +0530",
+  "article_count_collected": 45,
+  "feed_status": [
+    {
+      "source": "BBC Business",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "source": "CNBC Top News",
+      "status": "ok",
+      "items": 15
+    },
+    {
+      "source": "Federal Reserve",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "SEC Press Releases",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "MarketWatch Top Stories",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "Bloomberg Markets",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "Investing.com Markets",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "Investing.com Crypto",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "Investing.com Forex",
+      "status": "ok",
+      "items": 5
+    },
+    {
+      "source": "Investing.com Commodities",
+      "status": "ok",
+      "items": 3
+    }
+  ]
+}
