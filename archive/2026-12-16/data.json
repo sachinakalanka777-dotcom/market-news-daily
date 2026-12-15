@@ -1,55 +1,285 @@
 {
-  "market_overview": "US equities fell amid rising rate‑hike expectations, while gold prices rose as investors sought inflation hedges. Treasury yields edged higher on stronger core producer prices, reflecting mixed sentiment across markets.",
+  "market_overview": "Today's global market-relevant headlines are listed below. AI summarization was unavailable, so publisher-provided snippets are shown without adding unsupported analysis.",
   "stories": [
     {
       "rank": 1,
       "article_id": "a0",
       "headline": "US Stocks Decline on Rate Hike Fears; Oracle Up on Earnings",
-      "summary": "US equities slid on Tuesday after data pointing to sticky inflation bolstered the case for the Federal Reserve to continue raising interest rates. Oracle shares rose on earnings.",
+      "summary": "US equities slid on Tuesday after data pointing to sticky inflation bolstered the case for the Federal Reserve to continue raising interest rates.",
       "source_name": "Bloomberg Markets",
       "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism",
       "published_time": "2026-12-15T12:43:59+00:00",
-      "impact_type": "Bearish",
-      "market_impact": "The decline may weigh on broader market sentiment as investors anticipate further rate hikes.",
-      "sectors_affected": [
-        "Banking"
-      ],
-      "category": "Markets",
-      "image_keywords": "stocks decline markets",
-      "image": "https://images.unsplash.com/photo-1768242079046-c9c633187db1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mnx8c3RvY2tzJTIwZGVjbGluZSUyMG1hcmtldHN8ZW58MXwwfHx8MTc5NzM2NDAzOXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Jakub Żerdzicki on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@jakubzerdzicki?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jakub Żerdzicki</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "impact_type": "Neutral",
+      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
+      "sectors_affected": [],
+      "category": "Earnings",
+      "image_keywords": "corporate earnings financial results",
+      "image": "https://images.unsplash.com/flagged/photo-1559733404-9b79677fc959?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8M3x8Y29ycG9yYXRlJTIwZWFybmluZ3MlMjBmaW5hbmNpYWwlMjByZXN1bHRzfGVufDF8MHx8fDE3OTczNjcwMDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Loui Kiær on Unsplash",
+      "summary_method": "Publisher snippet (AI unavailable)",
+      "image_credit_html": "<a href=\"https://unsplash.com/@plutonicmedia?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Loui Kiær</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 2,
       "article_id": "a1",
-      "headline": "Gold Rises as Oil Retreats and Traders Weigh Rate-Hike Outlook",
-      "summary": "Gold advanced as traders weighed a retreat in oil prices against persistent US inflation and concerns over more interest‑rate hikes, while a selloff in equities and cryptocurrencies. The move reflects a search for safe‑haven assets.",
+      "headline": "Fed’s Williams Says More Tightening Needed to Curb ‘Too High’ Inflation",
+      "summary": "Federal Reserve Bank of New York President John Williams said interest rates will need to be raised further by the US central bank to rein in inflation that he called “persistently too high.” Williams spoke Tuesday in an event at Bloomberg. (Source: Bloomberg)",
       "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-holds-drop-on-buoyant-dollar-and-bets-for-more-rate-hikes",
-      "published_time": "2026-12-15T00:01:40+00:00",
-      "impact_type": "Bullish",
-      "market_impact": "Gold's gain could provide a hedge for investors amid inflationary pressures.",
-      "sectors_affected": [
-        "Commodities"
-      ],
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video",
+      "published_time": "2026-12-15T18:51:03+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
+      "sectors_affected": [],
+      "category": "Economy",
+      "image_keywords": "global economy economic data financial markets",
+      "image": "https://images.unsplash.com/photo-1723587693184-d3121c712227?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NXx8Z2xvYmFsJTIwZWNvbm9teSUyMGVjb25vbWljJTIwZGF0YSUyMGZpbmFuY2lhbCUyMG1hcmtldHN8ZW58MXwwfHx8MTc5NzM2NzAwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Jean-Luc Picard on Unsplash",
+      "summary_method": "Publisher snippet (AI unavailable)",
+      "image_credit_html": "<a href=\"https://unsplash.com/@jeanlucbe?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jean-Luc Picard</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
+      "article_id": "a2",
+      "headline": "Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks",
+      "summary": "The Nasdaq-100 has tallied its first “death cross” since the April 2025 tariff tantrum, as the stock market’s selloff intensifies.",
+      "source_name": "MarketWatch Top Stories",
+      "source_url": "https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories",
+      "published_time": "2026-12-15T20:23:00+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
+      "sectors_affected": [],
+      "category": "Technology",
+      "image_keywords": "technology innovation semiconductor computers",
+      "image": "https://images.unsplash.com/photo-1505424297051-c3ad50b055ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTR8fHRlY2hub2xvZ3klMjBpbm5vdmF0aW9uJTIwc2VtaWNvbmR1Y3RvciUyMGNvbXB1dGVyc3xlbnwxfDB8fHwxNzk3MzY3MDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Johannes Plenio on Unsplash",
+      "summary_method": "Publisher snippet (AI unavailable)",
+      "image_credit_html": "<a href=\"https://unsplash.com/@jplenio?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Johannes Plenio</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 4,
+      "article_id": "a3",
+      "headline": "JPMorgan Slashes 2027 S&P 500 Target to 7,700 on AI Risks",
+      "summary": "JPMorgan Chase &amp; Co. strategists slashed their forecast for US stocks through the end of 2027 to among the lowest for major Wall Street firms, citing tightening financial conditions and risks to the artificial intelligence cycle.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027",
+      "published_time": "2026-12-15T16:18:47+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
+      "sectors_affected": [],
+      "category": "Technology",
+      "image_keywords": "technology innovation semiconductor computers",
+      "image": "https://images.unsplash.com/photo-1700427296131-0cc4c4610fc6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OHx8dGVjaG5vbG9neSUyMGlubm92YXRpb24lMjBzZW1pY29uZHVjdG9yJTIwY29tcHV0ZXJzfGVufDF8MHx8fDE3OTczNjcwMDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Nat on Unsplash",
+      "summary_method": "Publisher snippet (AI unavailable)",
+      "image_credit_html": "<a href=\"https://unsplash.com/@nattgw?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Nat</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 5,
+      "article_id": "a4",
+      "headline": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "published_time": "2026-12-15T19:39:56+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
+      "sectors_affected": [],
+      "category": "Technology",
+      "image_keywords": "technology innovation semiconductor computers",
+      "image": "https://images.unsplash.com/photo-1557701197-2f99da0922dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTN8fHRlY2hub2xvZ3klMjBpbm5vdmF0aW9uJTIwc2VtaWNvbmR1Y3RvciUyMGNvbXB1dGVyc3xlbnwxfDB8fHwxNzk3MzY3MDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Yogesh Phuyal on Unsplash",
+      "summary_method": "Publisher snippet (AI unavailable)",
+      "image_credit_html": "<a href=\"https://unsplash.com/@yogeshppl?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Yogesh Phuyal</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 6,
+      "article_id": "a5",
+      "headline": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids",
+      "summary": "US Treasuries rallied as a slide in equities revived demand for haven assets, with shorter-dated maturities leading the advance.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/short-term-treasuries-advance-as-s-p-500-slide-spurs-haven-bids",
+      "published_time": "2026-12-15T19:31:05+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
+      "sectors_affected": [],
+      "category": "Markets",
+      "image_keywords": "international stock exchange global financial markets",
+      "image": "https://images.unsplash.com/photo-1769028871759-8099b7474ac4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTF8fFNob3J0JTIwVGVybSUyMFRyZWFzdXJpZXMlMjBBZHZhbmNlJTIwU2xpZGUlMjBTcHVyc3xlbnwxfDB8fHwxNzk3MzY3MDA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Sasun Bughdaryan on Unsplash",
+      "summary_method": "Publisher snippet (AI unavailable)",
+      "image_credit_html": "<a href=\"https://unsplash.com/@sasun1990?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Sasun Bughdaryan</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 7,
+      "article_id": "a6",
+      "headline": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
+      "summary": "The publisher has not supplied a summary. Open the original article for full details.",
+      "source_name": "Investing.com Commodities",
+      "source_url": "https://www.investing.com/news/commodities-news/oil-prices-fall-to-fourmonth-low-as-demand-worries-outweigh-shipping-threats-5088032",
+      "published_time": "2026-12-15T18:13:01+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
+      "sectors_affected": [],
       "category": "Commodities",
-      "image_keywords": "gold price rise",
-      "image": "https://images.unsplash.com/photo-1624365168785-c65be9114821?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NHx8Z29sZCUyMHByaWNlJTIwcmlzZXxlbnwxfDB8fHwxNzk3MzY0MDM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_keywords": "gold silver oil commodities trading",
+      "image": "https://images.unsplash.com/photo-1643656351603-39d13c8826d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTV8fGdvbGQlMjBzaWx2ZXIlMjBvaWwlMjBjb21tb2RpdGllcyUyMHRyYWRpbmd8ZW58MXwwfHx8MTc5NzM2NzAwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Scottsdale Mint on Unsplash",
+      "summary_method": "Publisher snippet (AI unavailable)",
+      "image_credit_html": "<a href=\"https://unsplash.com/@scottsdalemint?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Scottsdale Mint</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 8,
+      "article_id": "a7",
+      "headline": "UBS 2027 precious metals outlook: Here are the targets for gold and silver prices",
+      "summary": "The publisher has not supplied a summary. Open the original article for full details.",
+      "source_name": "Investing.com Commodities",
+      "source_url": "https://www.investing.com/news/commodities-news/ubs-2027-precious-metals-outlook-here-are-the-targets-for-gold-and-silver-prices-5087279",
+      "published_time": "2026-12-15T12:22:43+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
+      "sectors_affected": [],
+      "category": "Commodities",
+      "image_keywords": "gold silver oil commodities trading",
+      "image": "https://images.unsplash.com/photo-1624365168968-e044f2fdf72f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTR8fGdvbGQlMjBzaWx2ZXIlMjBvaWwlMjBjb21tb2RpdGllcyUyMHRyYWRpbmd8ZW58MXwwfHx8MTc5NzM2NzAwNHww&ixlib=rb-4.1.0&q=80&w=1080",
       "image_credit": "Photo by Zlaťáky.cz on Unsplash",
-      "summary_method": "Groq",
+      "summary_method": "Publisher snippet (AI unavailable)",
       "image_credit_html": "<a href=\"https://unsplash.com/@zlataky?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Zlaťáky.cz</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 9,
+      "article_id": "a8",
+      "headline": "Treasury yields edge up as hot core producer prices offset softer annual inflation",
+      "summary": "The publisher has not supplied a summary. Open the original article for full details.",
+      "source_name": "Investing.com Forex",
+      "source_url": "https://www.investing.com/news/forex-news/german-bunds-pause-after-longest-rally-since-2015-ahead-of-ecb-5086825",
+      "published_time": "2026-12-15T13:44:50+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
+      "sectors_affected": [],
+      "category": "Economy",
+      "image_keywords": "global economy economic data financial markets",
+      "image": "https://images.unsplash.com/photo-1768242079046-c9c633187db1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8Z2xvYmFsJTIwZWNvbm9teSUyMGVjb25vbWljJTIwZGF0YSUyMGZpbmFuY2lhbCUyMG1hcmtldHN8ZW58MXwwfHx8MTc5NzM2NzAwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Jakub Żerdzicki on Unsplash",
+      "summary_method": "Publisher snippet (AI unavailable)",
+      "image_credit_html": "<a href=\"https://unsplash.com/@jakubzerdzicki?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jakub Żerdzicki</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 10,
+      "article_id": "a9",
+      "headline": "US Stocks Decline on Fed Path, AI Concerns: Markets Wrap",
+      "summary": "US stocks fell as investors remain worried about the prospect of further interest-rate increases by the Federal Reserve after latest data showed persistent inflation.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
+      "published_time": "2026-12-14T22:19:53+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
+      "sectors_affected": [],
+      "category": "Technology",
+      "image_keywords": "technology innovation semiconductor computers",
+      "image": "https://images.unsplash.com/photo-1675602488512-bdd631490fcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTB8fHRlY2hub2xvZ3klMjBpbm5vdmF0aW9uJTIwc2VtaWNvbmR1Y3RvciUyMGNvbXB1dGVyc3xlbnwxfDB8fHwxNzk3MzY3MDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Bermix Studio on Unsplash",
+      "summary_method": "Publisher snippet (AI unavailable)",
+      "image_credit_html": "<a href=\"https://unsplash.com/@bermixstudio?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Bermix Studio</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 11,
+      "article_id": "a10",
+      "headline": "How falling oil prices can take pressure off the Fed and help stocks",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
+      "published_time": "2026-12-15T19:55:58+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
+      "sectors_affected": [],
+      "category": "Commodities",
+      "image_keywords": "gold silver oil commodities trading",
+      "image": "https://images.unsplash.com/photo-1762463176350-baed663b310c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjd8fGdvbGQlMjBzaWx2ZXIlMjBvaWwlMjBjb21tb2RpdGllcyUyMHRyYWRpbmd8ZW58MXwwfHx8MTc5NzM2NzAwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Scottsdale Mint on Unsplash",
+      "summary_method": "Publisher snippet (AI unavailable)",
+      "image_credit_html": "<a href=\"https://unsplash.com/@scottsdalemint?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Scottsdale Mint</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 12,
+      "article_id": "a11",
+      "headline": "Stocks making the biggest moves Tuesday: Nvidia, Oracle, Cloudflare, Kodiak Sciences & more",
+      "summary": "Follow along as CNBC highlights the biggest moves on Wall Street.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+      "published_time": "2026-12-15T19:31:53+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
+      "sectors_affected": [],
+      "category": "Markets",
+      "image_keywords": "international stock exchange global financial markets",
+      "image": "https://images.unsplash.com/photo-1781444486357-14477ccee85f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTJ8fFN0b2NrcyUyMG1ha2luZyUyMGJpZ2dlc3QlMjBtb3ZlcyUyMFR1ZXNkYXklMjBOdmlkaWF8ZW58MXwwfHx8MTc5NzM2NzAwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Brecht Corbeel on Unsplash",
+      "summary_method": "Publisher snippet (AI unavailable)",
+      "image_credit_html": "<a href=\"https://unsplash.com/@brechtcorbeel?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Brecht Corbeel</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 13,
+      "article_id": "a12",
+      "headline": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+      "summary": "There is a seven-in-10 chance that the S&amp;P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+      "published_time": "2026-12-15T19:25:23+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
+      "sectors_affected": [],
+      "category": "Markets",
+      "image_keywords": "international stock exchange global financial markets",
+      "image": "https://images.unsplash.com/photo-1587400563263-e77a5590bfe7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MzB8fFByZWRpY3Rpb24lMjBtYXJrZXRzJTIwbG93ZXIlMjBsaWtlbGlob29kJTIwZW5kaW5nJTIweWVhcnxlbnwxfDB8fHwxNzk3MzY3MDA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by KOBU Agency on Unsplash",
+      "summary_method": "Publisher snippet (AI unavailable)",
+      "image_credit_html": "<a href=\"https://unsplash.com/@kobuagency?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">KOBU Agency</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 14,
+      "article_id": "a13",
+      "headline": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
+      "summary": "Splitting up core stock market exposure between domestic and world ETFs like Vanguard's VTI and VXUS can lead to tax savings, but don't expect a windfall.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html",
+      "published_time": "2026-12-15T19:09:55+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
+      "sectors_affected": [],
+      "category": "Markets",
+      "image_keywords": "international financial markets global business",
+      "image": "https://images.unsplash.com/photo-1788129114681-78bb60550964?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjV8fGludGVybmF0aW9uYWwlMjBmaW5hbmNpYWwlMjBtYXJrZXRzJTIwZ2xvYmFsJTIwYnVzaW5lc3N8ZW58MXwwfHx8MTc5NzM2NzAwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Pavlo Antonio on Unsplash",
+      "summary_method": "Publisher snippet (AI unavailable)",
+      "image_credit_html": "<a href=\"https://unsplash.com/@antoniosavl?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Pavlo Antonio</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 15,
+      "article_id": "a14",
+      "headline": "Argentina’s YPF Mulls Restarting Oil Imports After 9-Year Pause",
+      "summary": "Argentina’s state energy company, YPF SA, is considering resuming imports of crude oil to make up for a drop in the country’s heavy oil production, which recently reached the lowest level in at least 20 years.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/argentina-s-ypf-mulls-restarting-oil-imports-after-9-year-pause",
+      "published_time": "2026-12-15T18:44:45+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
+      "sectors_affected": [],
+      "category": "Markets",
+      "image_keywords": "international financial markets global business",
+      "image": "https://images.unsplash.com/photo-1776001606361-d8cac2bbbb90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjB8fGludGVybmF0aW9uYWwlMjBmaW5hbmNpYWwlMjBtYXJrZXRzJTIwZ2xvYmFsJTIwYnVzaW5lc3N8ZW58MXwwfHx8MTc5NzM2NzAwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by silas Tarus on Unsplash",
+      "summary_method": "Publisher snippet (AI unavailable)",
+      "image_credit_html": "<a href=\"https://unsplash.com/@silas_1976?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">silas Tarus</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     }
   ],
-  "ai_provider": "Groq",
+  "ai_provider": "fallback",
   "date": "2026-12-16",
   "market_data": {
     "bitcoin": {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 45534,
-      "change_24h": -2.61994204826526,
+      "price": 45427,
+      "change_24h": -2.407596232483095,
       "currency": "USD",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/"
@@ -57,9 +287,9 @@
     "gold": {
       "name": "Gold",
       "symbol": "XAU",
-      "price": 3715.51001,
+      "price": 3712.100098,
       "currency": "USD",
-      "updated_at": "2026-12-15T19:46:33Z",
+      "updated_at": "2026-12-15T20:33:33Z",
       "updated_at_readable": "a few seconds ago",
       "source": "Gold API",
       "source_url": "https://gold-api.com/"
@@ -74,90 +304,10 @@
       "data_type": "Daily reference rate"
     }
   },
-  "daily_blog": {
-    "date": "2026-12-16",
-    "topic": "Federal Reserve Rate Hike Outlook and Market Reactions",
-    "title": "Fed’s Tightening Path: How Rate Hike Expectations Are Shaping Global Markets",
-    "slug": "fed-tightening-path-rate-hike-expectations",
-    "meta_description": "Explore how the Federal Reserve’s stance on further rate hikes is influencing equities, bonds, commodities, and investor sentiment worldwide.",
-    "excerpt": "The Federal Reserve’s recent statements on continued tightening have sent ripples through global markets. This analysis examines the data, market reactions, and the broader implications for investors and businesses.",
-    "introduction": "The Federal Reserve’s latest remarks from New York Fed President John Williams and other officials underscore a clear message: inflation remains \"persistently too high,\" and further rate hikes are likely. These comments have reverberated across financial markets, prompting a slide in U.S. equities, a rally in short‑term Treasury yields, and a surge in gold prices as risk appetite wanes.\n\nThe backdrop to this tightening narrative is a series of economic indicators that suggest inflationary pressures are still present. While headline inflation has shown some moderation, core measures and producer price data continue to point to a sticky inflation environment. In this context, the Fed’s guidance has become a key driver of market sentiment, influencing expectations for the pace and magnitude of future policy moves.\n\nThis article dissects the recent Fed signals, the immediate market responses, and the potential ripple effects across asset classes and sectors. By grounding the discussion in the latest news releases, we aim to provide a clear, fact‑based overview of how the tightening cycle is shaping global financial markets today.",
-    "sections": [
-      {
-        "heading": "Federal Reserve’s Tightening Narrative and Inflation Data",
-        "body": "Federal Reserve Bank of New York President John Williams highlighted that the central bank will need to raise rates further to curb inflation that he described as \"persistently too high.\" His remarks came after the latest inflation data, which, while showing a slight easing in headline figures, still indicated that core inflationary pressures were not yet under control. Williams also noted that artificial intelligence (AI) could influence economic activity, adding another layer of uncertainty to the policy outlook.\n\nThese statements reinforce the Fed’s stance that the current monetary stance is still too loose relative to the inflation environment. The emphasis on continued tightening is consistent with the broader narrative that the Fed will not pause until inflation moves decisively lower.\n\nThe implications of this stance are immediate: market participants are recalibrating expectations for the timing and size of future rate hikes, which in turn affects asset pricing across the board."
-      },
-      {
-        "heading": "Market Reaction: Equities, Bonds, and Risk Sentiment",
-        "body": "Following Williams’ comments, U.S. equities fell, with the S&P 500 and Nasdaq experiencing significant declines. The market reaction was driven by a heightened perception of risk and the potential for further tightening. Short‑term Treasury yields advanced as investors sought safe‑haven assets, while the demand for riskier securities waned.\n\nGold, traditionally a hedge against inflation and a safe‑haven asset, rose as traders weighed the retreat in oil prices against persistent inflation concerns and the possibility of more rate hikes. The gold rally reflects a broader shift in risk appetite, with investors moving into assets perceived as less sensitive to interest rate changes.\n\nThe combination of a slide in equities, a rally in short‑term Treasuries, and a rise in gold underscores a market environment where uncertainty about the Fed’s future path dominates."
-      },
-      {
-        "heading": "Implications for Equity Sectors and Corporate Earnings",
-        "body": "The tightening outlook has uneven effects across sectors. Financials, which benefit from higher rates, may see a relative lift, while sectors sensitive to borrowing costs—such as real estate, utilities, and consumer discretionary—could face headwinds. Companies with high debt loads may experience higher financing costs, potentially impacting earnings.\n\nMoreover, the Fed’s emphasis on AI’s impact on the economy introduces a new variable. Firms heavily invested in AI may face both opportunities and challenges, depending on how the technology influences productivity and cost structures.\n\nJPMorgan’s recent downgrade of its 2027 S&P 500 target to 7,700, citing tightening financial conditions and AI risks, reflects a broader caution among analysts regarding the near‑term outlook for U.S. equities."
-      },
-      {
-        "heading": "Bond Market Dynamics and Yield Curve Considerations",
-        "body": "Short‑term Treasury yields have risen as investors anticipate further tightening, while longer‑dated bonds have seen more muted movements. The yield curve’s shape is a key indicator of market expectations for future economic growth and inflation.\n\nA steeper yield curve could signal expectations of stronger growth and higher inflation, whereas a flattening curve might indicate concerns about a slowdown. The current environment, with short‑term yields climbing, suggests that investors are pricing in a more aggressive tightening cycle.\n\nBond investors must monitor the Fed’s guidance closely, as any deviation from the expected path could lead to significant adjustments in bond pricing and duration risk."
-      },
-      {
-        "heading": "Commodities, Inflation Hedging, and Global Market Sentiment",
-        "body": "Commodity prices have responded to the dual forces of lower oil demand and heightened inflation concerns. Oil prices fell to a four‑month low, reflecting weaker demand outlooks, while gold advanced as a hedge against inflation and a safe‑haven asset.\n\nThe divergence between energy and precious metals highlights the complexity of commodity markets in a tightening environment. Investors seeking inflation protection may tilt toward gold and other non‑oil commodities, while those concerned about supply constraints in energy may remain cautious.\n\nGlobally, the Fed’s stance influences currency markets, with the U.S. dollar often strengthening in anticipation of higher rates. Emerging markets, which may face higher borrowing costs, could experience capital outflows as investors reallocate to dollar‑denominated assets."
-      }
-    ],
-    "key_takeaways": [
-      "The Fed’s recent statements signal a continued tightening stance, with further rate hikes likely to curb persistent inflation.",
-      "Equity markets have reacted negatively, especially sectors sensitive to borrowing costs, while gold and short‑term Treasuries have benefited from a risk‑off shift.",
-      "Bond yields, particularly in the short‑term, have risen, reflecting expectations of a steeper yield curve and a more aggressive monetary policy path.",
-      "Commodity markets are showing mixed responses: oil prices have fallen, whereas gold has risen as an inflation hedge.",
-      "Global currency markets are adjusting, with the U.S. dollar often gaining strength as investors anticipate higher U.S. rates, potentially impacting emerging‑market economies."
-    ],
-    "conclusion": "The Federal Reserve’s clear message that inflation remains too high and that further tightening is necessary has set a tone of caution across global markets. While the immediate reaction has been a decline in equities and a shift toward risk‑averse assets, the long‑term implications will depend on how quickly inflation subsides and how the Fed balances growth with price stability.\n\nInvestors should remain vigilant for any signals that could alter the policy trajectory, such as unexpected shifts in inflation data or changes in economic growth indicators. Diversifying across asset classes—particularly incorporating inflation‑protected securities and commodities—may help mitigate the heightened uncertainty.\n\nUltimately, the tightening cycle underscores the interconnectedness of monetary policy, market sentiment, and economic fundamentals. By staying informed and maintaining a balanced perspective, market participants can navigate the evolving landscape without making premature or overly optimistic assumptions.",
-    "sources": [
-      {
-        "article_id": "a0",
-        "title": "US Stocks Decline on Rate Hike Fears; Oracle Up on Earnings",
-        "source_name": "Bloomberg Markets",
-        "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism",
-        "published_time": "2026-12-15T12:43:59+00:00"
-      },
-      {
-        "article_id": "a1",
-        "title": "Gold Rises as Oil Retreats and Traders Weigh Rate-Hike Outlook",
-        "source_name": "Bloomberg Markets",
-        "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-holds-drop-on-buoyant-dollar-and-bets-for-more-rate-hikes",
-        "published_time": "2026-12-15T00:01:40+00:00"
-      },
-      {
-        "article_id": "a2",
-        "title": "Fed’s Williams Says More Tightening Needed to Curb ‘Too High’ Inflation",
-        "source_name": "Bloomberg Markets",
-        "source_url": "https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video",
-        "published_time": "2026-12-15T18:51:03+00:00"
-      },
-      {
-        "article_id": "a4",
-        "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-        "source_name": "CNBC Top News",
-        "source_url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-        "published_time": "2026-12-15T19:39:56+00:00"
-      },
-      {
-        "article_id": "a12",
-        "title": "US Stocks Push Lower on Fed Path, AI Concerns: Markets Wrap",
-        "source_name": "Bloomberg Markets",
-        "source_url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
-        "published_time": "2026-12-14T22:19:53+00:00"
-      }
-    ],
-    "provider": "Groq",
-    "featured_image": "https://images.unsplash.com/photo-1754304342491-6572d4bd2a03?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjh8fEZlZGVyYWwlMjBSZXNlcnZlJTIwUmF0ZSUyMEhpa2UlMjBPdXRsb29rJTIwYW5kJTIwTWFya2V0JTIwUmVhY3Rpb25zfGVufDF8MHx8fDE3OTczNjQwMzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "featured_image_credit": "Photo by Bozhin Karaivanov on Unsplash",
-    "featured_image_credit_html": "<a href=\"https://unsplash.com/@bkaraivanov?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Bozhin Karaivanov</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>",
-    "featured_image_fallback": false
-  },
-  "generated_at_utc": "2026-12-15T19:45:51.084367+00:00",
-  "generated_at_local": "2026-12-16 01:15:51 +0530",
-  "article_count_collected": 38,
+  "daily_blog": null,
+  "generated_at_utc": "2026-12-15T20:32:36.682334+00:00",
+  "generated_at_local": "2026-12-16 02:02:36 +0530",
+  "article_count_collected": 35,
   "feed_status": [
     {
       "source": "BBC Business",
@@ -182,17 +332,17 @@
     {
       "source": "MarketWatch Top Stories",
       "status": "ok",
-      "items": 1
+      "items": 2
     },
     {
       "source": "Bloomberg Markets",
       "status": "ok",
-      "items": 8
+      "items": 7
     },
     {
       "source": "Investing.com Markets",
       "status": "ok",
-      "items": 3
+      "items": 0
     },
     {
       "source": "Investing.com Crypto",
