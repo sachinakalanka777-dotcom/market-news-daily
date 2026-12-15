@@ -19,17 +19,16 @@ GRAPH_API_VERSION = "v27.0"
 BASE_URL = "https://graph.facebook.com"
 SITE_URL = "https://marketpulsenews.online"
 
-US_TZ = ZoneInfo("America/New_York")
 SL_TZ = ZoneInfo("Asia/Colombo")
 
 REQUEST_TIMEOUT = 40
 
-NEWS_START_HOUR = 9
-NEWS_START_MINUTE = 0
+NEWS_START_HOUR = 6
+NEWS_START_MINUTE = 15
 NEWS_INTERVAL_MINUTES = 30
 
-BLOG_HOUR = 16
-BLOG_MINUTE = 30
+BLOG_HOUR = 14
+BLOG_MINUTE = 0
 
 MAX_IMAGE_AGE_HOURS = 23
 
@@ -240,23 +239,47 @@ def get_existing_markers():
 # SCHEDULE TIME
 # --------------------------------------------------
 
+
 def get_target_date():
-
-    # Workflow runs at 06:00 Sri Lanka time.
-    # At that time, the US Eastern calendar date
-    # is normally the previous date.
-    current_et = datetime.now(US_TZ)
-
-    return current_et.date() + timedelta(days=1)
+    """Return today's date in Sri Lanka."""
+    return datetime.now(SL_TZ).date()
 
 
 def get_schedule_datetime(target_date, hour, minute):
-
+    """Create a timezone-aware Sri Lanka schedule datetime."""
     return datetime.combine(
         target_date,
         time(hour, minute),
-        tzinfo=US_TZ
+        tzinfo=SL_TZ
     )
+
+
+def get_first_news_schedule_datetime(target_date):
+    """
+    Start at 06:15 Sri Lanka time.
+    If workflow starts late, move the queue forward
+    in 30-minute steps.
+    Never schedule posts for the next day.
+    """
+    now_sl = datetime.now(SL_TZ)
+
+    candidate = get_schedule_datetime(
+        target_date,
+        NEWS_START_HOUR,
+        NEWS_START_MINUTE
+    )
+
+    minimum_time = now_sl + timedelta(minutes=10)
+
+    while candidate < minimum_time:
+        candidate += timedelta(
+            minutes=NEWS_INTERVAL_MINUTES
+        )
+
+    if candidate.date() != target_date:
+        return None
+
+    return candidate
 
 
 def get_schedule_timestamp(schedule_datetime):
@@ -473,10 +496,10 @@ def build_blog_message(blog, marker, blog_url):
 # PUBLISH ALL DAILY POSTS
 # --------------------------------------------------
 
+
 def publish_daily_posts(data):
 
     stories = data.get("stories", [])
-
     blog = data.get("daily_blog")
 
     if not isinstance(stories, list):
@@ -507,7 +530,7 @@ def publish_daily_posts(data):
     )
 
     LOG.info(
-        "Target US Eastern date: %s",
+        "Target Sri Lanka date: %s",
         target_date.isoformat()
     )
 
@@ -524,93 +547,108 @@ def publish_daily_posts(data):
     # NEWS POSTS
     # --------------------------------------------------
 
-    for index, story in enumerate(stories):
+    first_news_datetime = get_first_news_schedule_datetime(
+        target_date
+    )
 
-        if not isinstance(story, dict):
-            LOG.warning(
-                "Skipping invalid story at position %d",
-                index + 1
+    if stories and first_news_datetime is None:
+
+        LOG.error(
+            "No same-day news schedule slots remain. "
+            "News posts will not be moved to tomorrow."
+        )
+
+        failed_count += len(stories)
+
+    else:
+
+        for index, story in enumerate(stories):
+
+            if not isinstance(story, dict):
+
+                LOG.warning(
+                    "Skipping invalid story at position %d",
+                    index + 1
+                )
+
+                skipped_count += 1
+                continue
+
+            headline = story.get(
+                "headline",
+                f"Market Update {index + 1}"
             )
-            skipped_count += 1
-            continue
 
-        headline = story.get(
-            "headline",
-            f"Market Update {index + 1}"
-        )
+            marker = (
+                f"[MarketPulse-News-{archive_date}-{index + 1:02d}]"
+            )
 
-        marker = (
-            f"[MarketPulse-News-{archive_date}-{index + 1:02d}]"
-        )
+            if marker in existing_markers:
 
-        if marker in existing_markers:
+                LOG.info(
+                    "Skipping duplicate news post: %s",
+                    headline
+                )
+
+                skipped_count += 1
+                continue
+
+            schedule_datetime = (
+                first_news_datetime
+                + timedelta(
+                    minutes=index * NEWS_INTERVAL_MINUTES
+                )
+            )
+
+            if schedule_datetime.date() != target_date:
+
+                LOG.error(
+                    "No same-day schedule slot for story %d. "
+                    "Skipping instead of scheduling tomorrow.",
+                    index + 1
+                )
+
+                failed_count += 1
+                continue
+
+            image_url = story.get("image")
+
+            message = build_story_message(
+                story,
+                marker,
+                archive_url
+            )
 
             LOG.info(
-                "Skipping duplicate news post: %s",
-                headline
+                "Scheduling news %d/%d: %s at %s",
+                index + 1,
+                len(stories),
+                headline,
+                schedule_datetime.strftime(
+                    "%Y-%m-%d %I:%M %p %Z"
+                )
             )
 
-            skipped_count += 1
-            continue
+            try:
 
-        schedule_minutes = (
-            NEWS_START_HOUR * 60
-            + NEWS_START_MINUTE
-            + index * NEWS_INTERVAL_MINUTES
-        )
+                schedule_facebook_post(
+                    message=message,
+                    schedule_datetime=schedule_datetime,
+                    link=archive_url,
+                    image_url=image_url
+                )
 
-        schedule_hour = schedule_minutes // 60
-        schedule_minute = schedule_minutes % 60
+                scheduled_count += 1
+                existing_markers.add(marker)
 
-        if schedule_hour >= 24:
-            LOG.error(
-                "No available schedule slot for story %d",
-                index + 1
-            )
-            failed_count += 1
-            continue
+            except Exception:
 
-        schedule_datetime = get_schedule_datetime(
-            target_date,
-            schedule_hour,
-            schedule_minute
-        )
+                LOG.exception(
+                    "Failed to schedule news post: %s",
+                    headline
+                )
 
-        image_url = story.get("image")
-
-        message = build_story_message(
-            story,
-            marker,
-            archive_url
-        )
-
-        LOG.info(
-            "Scheduling news %d/%d: %s",
-            index + 1,
-            len(stories),
-            headline
-        )
-
-        try:
-
-            schedule_facebook_post(
-                message=message,
-                schedule_datetime=schedule_datetime,
-                link=archive_url,
-                image_url=image_url
-            )
-
-            scheduled_count += 1
-            existing_markers.add(marker)
-
-        except Exception:
-
-            LOG.exception(
-                "Failed to schedule news post: %s",
-                headline
-            )
-
-            failed_count += 1
+                failed_count += 1
 
     # --------------------------------------------------
     # DAILY BLOG POST
@@ -620,7 +658,9 @@ def publish_daily_posts(data):
 
         blog_slug = blog["slug"]
 
-        marker = f"[MarketPulse-Blog-{archive_date}-{blog_slug}]"
+        marker = (
+            f"[MarketPulse-Blog-{archive_date}-{blog_slug}]"
+        )
 
         if marker in existing_markers:
 
@@ -637,44 +677,93 @@ def publish_daily_posts(data):
                 f"{SITE_URL}/blog/{blog_slug}/"
             )
 
+            # Default blog time: 02:00 PM Sri Lanka time.
             blog_schedule = get_schedule_datetime(
                 target_date,
                 BLOG_HOUR,
                 BLOG_MINUTE
             )
 
-            message = build_blog_message(
-                blog,
-                marker,
-                blog_url
+            now_sl = datetime.now(SL_TZ)
+
+            minimum_blog_time = (
+                now_sl + timedelta(minutes=10)
             )
 
-            image_url = blog.get("featured_image")
+            # Keep the blog after the final news slot.
+            if first_news_datetime is not None and stories:
 
-            LOG.info(
-                "Scheduling daily blog: %s",
-                blog.get("title", blog_slug)
-            )
-
-            try:
-
-                schedule_facebook_post(
-                    message=message,
-                    schedule_datetime=blog_schedule,
-                    link=blog_url,
-                    image_url=image_url
+                last_news_datetime = (
+                    first_news_datetime
+                    + timedelta(
+                        minutes=(
+                            len(stories) - 1
+                        ) * NEWS_INTERVAL_MINUTES
+                    )
                 )
 
-                scheduled_count += 1
-                existing_markers.add(marker)
+                if last_news_datetime >= blog_schedule:
 
-            except Exception:
+                    blog_schedule = (
+                        last_news_datetime
+                        + timedelta(
+                            minutes=NEWS_INTERVAL_MINUTES
+                        )
+                    )
 
-                LOG.exception(
-                    "Failed to schedule daily blog"
+            # Ensure Facebook's minimum 10-minute lead time.
+            while blog_schedule < minimum_blog_time:
+
+                blog_schedule += timedelta(
+                    minutes=NEWS_INTERVAL_MINUTES
                 )
 
-                failed_count += 1
+            if blog_schedule.date() != target_date:
+
+                LOG.error(
+                    "No same-day blog schedule slot remains. "
+                    "Blog post will not be moved to tomorrow."
+                )
+
+                blog_schedule = None
+
+            if blog_schedule is not None:
+
+                message = build_blog_message(
+                    blog,
+                    marker,
+                    blog_url
+                )
+
+                image_url = blog.get("featured_image")
+
+                LOG.info(
+                    "Scheduling daily blog: %s at %s",
+                    blog.get("title", blog_slug),
+                    blog_schedule.strftime(
+                        "%Y-%m-%d %I:%M %p %Z"
+                    )
+                )
+
+                try:
+
+                    schedule_facebook_post(
+                        message=message,
+                        schedule_datetime=blog_schedule,
+                        link=blog_url,
+                        image_url=image_url
+                    )
+
+                    scheduled_count += 1
+                    existing_markers.add(marker)
+
+                except Exception:
+
+                    LOG.exception(
+                        "Failed to schedule daily blog"
+                    )
+
+                    failed_count += 1
 
     else:
 
@@ -688,10 +777,14 @@ def publish_daily_posts(data):
 
     LOG.info("------------------------------------")
     LOG.info("FACEBOOK SCHEDULING SUMMARY")
-    LOG.info("Scheduled successfully: %d", scheduled_count)
+    LOG.info(
+        "Scheduled successfully: %d",
+        scheduled_count
+    )
     LOG.info("Skipped: %d", skipped_count)
     LOG.info("Failed: %d", failed_count)
     LOG.info("------------------------------------")
+
 
 
 # --------------------------------------------------
