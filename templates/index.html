@@ -224,6 +224,19 @@
     </div>
   </section>
 
+  {% if trend_report %}
+  <section class="panel trend-panel">
+    <div class="section-kicker">CROSS-SOURCE COVERAGE</div>
+    <h2>Trending Market Topics</h2>
+    <p class="sub">Topics receiving repeated coverage across the monitored news sources. Coverage is not a measure of market direction.</p>
+    <div class="tags">
+      {% for trend in trend_report %}
+      <span class="tag">{{ trend.topic }} · {{ trend.source_count }} sources</span>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
   <!-- Top Market Drivers -->
   <div class="section-heading">
     <div>
@@ -283,6 +296,22 @@
           <b>Market perspective</b><br>
           {{ story.market_impact }}
         </div>
+
+        {% for company in story.company_intelligence or [] %}
+        <details class="company-intelligence">
+          <summary>{{ company.name }} ({{ company.ticker }}{% if company.exchange %} · {{ company.exchange }}{% endif %})</summary>
+          {% if company.industry %}<p><b>Industry:</b> {{ company.industry }}</p>{% endif %}
+          {% if company.headquarters %}<p><b>Headquarters:</b> {{ company.headquarters }}</p>{% endif %}
+          {% if company.metrics %}
+          <ul>
+            {% for metric_name, metric in company.metrics.items() %}
+            <li><b>{{ metric_name.replace('_', ' ').title() }}:</b> {{ metric.display }} (period ended {{ metric.period_end }}, {{ metric.form }}, filed {{ metric.filed }})</li>
+            {% endfor %}
+          </ul>
+          {% endif %}
+          <small>Official SEC filing data · <a href="{{ company.filing_url }}" target="_blank" rel="noopener noreferrer">View SEC filings</a></small>
+        </details>
+        {% endfor %}
 
         <div class="card-bottom">
 

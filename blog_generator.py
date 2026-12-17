@@ -23,7 +23,10 @@ from the supplied news articles and write an original,
 well-researched-style educational market analysis article.
 
 STRICT FACTUAL RULES:
-- Use ONLY facts contained in the supplied articles.
+- Use ONLY facts contained in the supplied news articles and the
+  supplied company_intelligence fields.
+- When using company financial facts, preserve their reporting period
+  and filing date and cite the supplied official SEC source links.
 - Never invent statistics, prices, dates, quotations,
   company statements, forecasts or events.
 - Do not present assumptions as confirmed facts.
@@ -87,11 +90,16 @@ def extract_blog_json(text):
     return result
 
 
-def prepare_candidates(articles):
-    """Prepare a limited set of source articles for the AI."""
+def prepare_candidates(articles, story_context=None):
+    """Prepare source articles and any verified company context for the AI."""
 
     candidates = []
     source_map = {}
+    story_context = {
+        str(item.get("article_id")): item
+        for item in (story_context or [])
+        if isinstance(item, dict) and item.get("article_id")
+    }
 
     for article in articles[:20]:
 
@@ -126,6 +134,9 @@ def prepare_candidates(articles):
         if article_id in source_map:
             continue
 
+        context = story_context.get(article_id, {})
+        company_intelligence = context.get("company_intelligence", [])[:2]
+
         source_map[article_id] = {
             "article_id": article_id,
             "title": title,
@@ -133,7 +144,8 @@ def prepare_candidates(articles):
             "source_url": source_url,
             "published_time": str(
                 article.get("published_time", "")
-            )
+            ),
+            "company_intelligence": company_intelligence
         }
 
         candidates.append({
@@ -146,7 +158,10 @@ def prepare_candidates(articles):
             "description": description[:500],
             "matched_topics": article.get(
                 "matched_keywords", []
-            )[:5]
+            )[:5],
+            "company_intelligence": context.get(
+                "company_intelligence", []
+            )[:2]
         })
 
     return candidates, source_map
@@ -204,13 +219,16 @@ REQUIREMENTS:
    sectors, companies or the global economy.
 7. Include risks, uncertainties and alternative considerations.
 8. Do not invent figures, prices, statistics or quotations.
-9. Do not claim a causal relationship unless the sources support it.
-10. Do not make personal investment recommendations.
-11. Use only exact article IDs from the supplied candidates.
-12. Include two to five relevant source IDs.
-13. The slug must contain lowercase English letters,
+9. Use company financial facts only when present in company_intelligence,
+   preserve their reporting period and filing date, and identify SEC as
+   the source. Do not infer market capitalisation or CEO details.
+10. Do not claim a causal relationship unless the sources support it.
+11. Do not make personal investment recommendations.
+12. Use only exact article IDs from the supplied candidates.
+13. Include two to five relevant source IDs.
+14. The slug must contain lowercase English letters,
     numbers and hyphens only.
-14. If there is not enough reliable information to write
+15. If there is not enough reliable information to write
     a meaningful article, return:
     {{"publish": false}}
 
@@ -492,6 +510,33 @@ def validate_blog(result, source_map, date_str, provider):
             "Blog does not contain enough key takeaways"
         )
 
+    company_sources = []
+    seen_company_urls = set()
+    for source in verified_sources:
+        for company in source.get("company_intelligence", []):
+            for label, url in (
+                ("SEC company facts", company.get("facts_url")),
+                ("SEC filing history", company.get("filing_url")),
+            ):
+                if url and url not in seen_company_urls:
+                    company_sources.append({
+                        "title": f"{company.get('name', 'Company')} — {label}",
+                        "source_name": "U.S. Securities and Exchange Commission",
+                        "source_url": url
+                    })
+                    seen_company_urls.add(url)
+
+    article_text = " ".join(
+        [introduction, conclusion]
+        + [section["body"] for section in clean_sections]
+        + clean_takeaways
+    )
+    word_count = len(re.findall(r"\b[\w’'-]+\b", article_text))
+    if not 600 <= word_count <= 900:
+        raise ValueError(
+            f"Blog word count must be 600-900; received {word_count}"
+        )
+
     slug = make_slug(result.get("slug") or title)
 
     if not slug:
@@ -512,12 +557,14 @@ def validate_blog(result, source_map, date_str, provider):
         "sections": clean_sections,
         "key_takeaways": clean_takeaways,
         "conclusion": conclusion,
+        "word_count": word_count,
         "sources": verified_sources,
+        "company_sources": company_sources,
         "provider": provider
     }
 
 
-def generate_daily_blog(articles, date_str):
+def generate_daily_blog(articles, date_str, story_context=None):
     """
     Generate one daily financial blog article.
 
@@ -525,7 +572,10 @@ def generate_daily_blog(articles, date_str):
     Does not write files or modify the website.
     """
 
-    candidates, source_map = prepare_candidates(articles)
+    candidates, source_map = prepare_candidates(
+        articles,
+        story_context=story_context
+    )
 
     if len(candidates) < 2:
         LOG.warning(
@@ -557,8 +607,11 @@ def generate_daily_blog(articles, date_str):
                 "Daily blog generated successfully using Gemini: %s",
                 blog["title"]
             )
+            return blog
 
-        return blog
+        LOG.warning(
+            "Gemini declined to publish the blog; trying Groq independently."
+        )
 
     except Exception as gemini_error:
 

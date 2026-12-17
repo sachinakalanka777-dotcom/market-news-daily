@@ -551,26 +551,24 @@ def publish_daily_posts(data):
         target_date
     )
 
-    if stories and first_news_datetime is None:
+    last_scheduled_news_datetime = None
 
+    if stories and first_news_datetime is None:
         LOG.error(
             "No same-day news schedule slots remain. "
             "News posts will not be moved to tomorrow."
         )
-
         failed_count += len(stories)
 
     else:
+        pending_stories = []
 
         for index, story in enumerate(stories):
-
             if not isinstance(story, dict):
-
                 LOG.warning(
                     "Skipping invalid story at position %d",
                     index + 1
                 )
-
                 skipped_count += 1
                 continue
 
@@ -578,40 +576,36 @@ def publish_daily_posts(data):
                 "headline",
                 f"Market Update {index + 1}"
             )
-
             marker = (
                 f"[MarketPulse-News-{archive_date}-{index + 1:02d}]"
             )
 
             if marker in existing_markers:
-
                 LOG.info(
                     "Skipping duplicate news post: %s",
                     headline
                 )
-
                 skipped_count += 1
                 continue
 
+            pending_stories.append((index, story, marker, headline))
+
+        # Compact the queue after duplicate filtering so there are no
+        # artificial gaps between posts.
+        for queue_index, (original_index, story, marker, headline) in enumerate(pending_stories):
             schedule_datetime = (
                 first_news_datetime
-                + timedelta(
-                    minutes=index * NEWS_INTERVAL_MINUTES
-                )
+                + timedelta(minutes=queue_index * NEWS_INTERVAL_MINUTES)
             )
 
             if schedule_datetime.date() != target_date:
-
                 LOG.error(
                     "No same-day schedule slot for story %d. "
                     "Skipping instead of scheduling tomorrow.",
-                    index + 1
+                    original_index + 1
                 )
-
                 failed_count += 1
                 continue
-
-            image_url = story.get("image")
 
             message = build_story_message(
                 story,
@@ -621,33 +615,28 @@ def publish_daily_posts(data):
 
             LOG.info(
                 "Scheduling news %d/%d: %s at %s",
-                index + 1,
-                len(stories),
+                queue_index + 1,
+                len(pending_stories),
                 headline,
-                schedule_datetime.strftime(
-                    "%Y-%m-%d %I:%M %p %Z"
-                )
+                schedule_datetime.strftime("%Y-%m-%d %I:%M %p %Z")
             )
 
             try:
-
                 schedule_facebook_post(
                     message=message,
                     schedule_datetime=schedule_datetime,
                     link=archive_url,
-                    image_url=image_url
+                    image_url=story.get("image")
                 )
-
                 scheduled_count += 1
                 existing_markers.add(marker)
+                last_scheduled_news_datetime = schedule_datetime
 
             except Exception:
-
                 LOG.exception(
                     "Failed to schedule news post: %s",
                     headline
                 )
-
                 failed_count += 1
 
     # --------------------------------------------------
@@ -690,25 +679,13 @@ def publish_daily_posts(data):
                 now_sl + timedelta(minutes=10)
             )
 
-            # Keep the blog after the final news slot.
-            if first_news_datetime is not None and stories:
-
-                last_news_datetime = (
-                    first_news_datetime
-                    + timedelta(
-                        minutes=(
-                            len(stories) - 1
-                        ) * NEWS_INTERVAL_MINUTES
-                    )
-                )
-
-                if last_news_datetime >= blog_schedule:
-
+            # Keep the blog after the final news post that was
+            # actually scheduled, not after skipped/duplicate stories.
+            if last_scheduled_news_datetime is not None:
+                if last_scheduled_news_datetime >= blog_schedule:
                     blog_schedule = (
-                        last_news_datetime
-                        + timedelta(
-                            minutes=NEWS_INTERVAL_MINUTES
-                        )
+                        last_scheduled_news_datetime
+                        + timedelta(minutes=NEWS_INTERVAL_MINUTES)
                     )
 
             # Ensure Facebook's minimum 10-minute lead time.

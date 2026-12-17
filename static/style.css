@@ -735,3 +735,37 @@ footer {
         padding: 19px;
     }
 }
+
+
+/* Content Engine 2.0: trend and company research panels */
+.trend-panel {
+  margin: 24px 0;
+  padding: 22px;
+}
+.trend-panel .sub {
+  max-width: 780px;
+  line-height: 1.65;
+}
+.company-intelligence {
+  margin: 14px 0;
+  padding: 12px 14px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 10px;
+  background: rgba(148, 163, 184, 0.04);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.company-intelligence summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.company-intelligence p {
+  margin: 7px 0;
+}
+.company-intelligence ul {
+  margin: 8px 0;
+  padding-left: 20px;
+}
+.company-intelligence a {
+  color: #60a5fa;
+}

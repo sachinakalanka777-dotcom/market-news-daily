@@ -16,7 +16,7 @@ concurrency:
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
 
     steps:
       - name: Checkout source
@@ -60,6 +60,9 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      - name: Run Content Engine tests
+        run: python -m unittest discover -s tests -v
+
       - name: Generate daily market briefing
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -69,6 +72,7 @@ jobs:
           GROQ_MODEL: openai/gpt-oss-20b
           MAX_STORIES: '15'
           LOOKBACK_HOURS: '48'
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
         run: python main.py
 
       - name: Verify archive history after build
@@ -78,6 +82,23 @@ jobs:
 
           echo "=== Archive links in listing ==="
           grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}/index.html' site/archive/index.html || true
+
+      - name: Validate generated website
+        run: |
+          test -s site/index.html
+          test -s site/sitemap.xml
+          test -s site/robots.txt
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+          ET.parse("site/sitemap.xml")
+          print("Generated homepage and sitemap validated.")
+          PY
+
+      - name: Remove source and workflow files from public deployment
+        run: |
+          rm -f site/*.py site/requirements.txt
+          rm -rf site/templates site/.github
+          echo "Removed non-public source files from deployment directory."
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4

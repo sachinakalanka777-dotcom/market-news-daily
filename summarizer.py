@@ -65,9 +65,12 @@ def build_prompt(articles):
             "published": article.get("published_time", ""),
             "snippet": article.get("description", "")[:180],
             "relevance": article.get("relevance_score", 0),
+            "trend_score": article.get("trend_score", 0),
+            "coverage_count": article.get("coverage_count", 1),
+            "coverage_sources": article.get("coverage_sources", [])[:6],
             "matched_topics": article.get(
                 "matched_keywords", []
-            )[:3],
+            )[:5],
         })
 
     return f"""Review these candidate news items for their potential
@@ -556,6 +559,10 @@ def fallback_data(articles):
             "summary": description[:420],
             "source_name": article.get("source", ""),
             "source_url": article.get("link", ""),
+            "coverage_count": article.get("coverage_count", 1),
+            "coverage_sources": article.get("coverage_sources", [article.get("source", "")]),
+            "trend_score": article.get("trend_score", article.get("relevance_score", 0)),
+            "trend_topics": article.get("trend_topics", article.get("matched_keywords", [])),
             "published_time": article.get(
                 "published_time",
                 "Date not supplied by source"
@@ -650,6 +657,10 @@ def normalize_result(raw, articles, provider):
             )[:900],
             "source_name": source.get("source", ""),
             "source_url": source.get("link", ""),
+            "coverage_count": source.get("coverage_count", 1),
+            "coverage_sources": source.get("coverage_sources", [source.get("source", "")]),
+            "trend_score": source.get("trend_score", source.get("relevance_score", 0)),
+            "trend_topics": source.get("trend_topics", source.get("matched_keywords", [])),
             "published_time": source.get(
                 "published_time",
                 "Date not supplied by source"
@@ -749,21 +760,20 @@ def summarize_articles(articles, retries=3):
                 if result.get("ai_provider") == "fallback":
                     LOG.warning(
                         "%s returned no usable stories; "
-                        "publisher snippets selected",
+                        "trying the next configured provider",
                         provider
                     )
-                else:
-                    LOG.info(
-                        "%s summarization successful: %d stories",
-                        provider,
-                        len(result["stories"])
-                    )
+                    continue
 
-                    LOG.info(
-                        "Market overview generated successfully by %s",
-                        provider
-                    )
-
+                LOG.info(
+                    "%s summarization successful: %d stories",
+                    provider,
+                    len(result["stories"])
+                )
+                LOG.info(
+                    "Market overview generated successfully by %s",
+                    provider
+                )
                 return result
 
             except Exception:
@@ -796,4 +806,7 @@ def summarize_articles(articles, retries=3):
         "using publisher snippets"
     )
 
+    return fallback_data(articles)
+
+    LOG.error("All configured AI providers failed; using publisher snippets.")
     return fallback_data(articles)

@@ -401,6 +401,16 @@
           <p class="category-story-summary">
             {{ story.summary }}
           </p>
+          {% for company in story.company_intelligence or [] %}
+          <details class="company-intelligence">
+            <summary>{{ company.name }} ({{ company.ticker }})</summary>
+            {% if company.industry %}<p>{{ company.industry }}</p>{% endif %}
+            {% for metric_name, metric in company.metrics.items() %}
+            <p>{{ metric_name.replace('_', ' ').title() }}: {{ metric.display }} ({{ metric.period_end }}, {{ metric.form }})</p>
+            {% endfor %}
+            <a href="{{ company.filing_url }}" target="_blank" rel="noopener">Official SEC filings ↗</a>
+          </details>
+          {% endfor %}
 
           <div class="category-story-meta">
 

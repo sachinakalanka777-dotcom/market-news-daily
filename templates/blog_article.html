@@ -6,14 +6,54 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ blog.title }} | MarketPulse News</title>
   <meta name="description" content="{{ blog.meta_description }}">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="MarketPulse News">
   <link rel="canonical" href="{{ canonical_url }}">
   <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MarketPulse News">
   <meta property="og:title" content="{{ blog.title }}">
   <meta property="og:description" content="{{ blog.meta_description }}">
+  <meta property="og:url" content="{{ canonical_url }}">
+  <meta property="article:published_time" content="{{ blog.date }}">
   {% if blog.featured_image %}
   <meta property="og:image" content="{{ blog.featured_image }}">
   {% endif %}
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ blog.title }}">
+  <meta name="twitter:description" content="{{ blog.meta_description }}">
+  {% if blog.featured_image %}
+  <meta name="twitter:image" content="{{ blog.featured_image }}">
+  {% endif %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": {{ blog.title|tojson }},
+    "description": {{ blog.meta_description|tojson }},
+    "datePublished": {{ blog.date|tojson }},
+    "dateModified": {{ blog.date|tojson }},
+    "wordCount": {{ blog.word_count|default(0) }},
+    "inLanguage": "en",
+    "mainEntityOfPage": {{ canonical_url|tojson }},
+    "author": {
+      "@type": "Organization",
+      "name": "MarketPulse News"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "MarketPulse News",
+      "url": "https://marketpulsenews.online/"
+    }{% if blog.featured_image %},
+    "image": {{ blog.featured_image|tojson }}{% endif %}
+  }
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3T9BVERBBJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3T9BVERBBJ');
+  </script>
   <link rel="stylesheet" href="../../static/style.css">
 </head>
 <body>
@@ -95,6 +135,21 @@
         {% endfor %}
       </ul>
     </section>
+
+    {% if blog.company_sources %}
+    <section class="blog-sources">
+      <h2>Official Company Data</h2>
+      <ul>
+        {% for source in blog.company_sources %}
+        <li>
+          <a href="{{ source.source_url }}" target="_blank" rel="noopener noreferrer">
+            {{ source.title }} — {{ source.source_name }}
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
 
     <p><a href="../index.html">← Back to all analysis articles</a></p>
 

@@ -1,9 +1,10 @@
 
+import calendar
+import html
 import logging
 import re
 import time
 from datetime import datetime, timedelta, timezone
-from time import mktime
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
 import feedparser
@@ -29,7 +30,7 @@ TRACKING_PARAMS = {
 
 def clean_html(value):
     value = re.sub(r"<[^>]+>", " ", value or "")
-    return re.sub(r"\s+", " ", value).strip()
+    return re.sub(r"\s+", " ", html.unescape(value)).strip()
 
 
 def canonical_url(url):
@@ -102,7 +103,7 @@ def parse_entry_date(entry):
         if parsed:
             try:
                 return datetime.fromtimestamp(
-                    mktime(parsed),
+                    calendar.timegm(parsed),
                     tz=timezone.utc
                 )
             except (TypeError, ValueError, OverflowError):
@@ -202,13 +203,25 @@ def get_filtered_articles(hours=None):
                 if published and published < cutoff:
                     continue
 
-                if any(
-                    is_near_duplicate(existing, title, published)
-                    for existing in articles
-                    if existing.get("source") != source_name
-                ):
+                duplicate_of = next(
+                    (
+                        existing for existing in articles
+                        if existing.get("source") != source_name
+                        and is_near_duplicate(existing, title, published)
+                    ),
+                    None
+                )
+
+                if duplicate_of is not None:
+                    duplicate_of["coverage_count"] = (
+                        int(duplicate_of.get("coverage_count", 1)) + 1
+                    )
+                    duplicate_of.setdefault("coverage_sources", []).append(source_name)
+                    duplicate_of["coverage_sources"] = sorted(
+                        set(duplicate_of["coverage_sources"])
+                    )
                     LOG.info(
-                        "Skipped similar headline from %s: %s",
+                        "Grouped cross-source coverage from %s: %s",
                         source_name,
                         title[:120]
                     )
@@ -236,6 +249,8 @@ def get_filtered_articles(hours=None):
                     ),
                     "relevance_score": score,
                     "matched_keywords": hits[:8],
+                    "coverage_count": 1,
+                    "coverage_sources": [source_name],
                     "article_id": f"a{len(articles)}",
                 })
 
@@ -263,10 +278,12 @@ def get_filtered_articles(hours=None):
                 "error": str(exc)[:240]
             })
 
-    # Highest relevance first, then newest known publication date.
+    # Combine relevance, cross-source coverage and freshness.
+    from trend_engine import enrich_with_trend_signals
+    enrich_with_trend_signals(articles)
     articles.sort(
         key=lambda x: (
-            x["relevance_score"],
+            x.get("trend_score", x["relevance_score"]),
             x["published_time"]
         ),
         reverse=True

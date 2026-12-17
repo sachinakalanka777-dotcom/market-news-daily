@@ -84,6 +84,17 @@
     <p>{{ story.summary }}</p>
     <small>{{ story.source_name }}</small> ·
     <a href="{{ story.source_url }}" target="_blank" rel="noopener">Original report ↗</a>
+    {% for company in story.company_intelligence or [] %}
+    <div class="company-intelligence">
+      <b>{{ company.name }} ({{ company.ticker }})</b>
+      {% if company.industry %} · {{ company.industry }}{% endif %}
+      {% if company.headquarters %}<p>Headquarters: {{ company.headquarters }}</p>{% endif %}
+      {% for metric_name, metric in company.metrics.items() %}
+      <p>{{ metric_name.replace('_', ' ').title() }}: {{ metric.display }} · period ended {{ metric.period_end }} · {{ metric.form }} · filed {{ metric.filed }}</p>
+      {% endfor %}
+      <a href="{{ company.filing_url }}" target="_blank" rel="noopener noreferrer">Official SEC filings ↗</a>
+    </div>
+    {% endfor %}
   </article>
   {% endfor %}
 </main>
