@@ -1,0 +1,289 @@
+{
+  "market_overview": "Stock futures are rising as the S&P 500 seeks to maintain gains amid rate hike concerns. Gold prices have increased, reflecting optimism in tech stocks and easing Fed rate-hike expectations.",
+  "stories": [
+    {
+      "rank": 1,
+      "article_id": "a0",
+      "headline": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
+      "summary": "Stock futures climb as the S&P 500 fights to maintain 2026 gains. Traders are digesting a tech‑led rebound while concerns about rate hikes and cybersecurity continue to weigh on sentiment.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+      "published_time": "2026-12-17T05:41:55+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The rally may support broader equity sentiment but could be tempered by rate expectations.",
+      "sectors_affected": [
+        "Technology"
+      ],
+      "category": "Markets",
+      "image_keywords": "stocks futures tech",
+      "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8M3x8c3RvY2tzJTIwZnV0dXJlcyUyMHRlY2h8ZW58MXwwfHx8MTc5NzQ4ODkxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Nick Chong on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@nick604?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Nick Chong</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a1",
+      "headline": "Gold Rises as Rally in Tech Stocks Tempers Fed Rate-Hike Bets",
+      "summary": "Gold rose as a rally in equities fueled by renewed optimism in the tech sector countered concerns over the Federal Reserve’s interest rate path. The precious metal’s gains suggest investors are seeking safe‑haven assets amid rate uncertainty.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
+      "published_time": "2026-12-16T23:54:50+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Gold’s rise may bolster risk‑averse investors but could be reversed if rate hikes accelerate.",
+      "sectors_affected": [
+        "Commodities"
+      ],
+      "category": "Commodities",
+      "image_keywords": "gold tech optimism",
+      "image": "https://images.unsplash.com/photo-1714515982927-dbdb5c8cafc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8Z29sZCUyMHRlY2glMjBvcHRpbWlzbXxlbnwxfDB8fHwxNzk3NDg4OTE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by BoliviaInteligente on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@boliviainteligente?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">BoliviaInteligente</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
+      "article_id": "a2",
+      "headline": "Stocks Climb as AI Deals Lift Mood, Bonds Slide: Markets Wrap",
+      "summary": "Stocks rallied as a flurry of artificial intelligence partnerships and financing deals rekindled investor appetite for technology shares. Bonds fell amid expectations of tighter monetary policy.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
+      "published_time": "2026-12-16T22:13:27+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Tech‑driven equity gains may lift market sentiment, though bond yields could rise if policy tightens.",
+      "sectors_affected": [
+        "Technology"
+      ],
+      "category": "Markets",
+      "image_keywords": "stocks AI deals",
+      "image": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTV8fHN0b2NrcyUyMEFJJTIwZGVhbHN8ZW58MXwwfHx8MTc5NzQ4ODkxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Igor Omilaev on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@omilaev?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Igor Omilaev</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 4,
+      "article_id": "a3",
+      "headline": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+      "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term. The company’s earnings report is expected to show major growth, but Wall Street remains jittery.",
+      "source_name": "MarketWatch Top Stories",
+      "source_url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+      "published_time": "2026-12-16T21:54:00+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Micron’s results could influence semiconductor valuations, but market sentiment remains cautious.",
+      "sectors_affected": [
+        "Technology"
+      ],
+      "category": "Earnings",
+      "image_keywords": "micron earnings",
+      "image": "https://images.unsplash.com/photo-1781324155813-9d08808db9ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8bWljcm9uJTIwZWFybmluZ3N8ZW58MXwwfHx8MTc5NzQ4ODkxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Brecht Corbeel on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@brechtcorbeel?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Brecht Corbeel</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 5,
+      "article_id": "a4",
+      "headline": "Bitcoin slips as reinforced U.S. rate hike odds offset solid risk sentiment",
+      "summary": "Bitcoin slipped as reinforced U.S. rate hike odds offset solid risk sentiment. The decline reflects concerns over higher borrowing costs.",
+      "source_name": "Investing.com Crypto",
+      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-amid-little-relief-from-rate-hike-jitters-5088819",
+      "published_time": "2026-12-16T22:39:14+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Bitcoin’s dip may signal risk‑off sentiment, but could rebound if rate expectations ease.",
+      "sectors_affected": [
+        "Crypto"
+      ],
+      "category": "Crypto",
+      "image_keywords": "bitcoin rate hike",
+      "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NHx8Yml0Y29pbiUyMHJhdGUlMjBoaWtlfGVufDF8MHx8fDE3OTc0ODg5MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Kanchanara on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@kanchanara?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kanchanara</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 6,
+      "article_id": "a6",
+      "headline": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "summary": "Europe’s major central banks are poised to follow the Fed with year‑end rate hikes, with markets expecting quarter‑point increases from the Bank of England and ECB.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "published_time": "2026-12-17T00:01:01+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Higher European rates could weigh on euro‑denominated assets and global growth prospects.",
+      "sectors_affected": [
+        "Banking"
+      ],
+      "category": "Federal Reserve",
+      "image_keywords": "central bank Europe",
+      "image": "https://images.unsplash.com/photo-1594811815859-c354d5afc3dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8Y2VudHJhbCUyMGJhbmslMjBFdXJvcGV8ZW58MXwwfHx8MTc5NzQ4ODkyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Guillaume Périgois on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@guillaumeperigois?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Guillaume Périgois</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    }
+  ],
+  "ai_provider": "Groq",
+  "date": "2026-12-17",
+  "market_data": {
+    "bitcoin": {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price": 44965,
+      "change_24h": 1.045501435058383,
+      "currency": "USD",
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/"
+    },
+    "gold": {
+      "name": "Gold",
+      "symbol": "XAU",
+      "price": 3677.909912,
+      "currency": "USD",
+      "updated_at": "2026-12-17T06:25:36Z",
+      "updated_at_readable": "a few seconds ago",
+      "source": "Gold API",
+      "source_url": "https://gold-api.com/"
+    },
+    "forex": {
+      "name": "Euro / US Dollar",
+      "symbol": "EUR/USD",
+      "rate": 1.0737,
+      "date": "2026-12-17",
+      "source": "Frankfurter",
+      "source_url": "https://frankfurter.dev/",
+      "data_type": "Daily reference rate"
+    }
+  },
+  "daily_blog": {
+    "date": "2026-12-17",
+    "topic": "Global Equities Rebound Amid Tech Deals and Looming Central Bank Rate Hikes",
+    "title": "Tech Rally Lifts Global Stocks as Central Bank Tightening and Rising Oil Loom",
+    "slug": "tech-rally-lifts-global-stocks-amid-rate-hikes-and-oil-pressures",
+    "meta_description": "Tech optimism lifts equities worldwide, but impending rate hikes from major central banks and rising energy costs keep bond markets on edge.",
+    "excerpt": "Global equity markets have experienced a rebound driven by artificial intelligence partnerships and technology optimism, even as investors confront looming interest rate hikes from European central banks and the Federal Reserve.",
+    "introduction": "Global equities have witnessed renewed upward momentum, propelled by fresh dealmaking and strategic financing in the artificial intelligence sector. Stock futures pushed higher and Asian markets advanced on the back of chipmaker gains, providing relief to broader benchmarks such as the S&P 500, which has been struggling to preserve its annual gains heading into the close of 2026.\n\nHowever, this equity rebound unfolds against a challenging macroeconomic backdrop. Tighter monetary policy expectations continue to dominate investor sentiment as major central banks in Europe prepare to follow the Federal Reserve with year-end interest rate increases. At the same time, geopolitical supply tensions in the energy complex have fueled multi-day gains in crude oil prices, reinforcing pressure on fixed-income markets.\n\nAs sovereign bond yields adjust and debt investors scrutinize capital-intensive corporate initiatives, market participants find themselves balancing the immediate enthusiasm for technology innovation against the broader friction of elevated borrowing costs and lingering inflationary pressures.",
+    "sections": [
+      {
+        "heading": "AI Partnerships and Technology Momentum Lift Equities",
+        "body": "The primary catalyst supporting the recent turnaround in equities has been a wave of artificial intelligence partnerships and financing arrangements, which rekindled buying interest across the technology sector. In Asia, stock indexes advanced behind strong performances from chipmakers, while U.S. stock futures climbed as market participants digested the tech-driven recovery.\n\nThis renewed appetite for risk assets also influenced precious metals trading, where gold rebounded as equity optimism tempered market expectations regarding aggressive Federal Reserve tightening. Despite the day-to-day rebound, broader equity benchmarks face historic hurdles. The S&P 500 remains down approximately 5% so far this month and is on pace to record monthly declines across each of the year's final four months, a pattern not recorded since 1941."
+      },
+      {
+        "heading": "European Central Banks Prepare Year-End Rate Hikes",
+        "body": "While technology stocks have provided near-term momentum, international central bank policy continues to exert downward pressure on risk assets. Markets are anticipating quarter-point interest rate increases from both the Bank of England and the European Central Bank, moves that are set to lift their respective policy benchmarks to 4.25% and 2.75%.\n\nThese anticipated hikes align European monetary policy with recent moves by the Federal Reserve, demonstrating that global central banks remain committed to tightening financial conditions into year-end. Tighter policy expectations from U.S. and European authorities have kept currency and cryptocurrency markets cautious, with Bitcoin slipping and trading flat below $45,000 as monetary decisions remain front and center."
+      },
+      {
+        "heading": "Sovereign Debt Slides as Risk Appetite and Yields Rise",
+        "body": "The resurgence in equity markets has directly impacted fixed-income instruments. U.S. Treasuries extended their retreat during Asian trading hours, with sliding government bond prices reflecting a reduction in safe-haven demand as capital rotated back toward risk-oriented assets.\n\nBond markets have also been responding to persistent underlying cost metrics. Treasury yields previously ticked higher after core producer prices came in hot, offsetting the sentiment from softer annual inflation figures. The prospect of sustained or additional policy tightening across global central banks has reinforced expectations that bond yields will remain under upward pressure."
+      },
+      {
+        "heading": "Energy Supply Concerns and Financing Constraints",
+        "body": "Compounding the macro crosscurrents is the commodity complex, where crude oil prices extended gains for a second consecutive session. Fresh upward momentum in energy markets followed tanker attacks in the Middle East, which fanned supply disruption worries across key shipping channels and heightened concerns over renewed cost pressures in the real economy.\n\nSimultaneously, the appetite for high-cost infrastructure development is being tested. While demand for artificial intelligence infrastructure remains strong, Wall Street has become increasingly wary of debt used to finance AI projects. Customers and developers are actively reassessing how data center construction will be funded as credit conditions tighten, presenting a potential obstacle for sustained capital expenditure."
+      }
+    ],
+    "key_takeaways": [
+      "Artificial intelligence deals and chipmaker gains have supported a rebound across global equity markets and U.S. stock index futures.",
+      "The Bank of England and European Central Bank are widely expected to deliver 25-basis-point rate hikes, lifting key policy rates to 4.25% and 2.75%, respectively.",
+      "Treasury bond prices have declined as improving risk sentiment reduces safe-haven demand amid expectations of tighter monetary conditions.",
+      "Crude oil prices have extended gains following tanker attacks in the Middle East, introducing additional supply-side risks for markets.",
+      "The S&P 500 is down about 5% this month and faces its first four-month closing losing streak since 1941, illustrating persistent structural pressure."
+    ],
+    "conclusion": "The current market environment presents a clear tension between fundamental technology momentum and restrictive global monetary policy. While strategic investments and corporate dealmaking in artificial intelligence continue to foster pockets of equity strength, broader market gains are constrained by central bank rate hikes, rising energy prices, and increasing caution in credit markets. Investors and corporate planners must continue to navigate these conflicting forces as year-end monetary policy decisions take center stage.",
+    "sources": [
+      {
+        "article_id": "a0",
+        "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
+        "source_name": "CNBC Top News",
+        "source_url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+        "published_time": "2026-12-17T05:41:55+00:00"
+      },
+      {
+        "article_id": "a2",
+        "title": "Stocks Climb as AI Deals Lift Mood, Bonds Slide: Markets Wrap",
+        "source_name": "Bloomberg Markets",
+        "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
+        "published_time": "2026-12-16T22:13:27+00:00"
+      },
+      {
+        "article_id": "a6",
+        "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+        "source_name": "CNBC Top News",
+        "source_url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+        "published_time": "2026-12-17T00:01:01+00:00"
+      },
+      {
+        "article_id": "a11",
+        "title": "Treasuries Extend Slide as Stock Rebound Saps Haven Demand",
+        "source_name": "Bloomberg Markets",
+        "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/treasuries-ust-bonds-stocks-markets-safe-haven-demand",
+        "published_time": "2026-12-17T05:53:45+00:00"
+      },
+      {
+        "article_id": "a12",
+        "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+        "source_name": "Investing.com Commodities",
+        "source_url": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414",
+        "published_time": "2026-12-17T05:42:21+00:00"
+      }
+    ],
+    "provider": "Gemini",
+    "featured_image": "https://images.unsplash.com/photo-1648275913341-7973ae7bc9b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTV8fEdsb2JhbCUyMEVxdWl0aWVzJTIwUmVib3VuZCUyMEFtaWQlMjBUZWNoJTIwRGVhbHMlMjBhbmQlMjBMb29taW5nJTIwQ2VudHJhbCUyMEJhbmslMjBSYXRlJTIwSGlrZXN8ZW58MXwwfHx8MTc5NzQ4ODkyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "featured_image_credit": "Photo by Tyler Prahm on Unsplash",
+    "featured_image_credit_html": "<a href=\"https://unsplash.com/@tprahm?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Tyler Prahm</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>",
+    "featured_image_fallback": false
+  },
+  "generated_at_utc": "2026-12-17T06:25:07.947315+00:00",
+  "generated_at_local": "2026-12-17 11:55:07 +0530",
+  "article_count_collected": 40,
+  "feed_status": [
+    {
+      "source": "BBC Business",
+      "status": "ok",
+      "items": 5
+    },
+    {
+      "source": "CNBC Top News",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "Federal Reserve",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "SEC Press Releases",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "MarketWatch Top Stories",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "Bloomberg Markets",
+      "status": "ok",
+      "items": 9
+    },
+    {
+      "source": "Investing.com Markets",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "Investing.com Crypto",
+      "status": "ok",
+      "items": 5
+    },
+    {
+      "source": "Investing.com Forex",
+      "status": "ok",
+      "items": 5
+    },
+    {
+      "source": "Investing.com Commodities",
+      "status": "ok",
+      "items": 3
+    }
+  ]
+}
