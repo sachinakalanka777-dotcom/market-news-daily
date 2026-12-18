@@ -1,469 +1,178 @@
 {
-  "market_overview": "Today's global market-relevant headlines are listed below. AI summarization was unavailable, so publisher-provided snippets are shown without adding unsupported analysis.",
+  "market_overview": "The Bank of Japan raised rates, marking its third hike of 2026, while U.S. markets saw a rally driven by the absence of negative news. Bitcoin and oil prices also moved, reflecting mixed sentiment across asset classes.",
   "stories": [
     {
       "rank": 1,
       "article_id": "a0",
-      "headline": "Stock futures climb as S&P 500 fights to hold 2026 gains: Live updates",
-      "summary": "Traders are weighing the tech-led rebound while concerns about rate hikes and cybersecurity continue to weigh on sentiment.",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+      "headline": "BOJ Raises Rates, Capping 2026 With Most Hikes Since 1989",
+      "summary": "The Bank of Japan raised its benchmark interest rate, delivering its third hike of 2026 as it focuses on stabilizing inflation around its target after years of attempting to coax inflation. The move marks the most rate hikes since 1989 and signals a tightening stance.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-18/boj-raises-rates-ending-2026-with-third-hike-video",
       "coverage_count": 1,
       "coverage_sources": [
-        "CNBC Top News"
+        "Bloomberg Markets"
       ],
-      "trend_score": 63,
+      "trend_score": 52,
       "trend_topics": [
-        "s&p 500",
-        "stock futures",
-        "rate hike"
+        "interest rate",
+        "inflation",
+        "ppi"
       ],
-      "published_time": "2026-12-17T11:27:01+00:00",
+      "published_time": "2026-12-18T03:57:30+00:00",
       "impact_type": "Neutral",
-      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
-      "sectors_affected": [],
-      "category": "Markets",
-      "image_keywords": "international stock exchange global financial markets",
-      "image": "https://images.unsplash.com/photo-1621629057099-c7cf1fb8ca1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTR8fFN0b2NrJTIwZnV0dXJlcyUyMGNsaW1iJTIwZmlnaHRzJTIwaG9sZCUyMDIwMjZ8ZW58MXwwfHx8MTc5NzUwNjk4NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Sajad Nori on Unsplash",
-      "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@sajadnori?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Sajad Nori</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "market_impact": "The rate hike may temper growth expectations but could support the yen.",
+      "sectors_affected": [
+        "Banking",
+        "Economy"
+      ],
+      "category": "Economy",
+      "image_keywords": "central bank inflation",
+      "image": "https://images.unsplash.com/photo-1636112163085-2f0b1951d028?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjB8fGNlbnRyYWwlMjBiYW5rJTIwaW5mbGF0aW9ufGVufDF8MHx8fDE3OTc1NzI4NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by engin akyurt on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@enginakyurt?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">engin akyurt</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 2,
       "article_id": "a1",
-      "headline": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
-      "summary": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
-      "source_name": "MarketWatch Top Stories",
-      "source_url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+      "headline": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks surged",
+      "summary": "CNBC’s Jim Cramer said Thursday’s market rally was driven less by positive developments than by the absence of bad news. The rally saw major indices rise, reflecting investor optimism.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
       "coverage_count": 1,
       "coverage_sources": [
-        "MarketWatch Top Stories"
+        "CNBC Top News"
       ],
-      "trend_score": 62,
+      "trend_score": 47,
       "trend_topics": [
-        "stock market",
         "wall street",
-        "recession"
+        "market rally"
       ],
-      "published_time": "2026-12-17T09:51:00+00:00",
+      "published_time": "2026-12-17T23:15:50+00:00",
       "impact_type": "Neutral",
-      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
-      "sectors_affected": [],
-      "category": "Economy",
-      "image_keywords": "global economy economic data financial markets",
-      "image": "https://images.unsplash.com/photo-1723587693184-d3121c712227?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NXx8Z2xvYmFsJTIwZWNvbm9teSUyMGVjb25vbWljJTIwZGF0YSUyMGZpbmFuY2lhbCUyMG1hcmtldHN8ZW58MXwwfHx8MTc5NzUwNjk4NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Jean-Luc Picard on Unsplash",
-      "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@jeanlucbe?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jean-Luc Picard</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "market_impact": "The rally may encourage short‑term buying but could be volatile.",
+      "sectors_affected": [
+        "Markets"
+      ],
+      "category": "Markets",
+      "image_keywords": "market rally stocks",
+      "image": "https://images.unsplash.com/photo-1645226880663-81561dcab0ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8M3x8bWFya2V0JTIwcmFsbHklMjBzdG9ja3N8ZW58MXwwfHx8MTc5NzU3Mjg2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Adam Śmigielski on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@smigielski?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Adam Śmigielski</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 3,
-      "article_id": "a2",
-      "headline": "Temasek-Backed UST Global Said to Weigh $1 Billion IPO in India",
-      "summary": "UST Global Inc., a technology services provider backed by Temasek Holdings Pte., is exploring an initial public offering in India to raise as much as $1 billion, according to people familiar with the matter.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/temasek-backed-ust-global-said-to-weigh-1-billion-ipo-in-india",
+      "article_id": "a9",
+      "headline": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+      "summary": "The Dow Industrials rose more than 1,000 points and the Nasdaq Composite leapt 4% as a tech‑driven rally lifted the major averages on Thursday. The gains were driven by positive sentiment across sectors.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/17/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
       "coverage_count": 1,
       "coverage_sources": [
-        "Bloomberg Markets"
+        "CNBC Top News"
       ],
-      "trend_score": 53,
+      "trend_score": 33,
       "trend_topics": [
-        "initial public offering",
-        "ipo"
+        "nasdaq"
       ],
-      "published_time": "2026-12-17T10:34:02+00:00",
+      "published_time": "2026-12-17T23:53:32+00:00",
       "impact_type": "Neutral",
-      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
-      "sectors_affected": [],
-      "category": "IPO",
-      "image_keywords": "initial public offering stock exchange listing",
-      "image": "https://images.unsplash.com/photo-1745270917449-c2e2c5806586?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OXx8aW5pdGlhbCUyMHB1YmxpYyUyMG9mZmVyaW5nJTIwc3RvY2slMjBleGNoYW5nZSUyMGxpc3Rpbmd8ZW58MXwwfHx8MTc5NzUwNjk4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Arturo Añez on Unsplash",
-      "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@americanaez225?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Arturo Añez</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "market_impact": "The rally may lift market sentiment but could be short‑lived.",
+      "sectors_affected": [
+        "Markets"
+      ],
+      "category": "Markets",
+      "image_keywords": "stock market indices",
+      "image": "https://images.unsplash.com/photo-1614028674026-a65e31bfd27c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Nnx8c3RvY2slMjBtYXJrZXQlMjBpbmRpY2VzfGVufDF8MHx8fDE3OTc1NzI4NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Tech Daily on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@techdailyca?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Tech Daily</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 4,
-      "article_id": "a3",
-      "headline": "HL Klemove Is Said to Consider $250 Million IPO of Indian Unit",
-      "summary": "Auto-tech developer HL Klemove Corp. is considering a potential Indian initial public offering for its local unit, according to people familiar with the matter.",
+      "article_id": "a2",
+      "headline": "Fee Squeeze Leaves Bankers With Little to Cheer India IPO Boom",
+      "summary": "India’s equity capital market bankers are collecting smaller fees in a year of record share sales, as heavyweight issuers push down underwriting rates. The fee squeeze limits earnings for banks involved in the IPO process.",
       "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/hl-klemove-is-said-to-consider-250-million-ipo-of-indian-unit",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/fee-squeeze-leaves-bankers-with-little-to-cheer-india-ipo-boom",
       "coverage_count": 1,
       "coverage_sources": [
         "Bloomberg Markets"
       ],
-      "trend_score": 51,
+      "trend_score": 37,
       "trend_topics": [
-        "initial public offering",
         "ipo"
       ],
-      "published_time": "2026-12-17T09:19:34+00:00",
+      "published_time": "2026-12-18T04:18:08+00:00",
       "impact_type": "Neutral",
-      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
-      "sectors_affected": [],
+      "market_impact": "Reduced underwriting fees may pressure bank profitability.",
+      "sectors_affected": [
+        "Banking",
+        "IPO"
+      ],
       "category": "IPO",
-      "image_keywords": "initial public offering stock exchange listing",
-      "image": "https://images.unsplash.com/photo-1643962579371-ba03eec77f87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTZ8fGluaXRpYWwlMjBwdWJsaWMlMjBvZmZlcmluZyUyMHN0b2NrJTIwZXhjaGFuZ2UlMjBsaXN0aW5nfGVufDF8MHx8fDE3OTc1MDY5ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Amin Moshrefi on Unsplash",
-      "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@aminmoshrefi?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Amin Moshrefi</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_keywords": "IPO fees bankers",
+      "image": "https://images.unsplash.com/photo-1632507127789-eb70cc8757af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjR8fElQTyUyMGZlZXMlMjBiYW5rZXJzfGVufDF8MHx8fDE3OTc1NzI4Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Oren Elbaz on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@orenlbz?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Oren Elbaz</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 5,
       "article_id": "a4",
-      "headline": "Treasuries Drop as Haven Demand Wanes and Stocks Climb",
-      "summary": "Treasuries extended losses as a recovery in risk appetite lifted stocks, while climbing oil prices rekindled inflation concerns.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/treasuries-ust-bonds-stocks-markets-safe-haven-demand",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "Bloomberg Markets"
-      ],
-      "trend_score": 43,
-      "trend_topics": [
-        "oil prices",
-        "inflation"
-      ],
-      "published_time": "2026-12-17T05:53:45+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
-      "sectors_affected": [],
-      "category": "Markets",
-      "image_keywords": "international stock exchange global financial markets",
-      "image": "https://images.unsplash.com/photo-1791569913610-f35abd1c63bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjB8fFRyZWFzdXJpZXMlMjBEcm9wJTIwSGF2ZW4lMjBEZW1hbmQlMjBXYW5lcyUyMFN0b2Nrc3xlbnwxfDB8fHwxNzk3NTA2OTg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Kingsley Mkpandiok on Unsplash",
-      "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@iamkingsleey?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kingsley Mkpandiok</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 6,
-      "article_id": "a5",
-      "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
-      "summary": "The publisher has not supplied a summary. Open the original article for full details.",
-      "source_name": "Investing.com Commodities",
-      "source_url": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "Investing.com Commodities"
-      ],
-      "trend_score": 38,
-      "trend_topics": [
-        "oil prices"
-      ],
-      "published_time": "2026-12-17T11:12:32+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
-      "sectors_affected": [],
-      "category": "Commodities",
-      "image_keywords": "gold silver oil commodities trading",
-      "image": "https://images.unsplash.com/photo-1610375461246-83df859d849d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8Z29sZCUyMHNpbHZlciUyMG9pbCUyMGNvbW1vZGl0aWVzJTIwdHJhZGluZ3xlbnwxfDB8fHwxNzk3MzY3MDA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Jingming Pan on Unsplash",
-      "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@pokmer?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jingming Pan</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 7,
-      "article_id": "a6",
-      "headline": "Gold ticks higher amid softer dollar, equity-market rally",
-      "summary": "The publisher has not supplied a summary. Open the original article for full details.",
-      "source_name": "Investing.com Commodities",
-      "source_url": "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "Investing.com Commodities"
-      ],
-      "trend_score": 38,
-      "trend_topics": [
-        "market rally"
-      ],
-      "published_time": "2026-12-17T11:12:04+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
-      "sectors_affected": [],
-      "category": "Commodities",
-      "image_keywords": "gold silver oil commodities trading",
-      "image": "https://images.unsplash.com/photo-1641324114778-3234111fe705?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjN8fGdvbGQlMjBzaWx2ZXIlMjBvaWwlMjBjb21tb2RpdGllcyUyMHRyYWRpbmd8ZW58MXwwfHx8MTc5NzM2NzAwNHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Scottsdale Mint on Unsplash",
-      "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@scottsdalemint?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Scottsdale Mint</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 8,
-      "article_id": "a7",
-      "headline": "Milan-listed Stellantis shares fall nearly 5% as investors question turnaround strategy",
-      "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "CNBC Top News"
-      ],
-      "trend_score": 38,
-      "trend_topics": [
-        "wall street"
-      ],
-      "published_time": "2026-12-17T11:05:28+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
-      "sectors_affected": [],
-      "category": "Markets",
-      "image_keywords": "international stock exchange global financial markets",
-      "image": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICAgICAgICAgd2lkdGg9IjEyMDAiCiAgICAgICAgIGhlaWdodD0iNjc1IgogICAgICAgICB2aWV3Qm94PSIwIDAgMTIwMCA2NzUiPgoKICAgICAgPGRlZnM+CiAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJiZyIKICAgICAgICAgIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMxMDFBMkIiLz4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzA3MTExRiIvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYWNjZW50IgogICAgICAgICAgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzVEOTFGRiIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjQThDNUZGIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KCiAgICAgICAgPHBhdHRlcm4gaWQ9ImdyaWQiCiAgICAgICAgICB3aWR0aD0iNTUiIGhlaWdodD0iNTUiCiAgICAgICAgICBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgICAgIDxwYXRoIGQ9Ik0gNTUgMCBMIDAgMCAwIDU1IgogICAgICAgICAgICBmaWxsPSJub25lIgogICAgICAgICAgICBzdHJva2U9IiNGRkZGRkYiCiAgICAgICAgICAgIHN0cm9rZS1vcGFjaXR5PSIuMDQ1IgogICAgICAgICAgICBzdHJva2Utd2lkdGg9IjEiLz4KICAgICAgICA8L3BhdHRlcm4+CiAgICAgIDwvZGVmcz4KCiAgICAgIDxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjY3NSIKICAgICAgICBmaWxsPSJ1cmwoI2JnKSIvPgoKICAgICAgPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNjc1IgogICAgICAgIGZpbGw9InVybCgjZ3JpZCkiLz4KCiAgICAgIDxjaXJjbGUgY3g9IjEwMDAiIGN5PSIxNjAiIHI9IjI2MCIKICAgICAgICBmaWxsPSIjNUQ5MUZGIgogICAgICAgIG9wYWNpdHk9Ii4wOCIvPgoKICAgICAgPGNpcmNsZSBjeD0iMTA1MCIgY3k9IjEyMCIgcj0iMTc1IgogICAgICAgIGZpbGw9Im5vbmUiCiAgICAgICAgc3Ryb2tlPSIjNUQ5MUZGIgogICAgICAgIHN0cm9rZS1vcGFjaXR5PSIuMiIKICAgICAgICBzdHJva2Utd2lkdGg9IjIiLz4KCiAgICAgIDxjaXJjbGUgY3g9IjEwNTAiIGN5PSIxMjAiIHI9IjEyNSIKICAgICAgICBmaWxsPSJub25lIgogICAgICAgIHN0cm9rZT0iI0E4QzVGRiIKICAgICAgICBzdHJva2Utb3BhY2l0eT0iLjE4IgogICAgICAgIHN0cm9rZS13aWR0aD0iMiIvPgoKICAgICAgPHBhdGggZD0iTTY4MCA1MTAKICAgICAgICAgICAgICAgTDc4MCA0MzAKICAgICAgICAgICAgICAgTDg2MCA0NjUKICAgICAgICAgICAgICAgTDk2MCAzNDAKICAgICAgICAgICAgICAgTDEwNTAgMzkwCiAgICAgICAgICAgICAgIEwxMTYwIDIzMCIKICAgICAgICBmaWxsPSJub25lIgogICAgICAgIHN0cm9rZT0idXJsKCNhY2NlbnQpIgogICAgICAgIHN0cm9rZS13aWR0aD0iNSIKICAgICAgICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgICAgICAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKICAgICAgICBvcGFjaXR5PSIuNzUiLz4KCiAgICAgIDxyZWN0IHg9IjYwIiB5PSI2MCIKICAgICAgICB3aWR0aD0iOSIgaGVpZ2h0PSI0MCIKICAgICAgICByeD0iNCIKICAgICAgICBmaWxsPSJ1cmwoI2FjY2VudCkiLz4KCiAgICAgIDx0ZXh0IHg9Ijg4IiB5PSI4OCIKICAgICAgICBmb250LWZhbWlseT0iQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIKICAgICAgICBmb250LXNpemU9IjIyIgogICAgICAgIGZvbnQtd2VpZ2h0PSI3MDAiCiAgICAgICAgbGV0dGVyLXNwYWNpbmc9IjMiCiAgICAgICAgZmlsbD0iI0E4QzVGRiI+CiAgICAgICAgTUFSS0VUUFVMU0UgTkVXUwogICAgICA8L3RleHQ+CgogICAgICA8dGV4dCB4PSI2MCIgeT0iMTY1IgogICAgICAgIGZvbnQtZmFtaWx5PSJBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTciCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBsZXR0ZXItc3BhY2luZz0iMyIKICAgICAgICBmaWxsPSIjOEZBNkMzIj4KICAgICAgICBTVE9DSyBNQVJLRVRTCiAgICAgIDwvdGV4dD4KCiAgICAgIDx0ZXh0IHg9IjYwIiB5PSIyMTAiIGZvbnQtc2l6ZT0iMjkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNGNEY3RkMiPk1pbGFuLWxpc3RlZCBTdGVsbGFudGlzPC90ZXh0Pjx0ZXh0IHg9IjYwIiB5PSIyNTMiIGZvbnQtc2l6ZT0iMjkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNGNEY3RkMiPnNoYXJlcyBmYWxsIG5lYXJseSA1JSBhczwvdGV4dD48dGV4dCB4PSI2MCIgeT0iMjk2IiBmb250LXNpemU9IjI5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjRjRGN0ZDIj5pbnZlc3RvcnMgcXVlc3Rpb248L3RleHQ+CgogICAgICA8cmVjdCB4PSI2MCIgeT0iMzQwIgogICAgICAgIHdpZHRoPSIxMDUiIGhlaWdodD0iNCIKICAgICAgICByeD0iMiIKICAgICAgICBmaWxsPSJ1cmwoI2FjY2VudCkiLz4KCiAgICAgIDx0ZXh0IHg9IjYwIiB5PSI1ODAiCiAgICAgICAgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiCiAgICAgICAgZm9udC1zaXplPSIxOCIKICAgICAgICBsZXR0ZXItc3BhY2luZz0iMiIKICAgICAgICBmaWxsPSIjODI5NEFDIj4KICAgICAgICBHTE9CQUwgRklOQU5DSUFMIE1BUktFVFMKICAgICAgPC90ZXh0PgoKICAgICAgPHRleHQgeD0iMTE0MCIgeT0iNTgwIgogICAgICAgIHRleHQtYW5jaG9yPSJlbmQiCiAgICAgICAgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiCiAgICAgICAgZm9udC1zaXplPSIxNyIKICAgICAgICBmaWxsPSIjODI5NEFDIj4KICAgICAgICBNQVJLRVRQVUxTRQogICAgICA8L3RleHQ+CgogICAgPC9zdmc+CiAgICA=",
-      "image_credit": "MarketPulse News generated category illustration",
-      "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": ""
-    },
-    {
-      "rank": 9,
-      "article_id": "a8",
-      "headline": "Inteligencia artificial: gigantes tecnológicos sacuden Wall Street",
-      "summary": "En uno de los mayores ciclos de inversión de la historia de EE.UU., la insaciable demanda de capital de las empresas tecnológicas está dando paso a una nueva era de volatilidad en Wall Street.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/features/2026-12-17/inteligencia-artificial-gigantes-tecnologicos-sacuden-wall-street",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "Bloomberg Markets"
-      ],
-      "trend_score": 38,
-      "trend_topics": [
-        "wall street"
-      ],
-      "published_time": "2026-12-17T11:00:27+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
-      "sectors_affected": [],
-      "category": "Markets",
-      "image_keywords": "international stock exchange global financial markets",
-      "image": "https://images.unsplash.com/photo-1781643565886-31cb0e88084d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjZ8fEludGVsaWdlbmNpYSUyMGFydGlmaWNpYWwlMjBnaWdhbnRlcyUyMHRlY25vbCUyMGdpY29zJTIwc2FjdWRlbnxlbnwxfDB8fHwxNzk3NTA2OTg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Brecht Corbeel on Unsplash",
-      "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@brechtcorbeel?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Brecht Corbeel</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 10,
-      "article_id": "a9",
-      "headline": "Bitcoin rebounds to $45.3k with c.bank meetings in focus",
-      "summary": "The publisher has not supplied a summary. Open the original article for full details.",
+      "headline": "Bitcoin pinned below $45k, set for weekly losses as crypto appetite remains dull",
+      "summary": "Bitcoin remained below $45,000, with the cryptocurrency experiencing weekly losses amid a subdued appetite from investors. The price decline reflects broader market uncertainty.",
       "source_name": "Investing.com Crypto",
-      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-flat-below-45k-with-cbank-meetings-in-focus-5091553",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "Investing.com Crypto"
-      ],
-      "trend_score": 38,
-      "trend_topics": [
-        "bitcoin"
-      ],
-      "published_time": "2026-12-17T10:31:36+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
-      "sectors_affected": [],
-      "category": "Crypto",
-      "image_keywords": "bitcoin cryptocurrency blockchain digital assets",
-      "image": "https://images.unsplash.com/photo-1745620984342-130e09c134a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjJ8fGJpdGNvaW4lMjBjcnlwdG9jdXJyZW5jeSUyMGJsb2NrY2hhaW4lMjBkaWdpdGFsJTIwYXNzZXRzfGVufDF8MHx8fDE3OTc1MDY5ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Jen Titus on Unsplash",
-      "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@jetstreameight?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jen Titus</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 11,
-      "article_id": "a10",
-      "headline": "Buyout Bankers Limp Toward 2027 With Forecasts Fading for LBOs",
-      "summary": "It’s something of a holiday season tradition. Every December Wall Street bankers swear that next year, for sure, M&A activity will come roaring back. This year, however, they’re notably downbeat.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/buyout-bankers-limp-toward-2027-with-forecasts-fading-for-lbos",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "Bloomberg Markets"
-      ],
-      "trend_score": 37,
-      "trend_topics": [
-        "wall street"
-      ],
-      "published_time": "2026-12-17T10:10:44+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
-      "sectors_affected": [],
-      "category": "Merger",
-      "image_keywords": "corporate merger acquisition business deal",
-      "image": "https://images.unsplash.com/photo-1758519288557-9a9dee0a7f58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTl8fGNvcnBvcmF0ZSUyMG1lcmdlciUyMGFjcXVpc2l0aW9uJTIwYnVzaW5lc3MlMjBkZWFsfGVufDF8MHx8fDE3OTc1MDY5ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Vitaly Gariev on Unsplash",
-      "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@silverkblack?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Vitaly Gariev</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 12,
-      "article_id": "a11",
-      "headline": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-      "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "CNBC Top News"
-      ],
-      "trend_score": 37,
-      "trend_topics": [
-        "wall street"
-      ],
-      "published_time": "2026-12-17T10:07:29+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
-      "sectors_affected": [],
-      "category": "Technology",
-      "image_keywords": "technology innovation semiconductor computers",
-      "image": "https://images.unsplash.com/photo-1666037801539-f30fd661657a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTJ8fHRlY2hub2xvZ3klMjBpbm5vdmF0aW9uJTIwc2VtaWNvbmR1Y3RvciUyMGNvbXB1dGVyc3xlbnwxfDB8fHwxNzk3MzY3MDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Maxence Pira on Unsplash",
-      "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@maxence_pira?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Maxence Pira</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 13,
-      "article_id": "a12",
-      "headline": "Citi sees USD/JPY falling to ¥145 by end of 2027",
-      "summary": "The publisher has not supplied a summary. Open the original article for full details.",
-      "source_name": "Investing.com Forex",
-      "source_url": "https://www.investing.com/news/forex-news/citi-sees-usdjpy-falling-to-145-by-end-of-2027-93CH-5091958",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "Investing.com Forex"
-      ],
-      "trend_score": 37,
-      "trend_topics": [
-        "usd/jpy"
-      ],
-      "published_time": "2026-12-17T09:42:25+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
-      "sectors_affected": [],
-      "category": "Forex",
-      "image_keywords": "foreign exchange currency trading financial charts",
-      "image": "https://images.unsplash.com/photo-1719381565370-86f9d7a9fc34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjF8fGZvcmVpZ24lMjBleGNoYW5nZSUyMGN1cnJlbmN5JTIwdHJhZGluZyUyMGZpbmFuY2lhbCUyMGNoYXJ0c3xlbnwxfDB8fHwxNzk3NTA2OTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Jakub Żerdzicki on Unsplash",
-      "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@jakubzerdzicki?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jakub Żerdzicki</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 14,
-      "article_id": "a13",
-      "headline": "US Equities Set to Extend Gains as AI Deals Boost Sentiment",
-      "summary": "US equities are set to extend gains to a second session after a string of artificial intelligence deals reignited investor appetite for risk and fueled a rebound in tech shares.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/us-equity-futures-extend-gains-as-ai-deals-boost-sentiment",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "Bloomberg Markets"
-      ],
-      "trend_score": 37,
-      "trend_topics": [
-        "equities",
-        "artificial intelligence"
-      ],
-      "published_time": "2026-12-17T04:25:18+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
-      "sectors_affected": [],
-      "category": "Technology",
-      "image_keywords": "technology innovation semiconductor computers",
-      "image": "https://images.unsplash.com/photo-1675602488512-bdd631490fcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTB8fHRlY2hub2xvZ3klMjBpbm5vdmF0aW9uJTIwc2VtaWNvbmR1Y3RvciUyMGNvbXB1dGVyc3xlbnwxfDB8fHwxNzk3NTA2OTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Bermix Studio on Unsplash",
-      "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@bermixstudio?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Bermix Studio</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 15,
-      "article_id": "a14",
-      "headline": "Bitcoin slips as reinforced U.S. rate hike odds offset solid risk sentiment",
-      "summary": "The publisher has not supplied a summary. Open the original article for full details.",
-      "source_name": "Investing.com Crypto",
-      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-amid-little-relief-from-rate-hike-jitters-5088819",
+      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-5094094",
       "coverage_count": 1,
       "coverage_sources": [
         "Investing.com Crypto"
       ],
       "trend_score": 36,
       "trend_topics": [
-        "bitcoin",
-        "rate hike"
+        "bitcoin"
       ],
-      "published_time": "2026-12-16T22:39:14+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Potential market relevance is based on the headline and publisher snippet; direction is not independently established.",
-      "sectors_affected": [],
+      "published_time": "2026-12-18T02:53:52+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Bitcoin may continue to face downward pressure in the short term.",
+      "sectors_affected": [
+        "Crypto"
+      ],
       "category": "Crypto",
-      "image_keywords": "bitcoin cryptocurrency blockchain digital assets",
-      "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTN8fGJpdGNvaW4lMjBjcnlwdG9jdXJyZW5jeSUyMGJsb2NrY2hhaW4lMjBkaWdpdGFsJTIwYXNzZXRzfGVufDF8MHx8fDE3OTc1MDY5ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by André François McKenzie on Unsplash",
-      "summary_method": "Publisher snippet (AI unavailable)",
-      "image_credit_html": "<a href=\"https://unsplash.com/@silverhousehd?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">André François McKenzie</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_keywords": "bitcoin price crypto",
+      "image": "https://images.unsplash.com/photo-1631897641570-91326d87caf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTl8fGJpdGNvaW4lMjBwcmljZSUyMGNyeXB0b3xlbnwxfDB8fHwxNzk3NTcyODY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Michael Förtsch on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@michael_f?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Michael Förtsch</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     }
   ],
-  "ai_provider": "fallback",
-  "date": "2026-12-17",
+  "ai_provider": "Groq",
+  "date": "2026-12-18",
   "trend_report": [
     {
       "topic": "inflation",
-      "coverage_count": 8,
+      "coverage_count": 6,
       "source_count": 4,
       "sources": [
         "BBC Business",
         "Bloomberg Markets",
-        "Investing.com Forex",
-        "MarketWatch Top Stories"
-      ]
-    },
-    {
-      "topic": "rate hike",
-      "coverage_count": 7,
-      "source_count": 5,
-      "sources": [
-        "Bloomberg Markets",
         "CNBC Top News",
-        "Investing.com Commodities",
-        "Investing.com Crypto",
         "Investing.com Forex"
       ]
     },
     {
-      "topic": "wall street",
-      "coverage_count": 6,
-      "source_count": 3,
-      "sources": [
-        "Bloomberg Markets",
-        "CNBC Top News",
-        "MarketWatch Top Stories"
-      ]
-    },
-    {
-      "topic": "bitcoin",
+      "topic": "interest rate",
       "coverage_count": 4,
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
-        "Investing.com Crypto"
-      ]
-    },
-    {
-      "topic": "initial public offering",
-      "coverage_count": 2,
-      "source_count": 1,
-      "sources": [
+        "BBC Business",
         "Bloomberg Markets"
       ]
     },
     {
-      "topic": "ipo",
-      "coverage_count": 2,
-      "source_count": 1,
-      "sources": [
-        "Bloomberg Markets"
-      ]
-    },
-    {
-      "topic": "oil prices",
-      "coverage_count": 2,
+      "topic": "ppi",
+      "coverage_count": 4,
       "source_count": 2,
       "sources": [
         "Bloomberg Markets",
@@ -471,11 +180,49 @@
       ]
     },
     {
-      "topic": "equities",
+      "topic": "wall street",
+      "coverage_count": 4,
+      "source_count": 4,
+      "sources": [
+        "Bloomberg Markets",
+        "CNBC Top News",
+        "Investing.com Markets",
+        "MarketWatch Top Stories"
+      ]
+    },
+    {
+      "topic": "federal reserve",
+      "coverage_count": 4,
+      "source_count": 2,
+      "sources": [
+        "CNBC Top News",
+        "Federal Reserve"
+      ]
+    },
+    {
+      "topic": "bitcoin",
+      "coverage_count": 3,
+      "source_count": 1,
+      "sources": [
+        "Investing.com Crypto"
+      ]
+    },
+    {
+      "topic": "rate hike",
+      "coverage_count": 3,
+      "source_count": 3,
+      "sources": [
+        "Investing.com Commodities",
+        "Investing.com Crypto",
+        "Investing.com Forex"
+      ]
+    },
+    {
+      "topic": "nasdaq",
       "coverage_count": 2,
       "source_count": 1,
       "sources": [
-        "Bloomberg Markets"
+        "CNBC Top News"
       ]
     }
   ],
@@ -483,8 +230,8 @@
     "bitcoin": {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 45703,
-      "change_24h": 3.9822217315101707,
+      "price": 44751,
+      "change_24h": -0.5337756101187788,
       "currency": "USD",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/"
@@ -492,9 +239,9 @@
     "gold": {
       "name": "Gold",
       "symbol": "XAU",
-      "price": 3674.209961,
+      "price": 3675.26001,
       "currency": "USD",
-      "updated_at": "2026-12-17T11:28:07Z",
+      "updated_at": "2026-12-18T05:47:08Z",
       "updated_at_readable": "a few seconds ago",
       "source": "Gold API",
       "source_url": "https://gold-api.com/"
@@ -502,17 +249,92 @@
     "forex": {
       "name": "Euro / US Dollar",
       "symbol": "EUR/USD",
-      "rate": 1.0722,
-      "date": "2026-12-17",
+      "rate": 1.0703,
+      "date": "2026-12-18",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/",
       "data_type": "Daily reference rate"
     }
   },
-  "daily_blog": null,
-  "generated_at_utc": "2026-12-17T11:27:38.073244+00:00",
-  "generated_at_local": "2026-12-17 16:57:38 +0530",
-  "article_count_collected": 39,
+  "daily_blog": {
+    "date": "2026-12-18",
+    "topic": "Bank of Japan Interest Rate Increase",
+    "title": "Bank of Japan Raises Rates to 31-Year High Amid Rising Inflation",
+    "slug": "bank-of-japan-raises-interest-rates-inflation-yen",
+    "meta_description": "The Bank of Japan delivers its third rate increase of 2026, lifting benchmark interest rates to a 31-year high as Japanese inflation pressures persist.",
+    "excerpt": "The Bank of Japan completed its third interest rate hike of 2026, pushing benchmark rates to a 31-year high as core inflation accelerated.",
+    "introduction": "The Bank of Japan reached a significant monetary milestone by raising its benchmark interest rate, marking its third rate increase of 2026. This move caps a year featuring the highest number of rate increases by Japan's central bank since 1989. The shift highlights the central bank's ongoing pivot toward stabilizing inflation around its official target after years of aggressive monetary easing designed to lift consumer prices.\n\nThe decision comes as Japanese price metrics continue to accelerate, prompting policymakers to push benchmark borrowing costs to a fresh 31-year high. However, the policy choice also highlighted emerging divisions within the institution's leadership and prompted immediate adjustments across regional and international financial markets.",
+    "sections": [
+      {
+        "heading": "Historic Monetary Tightening Capping 2026",
+        "body": "The latest policy action represents the third rate hike executed by the Bank of Japan over the course of 2026. This series of adjustments makes 2026 the year with the most interest rate increases by the Japanese central bank since 1989. For decades, the institution focused on combating deflationary trends and attempting to coax inflation higher through ultra-loose monetary policy.\n\nWith benchmark borrowing costs reaching a fresh 31-year high, the central bank has fundamentally shifted its policy stance. The ongoing tightening demonstrates a concerted focus on keeping price growth aligned with policy goals rather than supplying endless monetary accommodation."
+      },
+      {
+        "heading": "Accelerating Inflation Pressures in Japan",
+        "body": "The policy shift occurred against a backdrop of increasing price indicators across the Japanese economy. Headline inflation climbed to 2.5%, moving upward from the prior reading of 2.3%. In addition, core inflation measures surged to their highest levels in a year, prompting central bank officials to act.\n\nMeanwhile, the core-core inflation metric, which excludes volatile items such as fresh food and energy, held steady at 2.2%. The persistence of price growth above historical levels has challenged expectations that inflation would quietly fade, giving policymakers rationale to tighten credit conditions further."
+      },
+      {
+        "heading": "Division and Dissent on the Policy Board",
+        "body": "Despite the move to raise borrowing costs, the policy decision was not unanimous among Japanese monetary authorities. The interest rate hike passed with two board members voting against the measure, pointing to conflicting views regarding the optimal trajectory of monetary normalization.\n\nInternal opposition underscores the analytical uncertainty surrounding domestic growth and price stability. As benchmark rates rise to multi-decade peaks, dissenters on the board reflect lingering questions about whether higher interest rates could create unintended friction in economic activity."
+      },
+      {
+        "heading": "Currency Stability and Equity Market Response",
+        "body": "Financial assets reacted promptly to the Bank of Japan's policy announcement. The Japanese yen held onto its gains against the United States dollar in the wake of the decision, reflecting sustained support from higher domestic yields.\n\nConversely, an early rally in Asian equity markets lost steam as investors absorbed the central bank's tightening move. The retreat in regional equities occurred alongside declining United States stock futures, cooling market sentiment following an earlier rally on Wall Street."
+      }
+    ],
+    "key_takeaways": [
+      "The Bank of Japan delivered its third rate hike of 2026, marking the most rate increases in a single year since 1989.",
+      "Benchmark borrowing costs reached a fresh 31-year high as headline inflation accelerated to 2.5% from 2.3%.",
+      "Core inflation rose to a one-year high, while the core-core inflation measure excluding fresh food and energy remained steady at 2.2%.",
+      "The policy rate decision encountered resistance, with two board members voting against the hike.",
+      "The Japanese yen held gains against the dollar following the decision, while an initial rally in Asian equities cooled."
+    ],
+    "conclusion": "The Bank of Japan's latest rate increase marks an important phase in the normalization of Japanese monetary policy, lifting rates to levels not seen in over three decades. Driven by stubborn headline and core inflation, the move emphasizes the central bank's dedication to price stability. Nonetheless, the presence of two dissenting board votes and the cooling of regional equity rallies demonstrate that managing the exit from historic accommodation remains a complex balancing act.",
+    "word_count": 625,
+    "sources": [
+      {
+        "article_id": "a0",
+        "title": "BOJ Raises Rates, Capping 2026 With Most Hikes Since 1989",
+        "source_name": "Bloomberg Markets",
+        "source_url": "https://www.bloomberg.com/news/videos/2026-12-18/boj-raises-rates-ending-2026-with-third-hike-video",
+        "published_time": "2026-12-18T03:57:30+00:00",
+        "company_intelligence": []
+      },
+      {
+        "article_id": "a10",
+        "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+        "source_name": "CNBC Top News",
+        "source_url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+        "published_time": "2026-12-18T03:58:03+00:00",
+        "company_intelligence": []
+      },
+      {
+        "article_id": "a12",
+        "title": "Yen Holds Gains After BOJ Raises Rates With Two Dissents",
+        "source_name": "Bloomberg Markets",
+        "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents",
+        "published_time": "2026-12-18T02:57:38+00:00",
+        "company_intelligence": []
+      },
+      {
+        "article_id": "a14",
+        "title": "Asian Stock Rally Cools, Yen Holds Gains After BOJ: Markets Wrap",
+        "source_name": "Bloomberg Markets",
+        "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+        "published_time": "2026-12-17T22:19:55+00:00",
+        "company_intelligence": []
+      }
+    ],
+    "company_sources": [],
+    "provider": "Gemini",
+    "featured_image": "https://images.unsplash.com/photo-1790102698119-68f424f121d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Nnx8QmFuayUyMG9mJTIwSmFwYW4lMjBJbnRlcmVzdCUyMFJhdGUlMjBJbmNyZWFzZXxlbnwxfDB8fHwxNzk3NTcyODY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "featured_image_credit": "Photo by Agata Malankiewicz on Unsplash",
+    "featured_image_credit_html": "<a href=\"https://unsplash.com/@k0331?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Agata Malankiewicz</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>",
+    "featured_image_fallback": false
+  },
+  "generated_at_utc": "2026-12-18T05:46:31.113039+00:00",
+  "generated_at_local": "2026-12-18 11:16:31 +0530",
+  "article_count_collected": 36,
   "feed_status": [
     {
       "source": "BBC Business",
@@ -522,47 +344,47 @@
     {
       "source": "CNBC Top News",
       "status": "ok",
-      "items": 6
+      "items": 8
     },
     {
       "source": "Federal Reserve",
       "status": "ok",
-      "items": 0
+      "items": 3
     },
     {
       "source": "SEC Press Releases",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "MarketWatch Top Stories",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "Bloomberg Markets",
       "status": "ok",
-      "items": 11
+      "items": 6
     },
     {
       "source": "Investing.com Markets",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "Investing.com Crypto",
       "status": "ok",
-      "items": 5
+      "items": 6
     },
     {
       "source": "Investing.com Forex",
       "status": "ok",
-      "items": 5
+      "items": 3
     },
     {
       "source": "Investing.com Commodities",
       "status": "ok",
-      "items": 4
+      "items": 3
     }
   ]
 }

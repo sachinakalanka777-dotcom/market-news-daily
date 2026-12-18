@@ -1,0 +1,390 @@
+{
+  "market_overview": "The Bank of Japan raised rates, marking its third hike of 2026, while U.S. markets saw a rally driven by the absence of negative news. Bitcoin and oil prices also moved, reflecting mixed sentiment across asset classes.",
+  "stories": [
+    {
+      "rank": 1,
+      "article_id": "a0",
+      "headline": "BOJ Raises Rates, Capping 2026 With Most Hikes Since 1989",
+      "summary": "The Bank of Japan raised its benchmark interest rate, delivering its third hike of 2026 as it focuses on stabilizing inflation around its target after years of attempting to coax inflation. The move marks the most rate hikes since 1989 and signals a tightening stance.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-18/boj-raises-rates-ending-2026-with-third-hike-video",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Bloomberg Markets"
+      ],
+      "trend_score": 52,
+      "trend_topics": [
+        "interest rate",
+        "inflation",
+        "ppi"
+      ],
+      "published_time": "2026-12-18T03:57:30+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The rate hike may temper growth expectations but could support the yen.",
+      "sectors_affected": [
+        "Banking",
+        "Economy"
+      ],
+      "category": "Economy",
+      "image_keywords": "central bank inflation",
+      "image": "https://images.unsplash.com/photo-1636112163085-2f0b1951d028?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjB8fGNlbnRyYWwlMjBiYW5rJTIwaW5mbGF0aW9ufGVufDF8MHx8fDE3OTc1NzI4NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by engin akyurt on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@enginakyurt?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">engin akyurt</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a1",
+      "headline": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks surged",
+      "summary": "CNBC’s Jim Cramer said Thursday’s market rally was driven less by positive developments than by the absence of bad news. The rally saw major indices rise, reflecting investor optimism.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "CNBC Top News"
+      ],
+      "trend_score": 47,
+      "trend_topics": [
+        "wall street",
+        "market rally"
+      ],
+      "published_time": "2026-12-17T23:15:50+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The rally may encourage short‑term buying but could be volatile.",
+      "sectors_affected": [
+        "Markets"
+      ],
+      "category": "Markets",
+      "image_keywords": "market rally stocks",
+      "image": "https://images.unsplash.com/photo-1645226880663-81561dcab0ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8M3x8bWFya2V0JTIwcmFsbHklMjBzdG9ja3N8ZW58MXwwfHx8MTc5NzU3Mjg2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Adam Śmigielski on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@smigielski?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Adam Śmigielski</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
+      "article_id": "a9",
+      "headline": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+      "summary": "The Dow Industrials rose more than 1,000 points and the Nasdaq Composite leapt 4% as a tech‑driven rally lifted the major averages on Thursday. The gains were driven by positive sentiment across sectors.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/17/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "CNBC Top News"
+      ],
+      "trend_score": 33,
+      "trend_topics": [
+        "nasdaq"
+      ],
+      "published_time": "2026-12-17T23:53:32+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The rally may lift market sentiment but could be short‑lived.",
+      "sectors_affected": [
+        "Markets"
+      ],
+      "category": "Markets",
+      "image_keywords": "stock market indices",
+      "image": "https://images.unsplash.com/photo-1614028674026-a65e31bfd27c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Nnx8c3RvY2slMjBtYXJrZXQlMjBpbmRpY2VzfGVufDF8MHx8fDE3OTc1NzI4NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Tech Daily on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@techdailyca?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Tech Daily</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 4,
+      "article_id": "a2",
+      "headline": "Fee Squeeze Leaves Bankers With Little to Cheer India IPO Boom",
+      "summary": "India’s equity capital market bankers are collecting smaller fees in a year of record share sales, as heavyweight issuers push down underwriting rates. The fee squeeze limits earnings for banks involved in the IPO process.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/fee-squeeze-leaves-bankers-with-little-to-cheer-india-ipo-boom",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Bloomberg Markets"
+      ],
+      "trend_score": 37,
+      "trend_topics": [
+        "ipo"
+      ],
+      "published_time": "2026-12-18T04:18:08+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Reduced underwriting fees may pressure bank profitability.",
+      "sectors_affected": [
+        "Banking",
+        "IPO"
+      ],
+      "category": "IPO",
+      "image_keywords": "IPO fees bankers",
+      "image": "https://images.unsplash.com/photo-1632507127789-eb70cc8757af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjR8fElQTyUyMGZlZXMlMjBiYW5rZXJzfGVufDF8MHx8fDE3OTc1NzI4Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Oren Elbaz on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@orenlbz?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Oren Elbaz</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 5,
+      "article_id": "a4",
+      "headline": "Bitcoin pinned below $45k, set for weekly losses as crypto appetite remains dull",
+      "summary": "Bitcoin remained below $45,000, with the cryptocurrency experiencing weekly losses amid a subdued appetite from investors. The price decline reflects broader market uncertainty.",
+      "source_name": "Investing.com Crypto",
+      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-5094094",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Investing.com Crypto"
+      ],
+      "trend_score": 36,
+      "trend_topics": [
+        "bitcoin"
+      ],
+      "published_time": "2026-12-18T02:53:52+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Bitcoin may continue to face downward pressure in the short term.",
+      "sectors_affected": [
+        "Crypto"
+      ],
+      "category": "Crypto",
+      "image_keywords": "bitcoin price crypto",
+      "image": "https://images.unsplash.com/photo-1631897641570-91326d87caf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTl8fGJpdGNvaW4lMjBwcmljZSUyMGNyeXB0b3xlbnwxfDB8fHwxNzk3NTcyODY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Michael Förtsch on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@michael_f?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Michael Förtsch</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    }
+  ],
+  "ai_provider": "Groq",
+  "date": "2026-12-18",
+  "trend_report": [
+    {
+      "topic": "inflation",
+      "coverage_count": 6,
+      "source_count": 4,
+      "sources": [
+        "BBC Business",
+        "Bloomberg Markets",
+        "CNBC Top News",
+        "Investing.com Forex"
+      ]
+    },
+    {
+      "topic": "interest rate",
+      "coverage_count": 4,
+      "source_count": 2,
+      "sources": [
+        "BBC Business",
+        "Bloomberg Markets"
+      ]
+    },
+    {
+      "topic": "ppi",
+      "coverage_count": 4,
+      "source_count": 2,
+      "sources": [
+        "Bloomberg Markets",
+        "Investing.com Commodities"
+      ]
+    },
+    {
+      "topic": "wall street",
+      "coverage_count": 4,
+      "source_count": 4,
+      "sources": [
+        "Bloomberg Markets",
+        "CNBC Top News",
+        "Investing.com Markets",
+        "MarketWatch Top Stories"
+      ]
+    },
+    {
+      "topic": "federal reserve",
+      "coverage_count": 4,
+      "source_count": 2,
+      "sources": [
+        "CNBC Top News",
+        "Federal Reserve"
+      ]
+    },
+    {
+      "topic": "bitcoin",
+      "coverage_count": 3,
+      "source_count": 1,
+      "sources": [
+        "Investing.com Crypto"
+      ]
+    },
+    {
+      "topic": "rate hike",
+      "coverage_count": 3,
+      "source_count": 3,
+      "sources": [
+        "Investing.com Commodities",
+        "Investing.com Crypto",
+        "Investing.com Forex"
+      ]
+    },
+    {
+      "topic": "nasdaq",
+      "coverage_count": 2,
+      "source_count": 1,
+      "sources": [
+        "CNBC Top News"
+      ]
+    }
+  ],
+  "market_data": {
+    "bitcoin": {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price": 44751,
+      "change_24h": -0.5337756101187788,
+      "currency": "USD",
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/"
+    },
+    "gold": {
+      "name": "Gold",
+      "symbol": "XAU",
+      "price": 3675.26001,
+      "currency": "USD",
+      "updated_at": "2026-12-18T05:47:08Z",
+      "updated_at_readable": "a few seconds ago",
+      "source": "Gold API",
+      "source_url": "https://gold-api.com/"
+    },
+    "forex": {
+      "name": "Euro / US Dollar",
+      "symbol": "EUR/USD",
+      "rate": 1.0703,
+      "date": "2026-12-18",
+      "source": "Frankfurter",
+      "source_url": "https://frankfurter.dev/",
+      "data_type": "Daily reference rate"
+    }
+  },
+  "daily_blog": {
+    "date": "2026-12-18",
+    "topic": "Bank of Japan Interest Rate Increase",
+    "title": "Bank of Japan Raises Rates to 31-Year High Amid Rising Inflation",
+    "slug": "bank-of-japan-raises-interest-rates-inflation-yen",
+    "meta_description": "The Bank of Japan delivers its third rate increase of 2026, lifting benchmark interest rates to a 31-year high as Japanese inflation pressures persist.",
+    "excerpt": "The Bank of Japan completed its third interest rate hike of 2026, pushing benchmark rates to a 31-year high as core inflation accelerated.",
+    "introduction": "The Bank of Japan reached a significant monetary milestone by raising its benchmark interest rate, marking its third rate increase of 2026. This move caps a year featuring the highest number of rate increases by Japan's central bank since 1989. The shift highlights the central bank's ongoing pivot toward stabilizing inflation around its official target after years of aggressive monetary easing designed to lift consumer prices.\n\nThe decision comes as Japanese price metrics continue to accelerate, prompting policymakers to push benchmark borrowing costs to a fresh 31-year high. However, the policy choice also highlighted emerging divisions within the institution's leadership and prompted immediate adjustments across regional and international financial markets.",
+    "sections": [
+      {
+        "heading": "Historic Monetary Tightening Capping 2026",
+        "body": "The latest policy action represents the third rate hike executed by the Bank of Japan over the course of 2026. This series of adjustments makes 2026 the year with the most interest rate increases by the Japanese central bank since 1989. For decades, the institution focused on combating deflationary trends and attempting to coax inflation higher through ultra-loose monetary policy.\n\nWith benchmark borrowing costs reaching a fresh 31-year high, the central bank has fundamentally shifted its policy stance. The ongoing tightening demonstrates a concerted focus on keeping price growth aligned with policy goals rather than supplying endless monetary accommodation."
+      },
+      {
+        "heading": "Accelerating Inflation Pressures in Japan",
+        "body": "The policy shift occurred against a backdrop of increasing price indicators across the Japanese economy. Headline inflation climbed to 2.5%, moving upward from the prior reading of 2.3%. In addition, core inflation measures surged to their highest levels in a year, prompting central bank officials to act.\n\nMeanwhile, the core-core inflation metric, which excludes volatile items such as fresh food and energy, held steady at 2.2%. The persistence of price growth above historical levels has challenged expectations that inflation would quietly fade, giving policymakers rationale to tighten credit conditions further."
+      },
+      {
+        "heading": "Division and Dissent on the Policy Board",
+        "body": "Despite the move to raise borrowing costs, the policy decision was not unanimous among Japanese monetary authorities. The interest rate hike passed with two board members voting against the measure, pointing to conflicting views regarding the optimal trajectory of monetary normalization.\n\nInternal opposition underscores the analytical uncertainty surrounding domestic growth and price stability. As benchmark rates rise to multi-decade peaks, dissenters on the board reflect lingering questions about whether higher interest rates could create unintended friction in economic activity."
+      },
+      {
+        "heading": "Currency Stability and Equity Market Response",
+        "body": "Financial assets reacted promptly to the Bank of Japan's policy announcement. The Japanese yen held onto its gains against the United States dollar in the wake of the decision, reflecting sustained support from higher domestic yields.\n\nConversely, an early rally in Asian equity markets lost steam as investors absorbed the central bank's tightening move. The retreat in regional equities occurred alongside declining United States stock futures, cooling market sentiment following an earlier rally on Wall Street."
+      }
+    ],
+    "key_takeaways": [
+      "The Bank of Japan delivered its third rate hike of 2026, marking the most rate increases in a single year since 1989.",
+      "Benchmark borrowing costs reached a fresh 31-year high as headline inflation accelerated to 2.5% from 2.3%.",
+      "Core inflation rose to a one-year high, while the core-core inflation measure excluding fresh food and energy remained steady at 2.2%.",
+      "The policy rate decision encountered resistance, with two board members voting against the hike.",
+      "The Japanese yen held gains against the dollar following the decision, while an initial rally in Asian equities cooled."
+    ],
+    "conclusion": "The Bank of Japan's latest rate increase marks an important phase in the normalization of Japanese monetary policy, lifting rates to levels not seen in over three decades. Driven by stubborn headline and core inflation, the move emphasizes the central bank's dedication to price stability. Nonetheless, the presence of two dissenting board votes and the cooling of regional equity rallies demonstrate that managing the exit from historic accommodation remains a complex balancing act.",
+    "word_count": 625,
+    "sources": [
+      {
+        "article_id": "a0",
+        "title": "BOJ Raises Rates, Capping 2026 With Most Hikes Since 1989",
+        "source_name": "Bloomberg Markets",
+        "source_url": "https://www.bloomberg.com/news/videos/2026-12-18/boj-raises-rates-ending-2026-with-third-hike-video",
+        "published_time": "2026-12-18T03:57:30+00:00",
+        "company_intelligence": []
+      },
+      {
+        "article_id": "a10",
+        "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+        "source_name": "CNBC Top News",
+        "source_url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+        "published_time": "2026-12-18T03:58:03+00:00",
+        "company_intelligence": []
+      },
+      {
+        "article_id": "a12",
+        "title": "Yen Holds Gains After BOJ Raises Rates With Two Dissents",
+        "source_name": "Bloomberg Markets",
+        "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents",
+        "published_time": "2026-12-18T02:57:38+00:00",
+        "company_intelligence": []
+      },
+      {
+        "article_id": "a14",
+        "title": "Asian Stock Rally Cools, Yen Holds Gains After BOJ: Markets Wrap",
+        "source_name": "Bloomberg Markets",
+        "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+        "published_time": "2026-12-17T22:19:55+00:00",
+        "company_intelligence": []
+      }
+    ],
+    "company_sources": [],
+    "provider": "Gemini",
+    "featured_image": "https://images.unsplash.com/photo-1790102698119-68f424f121d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Nnx8QmFuayUyMG9mJTIwSmFwYW4lMjBJbnRlcmVzdCUyMFJhdGUlMjBJbmNyZWFzZXxlbnwxfDB8fHwxNzk3NTcyODY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "featured_image_credit": "Photo by Agata Malankiewicz on Unsplash",
+    "featured_image_credit_html": "<a href=\"https://unsplash.com/@k0331?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Agata Malankiewicz</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>",
+    "featured_image_fallback": false
+  },
+  "generated_at_utc": "2026-12-18T05:46:31.113039+00:00",
+  "generated_at_local": "2026-12-18 11:16:31 +0530",
+  "article_count_collected": 36,
+  "feed_status": [
+    {
+      "source": "BBC Business",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "source": "CNBC Top News",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "Federal Reserve",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "SEC Press Releases",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "MarketWatch Top Stories",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "Bloomberg Markets",
+      "status": "ok",
+      "items": 6
+    },
+    {
+      "source": "Investing.com Markets",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "Investing.com Crypto",
+      "status": "ok",
+      "items": 6
+    },
+    {
+      "source": "Investing.com Forex",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "Investing.com Commodities",
+      "status": "ok",
+      "items": 3
+    }
+  ]
+}
