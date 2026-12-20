@@ -1,0 +1,226 @@
+{
+  "market_overview": "Global markets remain volatile amid mixed signals from major economies. Recent developments include a rebound in US indices, a slowdown in Hong Kong IPO activity, and a rise in Bitcoin prices.",
+  "stories": [
+    {
+      "rank": 1,
+      "article_id": "a0",
+      "headline": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff",
+      "summary": "Wall Street investors are optimistic about a rebound in the Chinese stock market following a significant selloff in 2026. The outlook suggests potential upside for Chinese equities. Market participants are monitoring Chinese market indicators closely.",
+      "source_name": "Investing.com Markets",
+      "source_url": "https://www.investing.com/news/stock-market-news/wall-street-bets-on-chinese-stock-market-recovery-after-bruising-2026-selloff-5096706",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Investing.com Markets"
+      ],
+      "trend_score": 50,
+      "trend_topics": [
+        "stock market",
+        "wall street"
+      ],
+      "published_time": "2026-12-20T01:45:52+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Investors should remain cautious as the recovery depends on domestic policy and global demand.",
+      "sectors_affected": [
+        "Banking"
+      ],
+      "category": "Markets",
+      "image_keywords": "wall street china market",
+      "image": "https://images.unsplash.com/photo-1735209561771-822c0f7f631f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTd8fHdhbGwlMjBzdHJlZXQlMjBjaGluYSUyMG1hcmtldHxlbnwxfDB8fHwxNzk3NzQ0NzE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Quan Jing on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@greedwolf97?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Quan Jing</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a1",
+      "headline": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+      "summary": "Hong Kong's IPO activity has slowed, with over 600 companies awaiting listings. The slowdown raises questions about the city's ability to sustain its role as a global listing hub. The trend reflects broader challenges in the region's capital markets.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Bloomberg Markets"
+      ],
+      "trend_score": 40,
+      "trend_topics": [
+        "ipo",
+        "artificial intelligence"
+      ],
+      "published_time": "2026-12-20T01:00:00+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "The slowdown may dampen investor enthusiasm for Hong Kong-listed securities.",
+      "sectors_affected": [
+        "IPO"
+      ],
+      "category": "IPO",
+      "image_keywords": "hong kong ipo",
+      "image": "https://images.unsplash.com/photo-1629544064474-d16e4cf6c3e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjV8fGhvbmclMjBrb25nJTIwaXBvfGVufDF8MHx8fDE3OTc3NDQ3MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Yasuto Takeuchi on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@yasuto_t?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Yasuto Takeuchi</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    }
+  ],
+  "ai_provider": "Groq",
+  "date": "2026-12-20",
+  "trend_report": [
+    {
+      "topic": "wall street",
+      "coverage_count": 6,
+      "source_count": 3,
+      "sources": [
+        "Bloomberg Markets",
+        "CNBC Top News",
+        "Investing.com Markets"
+      ]
+    },
+    {
+      "topic": "ipo",
+      "coverage_count": 4,
+      "source_count": 4,
+      "sources": [
+        "Bloomberg Markets",
+        "CNBC Top News",
+        "Investing.com Markets",
+        "SEC Press Releases"
+      ]
+    },
+    {
+      "topic": "bitcoin",
+      "coverage_count": 3,
+      "source_count": 2,
+      "sources": [
+        "Bloomberg Markets",
+        "Investing.com Crypto"
+      ]
+    },
+    {
+      "topic": "stock market",
+      "coverage_count": 2,
+      "source_count": 2,
+      "sources": [
+        "CNBC Top News",
+        "Investing.com Markets"
+      ]
+    },
+    {
+      "topic": "artificial intelligence",
+      "coverage_count": 2,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg Markets"
+      ]
+    },
+    {
+      "topic": "nasdaq",
+      "coverage_count": 2,
+      "source_count": 1,
+      "sources": [
+        "CNBC Top News"
+      ]
+    },
+    {
+      "topic": "interest rate",
+      "coverage_count": 2,
+      "source_count": 2,
+      "sources": [
+        "BBC Business",
+        "CNBC Top News"
+      ]
+    },
+    {
+      "topic": "ppi",
+      "coverage_count": 2,
+      "source_count": 2,
+      "sources": [
+        "BBC Business",
+        "MarketWatch Top Stories"
+      ]
+    }
+  ],
+  "market_data": {
+    "bitcoin": {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price": 46315,
+      "change_24h": -1.3691566814800569,
+      "currency": "USD",
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/"
+    },
+    "gold": {
+      "name": "Gold",
+      "symbol": "XAU",
+      "price": 3657.75,
+      "currency": "USD",
+      "updated_at": "2026-12-20T05:30:31Z",
+      "updated_at_readable": "a few seconds ago",
+      "source": "Gold API",
+      "source_url": "https://gold-api.com/"
+    },
+    "forex": {
+      "name": "Euro / US Dollar",
+      "symbol": "EUR/USD",
+      "rate": 1.0711,
+      "date": "2026-12-20",
+      "source": "Frankfurter",
+      "source_url": "https://frankfurter.dev/",
+      "data_type": "Daily reference rate"
+    }
+  },
+  "daily_blog": null,
+  "generated_at_utc": "2026-12-20T05:30:17.646224+00:00",
+  "generated_at_local": "2026-12-20 11:00:17 +0530",
+  "article_count_collected": 24,
+  "feed_status": [
+    {
+      "source": "BBC Business",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "CNBC Top News",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "Federal Reserve",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "SEC Press Releases",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "MarketWatch Top Stories",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "Bloomberg Markets",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "source": "Investing.com Markets",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "Investing.com Crypto",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "Investing.com Forex",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "Investing.com Commodities",
+      "status": "ok",
+      "items": 1
+    }
+  ]
+}
