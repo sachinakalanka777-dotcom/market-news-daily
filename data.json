@@ -1,308 +1,214 @@
 {
-  "market_overview": "Gold prices fell as energy-driven inflation concerns lifted Treasury yields. Bitcoin slid below $45,000 amid ETF outflows, while the S&P 500 extended a multi-day winning streak.",
+  "market_overview": "Global equity markets remain mixed as investors weigh Fed policy expectations and geopolitical developments. Commodity prices show volatility with gold and oil moving in opposite directions.",
   "stories": [
     {
       "rank": 1,
       "article_id": "a0",
-      "headline": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
-      "summary": "Gold extended losses as a recent rise in energy prices stoked inflation concerns, lifting US Treasury yields and expectations for further Federal Reserve rate hikes.",
+      "headline": "Thai Startup’s IPO Defies Worst Listing Slump in 24 Years",
+      "summary": "Thailand’s first venture capital-backed startup goes public, offering a bright spot in a market with the lowest listings in 24 years. The IPO may provide a modest boost to Thai equities but is unlikely to shift global markets.",
       "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years",
       "coverage_count": 1,
       "coverage_sources": [
         "Bloomberg Markets"
       ],
-      "trend_score": 71,
+      "trend_score": 66,
       "trend_topics": [
-        "crude oil",
+        "stock market",
+        "equities",
+        "ipo"
+      ],
+      "published_time": "2026-12-23T03:53:06+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The IPO may provide a modest boost to Thai equities but is unlikely to shift global markets.",
+      "sectors_affected": [
+        "Technology",
+        "Finance"
+      ],
+      "category": "IPO",
+      "image_keywords": "startup IPO Thailand",
+      "image": "https://images.unsplash.com/photo-1735925763750-656b0cd5bd00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjJ8fHN0YXJ0dXAlMjBJUE8lMjBUaGFpbGFuZHxlbnwxfDB8fHwxNzk4MDA3MTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Cecelia Chang on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@ceceliaccc?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Cecelia Chang</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a1",
+      "headline": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+      "summary": "Gold declined for three days amid concerns over rising oil prices and potential Fed rate hikes. The decline may pressure bullion prices in the near term.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Bloomberg Markets"
+      ],
+      "trend_score": 62,
+      "trend_topics": [
+        "oil prices",
         "federal reserve",
         "rate hike",
-        "inflation",
-        "treasury yield"
+        "inflation"
       ],
-      "published_time": "2026-12-21T23:45:50+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Gold may face continued downward pressure as yields rise.",
+      "published_time": "2026-12-22T23:55:51+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "The decline may pressure bullion prices in the near term.",
       "sectors_affected": [
-        "Commodities",
-        "Energy"
+        "Commodities"
       ],
       "category": "Commodities",
-      "image_keywords": "gold bullion energy prices",
-      "image": "https://images.unsplash.com/photo-1718752773221-f1b2f06f30a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjh8fGdvbGQlMjBidWxsaW9uJTIwZW5lcmd5JTIwcHJpY2VzfGVufDF8MHx8fDE3OTc5MjI3ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_keywords": "gold decline inflation",
+      "image": "https://images.unsplash.com/photo-1633484188188-3d985053a572?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTJ8fGdvbGQlMjBkZWNsaW5lJTIwaW5mbGF0aW9ufGVufDF8MHx8fDE3OTgwMDcxOTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "image_credit": "Photo by Scottsdale Mint on Unsplash",
       "summary_method": "Groq",
       "image_credit_html": "<a href=\"https://unsplash.com/@scottsdalemint?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Scottsdale Mint</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
-      "rank": 2,
-      "article_id": "a1",
-      "headline": "Stock futures mixed as investors assess the tech rally's staying power: Live updates",
-      "summary": "On Monday, the S&P 500 posted its best four-day winning stretch since April 2025, reflecting a strong tech rally.",
+      "rank": 3,
+      "article_id": "a2",
+      "headline": "Stock futures fall as release of Fed’s preferred inflation gauge looms: Live updates",
+      "summary": "Stock futures fell ahead of the Fed's preferred inflation gauge release, reflecting investor caution over potential rate hikes. Futures may signal short-term downward pressure on equity indices.",
       "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+      "source_url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
       "coverage_count": 1,
       "coverage_sources": [
         "CNBC Top News"
       ],
-      "trend_score": 53,
+      "trend_score": 58,
       "trend_topics": [
-        "s&p 500",
-        "stock futures"
+        "stock futures",
+        "interest rate",
+        "inflation"
       ],
-      "published_time": "2026-12-22T06:06:03+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "The rally could sustain momentum but remains subject to investor assessment.",
+      "published_time": "2026-12-23T05:35:56+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Futures may signal short-term downward pressure on equity indices.",
       "sectors_affected": [
-        "Technology",
-        "Finance"
+        "Markets"
       ],
       "category": "Markets",
-      "image_keywords": "stock market S&P 500",
-      "image": "https://images.unsplash.com/photo-1648275913341-7973ae7bc9b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8c3RvY2slMjBtYXJrZXQlMjBTJTIwUCUyMDUwMHxlbnwxfDB8fHwxNzk3OTIyNzkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Tyler Prahm on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@tprahm?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Tyler Prahm</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 3,
-      "article_id": "a5",
-      "headline": "Bitcoin slides below $45,000 as ETF outflows continue",
-      "summary": "Bitcoin fell below $45,000 amid ongoing ETF outflows, reflecting declining investor sentiment.",
-      "source_name": "Investing.com Crypto",
-      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-below-45000-as-etf-outflows-continue-5099550",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "Investing.com Crypto"
-      ],
-      "trend_score": 38,
-      "trend_topics": [
-        "bitcoin"
-      ],
-      "published_time": "2026-12-22T06:15:34+00:00",
-      "impact_type": "Bearish",
-      "market_impact": "Bitcoin may continue to decline if outflows persist.",
-      "sectors_affected": [
-        "Crypto"
-      ],
-      "category": "Crypto",
-      "image_keywords": "bitcoin crypto",
-      "image": "https://images.unsplash.com/photo-1640833906651-6bd1af7aeea3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OXx8Yml0Y29pbiUyMGNyeXB0b3xlbnwxfDB8fHwxNzk3OTIyNzkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Traxer on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@traxer?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Traxer</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 4,
-      "article_id": "a10",
-      "headline": "Pernod, Carlsberg Take India IPO Route as Alcohol Market Surges",
-      "summary": "Pernod and Carlsberg are turning to India’s equity markets to fund expansion as demand for premium spirits rises.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/pernod-carlsberg-take-india-ipo-route-as-alcohol-market-surges",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "Bloomberg Markets"
-      ],
-      "trend_score": 37,
-      "trend_topics": [
-        "ipo"
-      ],
-      "published_time": "2026-12-22T04:57:40+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "The IPO route could boost capital markets and support growth in the alcohol sector.",
-      "sectors_affected": [
-        "Consumer Staples",
-        "Alcohol"
-      ],
-      "category": "IPO",
-      "image_keywords": "IPO spirits",
-      "image": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICAgICAgICAgd2lkdGg9IjEyMDAiCiAgICAgICAgIGhlaWdodD0iNjc1IgogICAgICAgICB2aWV3Qm94PSIwIDAgMTIwMCA2NzUiPgoKICAgICAgPGRlZnM+CiAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJiZyIKICAgICAgICAgIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMxMDFBMkIiLz4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzA3MTExRiIvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYWNjZW50IgogICAgICAgICAgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzVEOTFGRiIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjQThDNUZGIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KCiAgICAgICAgPHBhdHRlcm4gaWQ9ImdyaWQiCiAgICAgICAgICB3aWR0aD0iNTUiIGhlaWdodD0iNTUiCiAgICAgICAgICBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgICAgIDxwYXRoIGQ9Ik0gNTUgMCBMIDAgMCAwIDU1IgogICAgICAgICAgICBmaWxsPSJub25lIgogICAgICAgICAgICBzdHJva2U9IiNGRkZGRkYiCiAgICAgICAgICAgIHN0cm9rZS1vcGFjaXR5PSIuMDQ1IgogICAgICAgICAgICBzdHJva2Utd2lkdGg9IjEiLz4KICAgICAgICA8L3BhdHRlcm4+CiAgICAgIDwvZGVmcz4KCiAgICAgIDxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjY3NSIKICAgICAgICBmaWxsPSJ1cmwoI2JnKSIvPgoKICAgICAgPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNjc1IgogICAgICAgIGZpbGw9InVybCgjZ3JpZCkiLz4KCiAgICAgIDxjaXJjbGUgY3g9IjEwMDAiIGN5PSIxNjAiIHI9IjI2MCIKICAgICAgICBmaWxsPSIjNUQ5MUZGIgogICAgICAgIG9wYWNpdHk9Ii4wOCIvPgoKICAgICAgPGNpcmNsZSBjeD0iMTA1MCIgY3k9IjEyMCIgcj0iMTc1IgogICAgICAgIGZpbGw9Im5vbmUiCiAgICAgICAgc3Ryb2tlPSIjNUQ5MUZGIgogICAgICAgIHN0cm9rZS1vcGFjaXR5PSIuMiIKICAgICAgICBzdHJva2Utd2lkdGg9IjIiLz4KCiAgICAgIDxjaXJjbGUgY3g9IjEwNTAiIGN5PSIxMjAiIHI9IjEyNSIKICAgICAgICBmaWxsPSJub25lIgogICAgICAgIHN0cm9rZT0iI0E4QzVGRiIKICAgICAgICBzdHJva2Utb3BhY2l0eT0iLjE4IgogICAgICAgIHN0cm9rZS13aWR0aD0iMiIvPgoKICAgICAgPHBhdGggZD0iTTY4MCA1MTAKICAgICAgICAgICAgICAgTDc4MCA0MzAKICAgICAgICAgICAgICAgTDg2MCA0NjUKICAgICAgICAgICAgICAgTDk2MCAzNDAKICAgICAgICAgICAgICAgTDEwNTAgMzkwCiAgICAgICAgICAgICAgIEwxMTYwIDIzMCIKICAgICAgICBmaWxsPSJub25lIgogICAgICAgIHN0cm9rZT0idXJsKCNhY2NlbnQpIgogICAgICAgIHN0cm9rZS13aWR0aD0iNSIKICAgICAgICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgICAgICAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKICAgICAgICBvcGFjaXR5PSIuNzUiLz4KCiAgICAgIDxyZWN0IHg9IjYwIiB5PSI2MCIKICAgICAgICB3aWR0aD0iOSIgaGVpZ2h0PSI0MCIKICAgICAgICByeD0iNCIKICAgICAgICBmaWxsPSJ1cmwoI2FjY2VudCkiLz4KCiAgICAgIDx0ZXh0IHg9Ijg4IiB5PSI4OCIKICAgICAgICBmb250LWZhbWlseT0iQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIKICAgICAgICBmb250LXNpemU9IjIyIgogICAgICAgIGZvbnQtd2VpZ2h0PSI3MDAiCiAgICAgICAgbGV0dGVyLXNwYWNpbmc9IjMiCiAgICAgICAgZmlsbD0iI0E4QzVGRiI+CiAgICAgICAgTUFSS0VUUFVMU0UgTkVXUwogICAgICA8L3RleHQ+CgogICAgICA8dGV4dCB4PSI2MCIgeT0iMTY1IgogICAgICAgIGZvbnQtZmFtaWx5PSJBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTciCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBsZXR0ZXItc3BhY2luZz0iMyIKICAgICAgICBmaWxsPSIjOEZBNkMzIj4KICAgICAgICBTVE9DSyBNQVJLRVRTCiAgICAgIDwvdGV4dD4KCiAgICAgIDx0ZXh0IHg9IjYwIiB5PSIyMTAiIGZvbnQtc2l6ZT0iMjkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNGNEY3RkMiPlBlcm5vZCwgQ2FybHNiZXJnIFRha2U8L3RleHQ+PHRleHQgeD0iNjAiIHk9IjI1MyIgZm9udC1zaXplPSIyOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI0Y0RjdGQyI+SW5kaWEgSVBPIFJvdXRlIGFzPC90ZXh0Pjx0ZXh0IHg9IjYwIiB5PSIyOTYiIGZvbnQtc2l6ZT0iMjkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNGNEY3RkMiPkFsY29ob2wgTWFya2V0IFN1cmdlczwvdGV4dD4KCiAgICAgIDxyZWN0IHg9IjYwIiB5PSIzNDAiCiAgICAgICAgd2lkdGg9IjEwNSIgaGVpZ2h0PSI0IgogICAgICAgIHJ4PSIyIgogICAgICAgIGZpbGw9InVybCgjYWNjZW50KSIvPgoKICAgICAgPHRleHQgeD0iNjAiIHk9IjU4MCIKICAgICAgICBmb250LWZhbWlseT0iQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIKICAgICAgICBmb250LXNpemU9IjE4IgogICAgICAgIGxldHRlci1zcGFjaW5nPSIyIgogICAgICAgIGZpbGw9IiM4Mjk0QUMiPgogICAgICAgIEdMT0JBTCBGSU5BTkNJQUwgTUFSS0VUUwogICAgICA8L3RleHQ+CgogICAgICA8dGV4dCB4PSIxMTQwIiB5PSI1ODAiCiAgICAgICAgdGV4dC1hbmNob3I9ImVuZCIKICAgICAgICBmb250LWZhbWlseT0iQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIKICAgICAgICBmb250LXNpemU9IjE3IgogICAgICAgIGZpbGw9IiM4Mjk0QUMiPgogICAgICAgIE1BUktFVFBVTFNFCiAgICAgIDwvdGV4dD4KCiAgICA8L3N2Zz4KICAgIA==",
-      "image_credit": "MarketPulse News generated category illustration",
-      "summary_method": "Groq",
-      "image_credit_html": ""
-    },
-    {
-      "rank": 5,
-      "article_id": "a8",
-      "headline": "Top Polish Arms Producer PGZ Eyes Takeovers on NATO’s Eastern Flank",
-      "summary": "PGZ SA seeks acquisitions on NATO’s eastern flank as its revenue reaches record highs on rising military orders.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/poland-defense-producer-pgz-adam-leszkiewicz-takeovers-nato-eastern-flank",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "Bloomberg Markets"
-      ],
-      "trend_score": 38,
-      "trend_topics": [
-        "acquisition"
-      ],
-      "published_time": "2026-12-22T06:00:00+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Potential acquisitions could strengthen PGZ’s market position.",
-      "sectors_affected": [
-        "Defense",
-        "Aerospace"
-      ],
-      "category": "Merger",
-      "image_keywords": "defense acquisition",
-      "image": "https://images.unsplash.com/photo-1772303142864-29ca5303e107?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTR8fGRlZmVuc2UlMjBhY3F1aXNpdGlvbnxlbnwxfDB8fHwxNzk3OTIyNzkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Saifee Art on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@saifee_art?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Saifee Art</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 6,
-      "article_id": "a11",
-      "headline": "This e-commerce software stock is emerging as an unlikely AI winner",
-      "summary": "Shopify benefits from AI-driven shopping and strong revenue growth, approaching a potential technical breakout.",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "CNBC Top News"
-      ],
-      "trend_score": 37,
-      "trend_topics": [
-        "revenue growth",
-        "ppi"
-      ],
-      "published_time": "2026-12-21T19:12:51+00:00",
-      "impact_type": "Bullish",
-      "market_impact": "AI-driven growth could support further upside for the stock.",
-      "sectors_affected": [
-        "Technology",
-        "Retail"
-      ],
-      "category": "Technology",
-      "image_keywords": "AI e-commerce",
-      "image": "https://images.unsplash.com/photo-1783705442354-98c2f7bef6c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8QUklMjBlJTIwY29tbWVyY2V8ZW58MXwwfHx8MTc5NzkyMjc5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Aleksandr Anisin on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@alexanderanisin?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Aleksandr Anisin</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 7,
-      "article_id": "a14",
-      "headline": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-      "summary": "U.S. Treasury yields rose again as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "CNBC Top News"
-      ],
-      "trend_score": 34,
-      "trend_topics": [
-        "inflation",
-        "treasury yield"
-      ],
-      "published_time": "2026-12-21T21:07:17+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Rising yields may weigh on risk assets.",
-      "sectors_affected": [
-        "Finance",
-        "Treasury"
-      ],
-      "category": "Economy",
-      "image_keywords": "treasury yield inflation",
-      "image": "https://images.unsplash.com/photo-1791569913610-f35abd1c63bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTB8fHRyZWFzdXJ5JTIweWllbGQlMjBpbmZsYXRpb258ZW58MXwwfHx8MTc5NzkyMjc5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Kingsley Mkpandiok on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@iamkingsleey?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kingsley Mkpandiok</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 8,
-      "article_id": "a13",
-      "headline": "Asian Chip Stocks Drop as Investors Rotate Away: Markets Wrap",
-      "summary": "Asian chip stocks fell as investors rotated out of semiconductors and into other sectors, mirroring a shift seen on Wall Street.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "Bloomberg Markets"
-      ],
-      "trend_score": 36,
-      "trend_topics": [
-        "wall street",
-        "semiconductor"
-      ],
-      "published_time": "2026-12-21T22:06:56+00:00",
-      "impact_type": "Bearish",
-      "market_impact": "Rotation could depress semiconductor valuations.",
-      "sectors_affected": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "category": "Technology",
-      "image_keywords": "semiconductors stock market",
-      "image": "https://images.unsplash.com/photo-1560221328-12fe60f83ab8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Nnx8c2VtaWNvbmR1Y3RvcnMlMjBzdG9jayUyMG1hcmtldHxlbnwxfDB8fHwxNzk3OTIyNzkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_keywords": "futures inflation market",
+      "image": "https://images.unsplash.com/photo-1560221328-12fe60f83ab8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NXx8ZnV0dXJlcyUyMGluZmxhdGlvbiUyMG1hcmtldHxlbnwxfDB8fHwxNzk4MDA3MTkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "image_credit": "Photo by Nicholas Cappello on Unsplash",
       "summary_method": "Groq",
       "image_credit_html": "<a href=\"https://unsplash.com/@bash__profile?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Nicholas Cappello</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
-      "rank": 9,
-      "article_id": "a18",
-      "headline": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-      "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are channeling excess liquidity into government bonds.",
+      "rank": 4,
+      "article_id": "a4",
+      "headline": "What China Is Doing to Save Its Stock Market",
+      "summary": "Beijing is stepping up efforts to support its stock market, aiming to restore investor confidence amid AI ambitions. The measures may stabilize Chinese equities but have limited global effect.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-market-rescue-squad-video",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Bloomberg Markets"
+      ],
+      "trend_score": 40,
+      "trend_topics": [
+        "stock market",
+        "ppi"
+      ],
+      "published_time": "2026-12-22T22:00:59+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The measures may stabilize Chinese equities but have limited global effect.",
+      "sectors_affected": [
+        "Finance",
+        "Technology"
+      ],
+      "category": "Business",
+      "image_keywords": "China stock market support",
+      "image": "https://images.unsplash.com/photo-1529458026081-439a0f7715b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OHx8Q2hpbmElMjBzdG9jayUyMG1hcmtldCUyMHN1cHBvcnR8ZW58MXwwfHx8MTc5ODAwNzE5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Sean Lim on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@seanlimm?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Sean Lim</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 5,
+      "article_id": "a5",
+      "headline": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "summary": "Nvidia's $70B investment spree has earned it the nickname \"central bank of AI,\" deepening AI companies' reliance on the chipmaker. The investment may reinforce Nvidia's dominance but unlikely to alter broader market trends.",
       "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "source_url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
       "coverage_count": 1,
       "coverage_sources": [
         "CNBC Top News"
       ],
-      "trend_score": 29,
+      "trend_score": 39,
       "trend_topics": [
-        "bond yield"
+        "central bank",
+        "chipmaker"
       ],
-      "published_time": "2026-12-22T02:48:32+00:00",
+      "published_time": "2026-12-23T06:00:01+00:00",
       "impact_type": "Neutral",
-      "market_impact": "Low yields may signal sluggish growth and affect bond markets.",
+      "market_impact": "The investment may reinforce Nvidia's dominance but unlikely to alter broader market trends.",
       "sectors_affected": [
-        "Finance",
-        "Bonds"
+        "Technology",
+        "Semiconductors"
       ],
-      "category": "Economy",
-      "image_keywords": "bond yields China",
-      "image": "https://images.unsplash.com/photo-1584441407759-073f2344cdef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTV8fGJvbmQlMjB5aWVsZHMlMjBDaGluYXxlbnwxfDB8fHwxNzk3OTIyNzkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Liam Read on Unsplash",
+      "category": "Technology",
+      "image_keywords": "Nvidia AI chip",
+      "image": "https://images.unsplash.com/photo-1682096101368-e97a285f9c72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTZ8fE52aWRpYSUyMEFJJTIwY2hpcHxlbnwxfDB8fHwxNzk4MDA3MTkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Thufeil M on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@liamread?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Liam Read</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@thufeilm23?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Thufeil M</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 6,
+      "article_id": "a8",
+      "headline": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears",
+      "summary": "Bitcoin rallied above $49,000 after Anthropic research eased quantum computing concerns, boosting investor sentiment. The rally could lift crypto valuations in the short term.",
+      "source_name": "Investing.com Crypto",
+      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5101715",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Investing.com Crypto"
+      ],
+      "trend_score": 35,
+      "trend_topics": [
+        "bitcoin"
+      ],
+      "published_time": "2026-12-23T03:18:09+00:00",
+      "impact_type": "Bullish",
+      "market_impact": "The rally could lift crypto valuations in the short term.",
+      "sectors_affected": [
+        "Crypto"
+      ],
+      "category": "Crypto",
+      "image_keywords": "bitcoin rally crypto",
+      "image": "https://images.unsplash.com/photo-1723785587499-0da15adeb967?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjN8fGJpdGNvaW4lMjByYWxseSUyMGNyeXB0b3xlbnwxfDB8fHwxNzk4MDA3MTkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Coinstash Australia on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@coinstash_au?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Coinstash Australia</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     }
   ],
   "ai_provider": "Groq",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "trend_report": [
     {
-      "topic": "s&p 500",
-      "coverage_count": 4,
-      "source_count": 1,
-      "sources": [
-        "CNBC Top News"
-      ]
-    },
-    {
-      "topic": "ppi",
-      "coverage_count": 4,
-      "source_count": 2,
-      "sources": [
-        "CNBC Top News",
-        "Investing.com Commodities"
-      ]
-    },
-    {
       "topic": "inflation",
-      "coverage_count": 3,
-      "source_count": 3,
+      "coverage_count": 7,
+      "source_count": 5,
       "sources": [
+        "BBC Business",
         "Bloomberg Markets",
         "CNBC Top News",
-        "Investing.com Commodities"
+        "Investing.com Commodities",
+        "Investing.com Forex"
       ]
     },
     {
       "topic": "stock market",
-      "coverage_count": 3,
+      "coverage_count": 4,
+      "source_count": 2,
+      "sources": [
+        "Bloomberg Markets",
+        "CNBC Top News"
+      ]
+    },
+    {
+      "topic": "central bank",
+      "coverage_count": 4,
       "source_count": 2,
       "sources": [
         "Bloomberg Markets",
@@ -311,19 +217,20 @@
     },
     {
       "topic": "bitcoin",
-      "coverage_count": 3,
-      "source_count": 1,
+      "coverage_count": 4,
+      "source_count": 2,
       "sources": [
-        "Investing.com Crypto"
+        "Investing.com Crypto",
+        "Investing.com Forex"
       ]
     },
     {
-      "topic": "wall street",
+      "topic": "oil prices",
       "coverage_count": 3,
       "source_count": 2,
       "sources": [
         "Bloomberg Markets",
-        "CNBC Top News"
+        "Investing.com Commodities"
       ]
     },
     {
@@ -338,10 +245,18 @@
     {
       "topic": "rate hike",
       "coverage_count": 2,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg Markets"
+      ]
+    },
+    {
+      "topic": "interest rate",
+      "coverage_count": 2,
       "source_count": 2,
       "sources": [
         "Bloomberg Markets",
-        "Investing.com Commodities"
+        "CNBC Top News"
       ]
     }
   ],
@@ -349,8 +264,8 @@
     "bitcoin": {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 44729,
-      "change_24h": -2.4447204928025483,
+      "price": 47184,
+      "change_24h": 5.0631668373519965,
       "currency": "USD",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/"
@@ -358,9 +273,9 @@
     "gold": {
       "name": "Gold",
       "symbol": "XAU",
-      "price": 3595.409912,
+      "price": 3593.149902,
       "currency": "USD",
-      "updated_at": "2026-12-22T06:57:36Z",
+      "updated_at": "2026-12-23T06:25:08Z",
       "updated_at_readable": "a few seconds ago",
       "source": "Gold API",
       "source_url": "https://gold-api.com/"
@@ -368,27 +283,27 @@
     "forex": {
       "name": "Euro / US Dollar",
       "symbol": "EUR/USD",
-      "rate": 1.0707,
-      "date": "2026-12-22",
+      "rate": 1.0699,
+      "date": "2026-12-23",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/",
       "data_type": "Daily reference rate"
     }
   },
   "daily_blog": null,
-  "generated_at_utc": "2026-12-22T06:56:57.514373+00:00",
-  "generated_at_local": "2026-12-22 12:26:57 +0530",
-  "article_count_collected": 28,
+  "generated_at_utc": "2026-12-23T06:25:17.140162+00:00",
+  "generated_at_local": "2026-12-23 11:55:17 +0530",
+  "article_count_collected": 32,
   "feed_status": [
     {
       "source": "BBC Business",
       "status": "ok",
-      "items": 0
+      "items": 2
     },
     {
       "source": "CNBC Top News",
       "status": "ok",
-      "items": 10
+      "items": 6
     },
     {
       "source": "Federal Reserve",
@@ -408,12 +323,12 @@
     {
       "source": "Bloomberg Markets",
       "status": "ok",
-      "items": 7
+      "items": 8
     },
     {
       "source": "Investing.com Markets",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "source": "Investing.com Crypto",
@@ -423,12 +338,12 @@
     {
       "source": "Investing.com Forex",
       "status": "ok",
-      "items": 0
+      "items": 5
     },
     {
       "source": "Investing.com Commodities",
       "status": "ok",
-      "items": 4
+      "items": 5
     }
   ]
 }

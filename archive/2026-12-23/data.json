@@ -1,0 +1,349 @@
+{
+  "market_overview": "Global equity markets remain mixed as investors weigh Fed policy expectations and geopolitical developments. Commodity prices show volatility with gold and oil moving in opposite directions.",
+  "stories": [
+    {
+      "rank": 1,
+      "article_id": "a0",
+      "headline": "Thai Startup’s IPO Defies Worst Listing Slump in 24 Years",
+      "summary": "Thailand’s first venture capital-backed startup goes public, offering a bright spot in a market with the lowest listings in 24 years. The IPO may provide a modest boost to Thai equities but is unlikely to shift global markets.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Bloomberg Markets"
+      ],
+      "trend_score": 66,
+      "trend_topics": [
+        "stock market",
+        "equities",
+        "ipo"
+      ],
+      "published_time": "2026-12-23T03:53:06+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The IPO may provide a modest boost to Thai equities but is unlikely to shift global markets.",
+      "sectors_affected": [
+        "Technology",
+        "Finance"
+      ],
+      "category": "IPO",
+      "image_keywords": "startup IPO Thailand",
+      "image": "https://images.unsplash.com/photo-1735925763750-656b0cd5bd00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjJ8fHN0YXJ0dXAlMjBJUE8lMjBUaGFpbGFuZHxlbnwxfDB8fHwxNzk4MDA3MTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Cecelia Chang on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@ceceliaccc?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Cecelia Chang</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a1",
+      "headline": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+      "summary": "Gold declined for three days amid concerns over rising oil prices and potential Fed rate hikes. The decline may pressure bullion prices in the near term.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Bloomberg Markets"
+      ],
+      "trend_score": 62,
+      "trend_topics": [
+        "oil prices",
+        "federal reserve",
+        "rate hike",
+        "inflation"
+      ],
+      "published_time": "2026-12-22T23:55:51+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "The decline may pressure bullion prices in the near term.",
+      "sectors_affected": [
+        "Commodities"
+      ],
+      "category": "Commodities",
+      "image_keywords": "gold decline inflation",
+      "image": "https://images.unsplash.com/photo-1633484188188-3d985053a572?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTJ8fGdvbGQlMjBkZWNsaW5lJTIwaW5mbGF0aW9ufGVufDF8MHx8fDE3OTgwMDcxOTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Scottsdale Mint on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@scottsdalemint?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Scottsdale Mint</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
+      "article_id": "a2",
+      "headline": "Stock futures fall as release of Fed’s preferred inflation gauge looms: Live updates",
+      "summary": "Stock futures fell ahead of the Fed's preferred inflation gauge release, reflecting investor caution over potential rate hikes. Futures may signal short-term downward pressure on equity indices.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "CNBC Top News"
+      ],
+      "trend_score": 58,
+      "trend_topics": [
+        "stock futures",
+        "interest rate",
+        "inflation"
+      ],
+      "published_time": "2026-12-23T05:35:56+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Futures may signal short-term downward pressure on equity indices.",
+      "sectors_affected": [
+        "Markets"
+      ],
+      "category": "Markets",
+      "image_keywords": "futures inflation market",
+      "image": "https://images.unsplash.com/photo-1560221328-12fe60f83ab8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8NXx8ZnV0dXJlcyUyMGluZmxhdGlvbiUyMG1hcmtldHxlbnwxfDB8fHwxNzk4MDA3MTkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Nicholas Cappello on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@bash__profile?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Nicholas Cappello</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 4,
+      "article_id": "a4",
+      "headline": "What China Is Doing to Save Its Stock Market",
+      "summary": "Beijing is stepping up efforts to support its stock market, aiming to restore investor confidence amid AI ambitions. The measures may stabilize Chinese equities but have limited global effect.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-market-rescue-squad-video",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Bloomberg Markets"
+      ],
+      "trend_score": 40,
+      "trend_topics": [
+        "stock market",
+        "ppi"
+      ],
+      "published_time": "2026-12-22T22:00:59+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The measures may stabilize Chinese equities but have limited global effect.",
+      "sectors_affected": [
+        "Finance",
+        "Technology"
+      ],
+      "category": "Business",
+      "image_keywords": "China stock market support",
+      "image": "https://images.unsplash.com/photo-1529458026081-439a0f7715b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OHx8Q2hpbmElMjBzdG9jayUyMG1hcmtldCUyMHN1cHBvcnR8ZW58MXwwfHx8MTc5ODAwNzE5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Sean Lim on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@seanlimm?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Sean Lim</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 5,
+      "article_id": "a5",
+      "headline": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "summary": "Nvidia's $70B investment spree has earned it the nickname \"central bank of AI,\" deepening AI companies' reliance on the chipmaker. The investment may reinforce Nvidia's dominance but unlikely to alter broader market trends.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "CNBC Top News"
+      ],
+      "trend_score": 39,
+      "trend_topics": [
+        "central bank",
+        "chipmaker"
+      ],
+      "published_time": "2026-12-23T06:00:01+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The investment may reinforce Nvidia's dominance but unlikely to alter broader market trends.",
+      "sectors_affected": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "category": "Technology",
+      "image_keywords": "Nvidia AI chip",
+      "image": "https://images.unsplash.com/photo-1682096101368-e97a285f9c72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTZ8fE52aWRpYSUyMEFJJTIwY2hpcHxlbnwxfDB8fHwxNzk4MDA3MTkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Thufeil M on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@thufeilm23?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Thufeil M</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 6,
+      "article_id": "a8",
+      "headline": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears",
+      "summary": "Bitcoin rallied above $49,000 after Anthropic research eased quantum computing concerns, boosting investor sentiment. The rally could lift crypto valuations in the short term.",
+      "source_name": "Investing.com Crypto",
+      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5101715",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Investing.com Crypto"
+      ],
+      "trend_score": 35,
+      "trend_topics": [
+        "bitcoin"
+      ],
+      "published_time": "2026-12-23T03:18:09+00:00",
+      "impact_type": "Bullish",
+      "market_impact": "The rally could lift crypto valuations in the short term.",
+      "sectors_affected": [
+        "Crypto"
+      ],
+      "category": "Crypto",
+      "image_keywords": "bitcoin rally crypto",
+      "image": "https://images.unsplash.com/photo-1723785587499-0da15adeb967?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjN8fGJpdGNvaW4lMjByYWxseSUyMGNyeXB0b3xlbnwxfDB8fHwxNzk4MDA3MTkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Coinstash Australia on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@coinstash_au?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Coinstash Australia</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    }
+  ],
+  "ai_provider": "Groq",
+  "date": "2026-12-23",
+  "trend_report": [
+    {
+      "topic": "inflation",
+      "coverage_count": 7,
+      "source_count": 5,
+      "sources": [
+        "BBC Business",
+        "Bloomberg Markets",
+        "CNBC Top News",
+        "Investing.com Commodities",
+        "Investing.com Forex"
+      ]
+    },
+    {
+      "topic": "stock market",
+      "coverage_count": 4,
+      "source_count": 2,
+      "sources": [
+        "Bloomberg Markets",
+        "CNBC Top News"
+      ]
+    },
+    {
+      "topic": "central bank",
+      "coverage_count": 4,
+      "source_count": 2,
+      "sources": [
+        "Bloomberg Markets",
+        "CNBC Top News"
+      ]
+    },
+    {
+      "topic": "bitcoin",
+      "coverage_count": 4,
+      "source_count": 2,
+      "sources": [
+        "Investing.com Crypto",
+        "Investing.com Forex"
+      ]
+    },
+    {
+      "topic": "oil prices",
+      "coverage_count": 3,
+      "source_count": 2,
+      "sources": [
+        "Bloomberg Markets",
+        "Investing.com Commodities"
+      ]
+    },
+    {
+      "topic": "federal reserve",
+      "coverage_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Bloomberg Markets",
+        "Federal Reserve"
+      ]
+    },
+    {
+      "topic": "rate hike",
+      "coverage_count": 2,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg Markets"
+      ]
+    },
+    {
+      "topic": "interest rate",
+      "coverage_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Bloomberg Markets",
+        "CNBC Top News"
+      ]
+    }
+  ],
+  "market_data": {
+    "bitcoin": {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price": 47184,
+      "change_24h": 5.0631668373519965,
+      "currency": "USD",
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/"
+    },
+    "gold": {
+      "name": "Gold",
+      "symbol": "XAU",
+      "price": 3593.149902,
+      "currency": "USD",
+      "updated_at": "2026-12-23T06:25:08Z",
+      "updated_at_readable": "a few seconds ago",
+      "source": "Gold API",
+      "source_url": "https://gold-api.com/"
+    },
+    "forex": {
+      "name": "Euro / US Dollar",
+      "symbol": "EUR/USD",
+      "rate": 1.0699,
+      "date": "2026-12-23",
+      "source": "Frankfurter",
+      "source_url": "https://frankfurter.dev/",
+      "data_type": "Daily reference rate"
+    }
+  },
+  "daily_blog": null,
+  "generated_at_utc": "2026-12-23T06:25:17.140162+00:00",
+  "generated_at_local": "2026-12-23 11:55:17 +0530",
+  "article_count_collected": 32,
+  "feed_status": [
+    {
+      "source": "BBC Business",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "CNBC Top News",
+      "status": "ok",
+      "items": 6
+    },
+    {
+      "source": "Federal Reserve",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "SEC Press Releases",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "MarketWatch Top Stories",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "Bloomberg Markets",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "Investing.com Markets",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "Investing.com Crypto",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "Investing.com Forex",
+      "status": "ok",
+      "items": 5
+    },
+    {
+      "source": "Investing.com Commodities",
+      "status": "ok",
+      "items": 5
+    }
+  ]
+}
