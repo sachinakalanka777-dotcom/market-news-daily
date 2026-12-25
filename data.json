@@ -1,131 +1,246 @@
 {
-  "market_overview": "Global markets are reacting to a mix of inflation data, trade developments, and corporate actions. Key sectors such as commodities, crypto, and technology are experiencing notable volatility.",
+  "market_overview": "Gold prices have risen as oil prices fell, reflecting inflation concerns amid expectations of further Fed rate hikes. Markets have been mixed, with U.S. equities closing higher on holiday sessions while bond yields remain above 5%.",
   "stories": [
     {
       "rank": 1,
       "article_id": "a0",
-      "headline": "Carlsberg India Shares Pop 24% on Debut In Boost for Peer IPOs",
-      "summary": "Carlsberg India Ltd. shares surged 24% on their trading debut, signaling strong investor appetite for new listings in the alcoholic beverage sector. The performance may encourage other beverage companies to pursue IPOs. The debut also reflects broader market optimism for initial public offerings.",
+      "headline": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
+      "summary": "Gold climbed as lower oil prices eased some inflation concerns, even as traders anticipated further Federal Reserve interest‑rate hikes.",
       "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
       "coverage_count": 1,
       "coverage_sources": [
         "Bloomberg Markets"
       ],
-      "trend_score": 48,
+      "trend_score": 45,
       "trend_topics": [
-        "initial public offering",
-        "ipo"
-      ],
-      "published_time": "2026-12-24T01:30:00+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "The strong debut may boost confidence in future IPOs, but the long-term performance remains uncertain.",
-      "sectors_affected": [
-        "Consumer Staples"
-      ],
-      "category": "IPO",
-      "image_keywords": "stock chart IPO shares",
-      "image": "https://images.unsplash.com/photo-1643962579365-3a9222e923b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjZ8fHN0b2NrJTIwY2hhcnQlMjBJUE8lMjBzaGFyZXN8ZW58MXwwfHx8MTc5ODA5NDIzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Amin Moshrefi on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@aminmoshrefi?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Amin Moshrefi</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 2,
-      "article_id": "a2",
-      "headline": "Gold prices volatile after U.S. inflation hotter than expected in November",
-      "summary": "Gold prices fluctuated as traders reacted to U.S. inflation data that exceeded expectations for November. The volatility reflects uncertainty over the Federal Reserve's future rate path. Investors are monitoring inflation closely for potential impacts on gold demand.",
-      "source_name": "Investing.com Commodities",
-      "source_url": "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "Investing.com Commodities"
-      ],
-      "trend_score": 39,
-      "trend_topics": [
-        "gold prices",
+        "oil prices",
+        "federal reserve",
+        "rate hike",
         "inflation"
       ],
-      "published_time": "2026-12-23T21:22:27+00:00",
+      "published_time": "2026-12-24T00:06:52+00:00",
       "impact_type": "Neutral",
-      "market_impact": "Gold's volatility suggests investors are still weighing inflation and Fed policy, with no clear direction.",
+      "market_impact": "Gold’s rise may reflect short‑term inflation concerns but could reverse if oil prices recover.",
       "sectors_affected": [
         "Commodities"
       ],
       "category": "Commodities",
-      "image_keywords": "gold bars inflation market",
-      "image": "https://images.unsplash.com/photo-1709295208567-ce817387e977?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTV8fEdvbGQlMjBwcmljZXMlMjB2b2xhdGlsZSUyMGFmdGVyJTIwaW5mbGF0aW9uJTIwaG90dGVyfGVufDF8MHx8fDE3OTgwOTQyMzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Aslı Yaren Peker Kaya on Unsplash",
+      "image_keywords": "gold price oil",
+      "image": "https://images.unsplash.com/photo-1565049244955-3c85348a3777?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OXx8Z29sZCUyMHByaWNlJTIwb2lsfGVufDF8MHx8fDE3OTgxODEzODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by David Clode on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@asliyarenpekerkaya?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Aslı Yaren Peker Kaya</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@davidclode?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">David Clode</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a1",
+      "headline": "Bloomberg News Now",
+      "summary": "Wall Street closed higher on Christmas Eve, with traders noting heavy rain and strong winds affecting flight operations.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Bloomberg Markets"
+      ],
+      "trend_score": 43,
+      "trend_topics": [
+        "wall street",
+        "crude oil"
+      ],
+      "published_time": "2026-12-24T20:00:49+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The holiday session’s gains may be temporary as markets adjust to weather‑related disruptions.",
+      "sectors_affected": [
+        "Banking"
+      ],
+      "category": "Markets",
+      "image_keywords": "stock market holiday",
+      "image": "https://images.unsplash.com/photo-1638481826540-7710b13f7d53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OXx8c3RvY2slMjBtYXJrZXQlMjBob2xpZGF5fGVufDF8MHx8fDE3OTgxODEzODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by m. on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@m_____me?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">m.</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
       "rank": 3,
+      "article_id": "a2",
+      "headline": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
+      "summary": "Gold prices rose as the dollar weakened, prompting investors to reassess the U.S. inflation outlook.",
+      "source_name": "Investing.com Commodities",
+      "source_url": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Investing.com Commodities"
+      ],
+      "trend_score": 40,
+      "trend_topics": [
+        "gold prices",
+        "inflation"
+      ],
+      "published_time": "2026-12-24T22:21:47+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Gold’s upward movement may signal ongoing inflation worries but could be influenced by currency dynamics.",
+      "sectors_affected": [
+        "Commodities"
+      ],
+      "category": "Commodities",
+      "image_keywords": "gold dollar",
+      "image": "https://images.unsplash.com/photo-1622618688206-6d6fb6844096?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTJ8fGdvbGQlMjBkb2xsYXJ8ZW58MXwwfHx8MTc5ODE4MTM4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Kanchanara on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@kanchanara?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kanchanara</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 4,
       "article_id": "a3",
+      "headline": "Softbank puts AI data center IPO plans on hold amid funding questions",
+      "summary": "Softbank has put its AI data center IPO plans on hold amid questions about funding availability.",
+      "source_name": "Investing.com Markets",
+      "source_url": "https://www.investing.com/news/stock-market-news/softbank-puts-ai-data-center-ipo-plans-on-hold-amid-funding-questions-bloomberg-5104060",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Investing.com Markets"
+      ],
+      "trend_score": 36,
+      "trend_topics": [
+        "ipo"
+      ],
+      "published_time": "2026-12-25T03:52:05+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The pause may affect investor sentiment toward AI‑related IPOs in the near term.",
+      "sectors_affected": [
+        "Technology"
+      ],
+      "category": "IPO",
+      "image_keywords": "softbank ipo",
+      "image": "https://images.unsplash.com/photo-1494083306499-e22e4a457632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTV8fHRlY2hub2xvZ3klMjBpbm5vdmF0aW9uJTIwc2VtaWNvbmR1Y3RvciUyMGNvbXB1dGVyc3xlbnwxfDB8fHwxNzk4MTgxMzg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Brian Kostiuk on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@briankost?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Brian Kostiuk</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 5,
+      "article_id": "a5",
+      "headline": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
+      "summary": "China will speed up government spending in 2027 as it seeks to make fiscal policy more effective, after sluggish outlays turned government finances in.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Bloomberg Markets"
+      ],
+      "trend_score": 32,
+      "trend_topics": [
+        "economic growth"
+      ],
+      "published_time": "2026-12-25T05:20:41+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The policy shift could support economic growth but may also raise concerns about fiscal sustainability.",
+      "sectors_affected": [
+        "Economy"
+      ],
+      "category": "Economy",
+      "image_keywords": "china fiscal",
+      "image": "https://images.unsplash.com/photo-1696903619380-db0c500020d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MXx8Y2hpbmElMjBmaXNjYWx8ZW58MXwwfHx8MTc5ODE4MTM4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Christian Feng on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@fetter_christian?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Christian Feng</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 6,
+      "article_id": "a6",
+      "headline": "Schwab favors Bitcoin, Ethereum over XRP Ledger, Avalanche heading into 2027",
+      "summary": "Schwab has expressed a preference for Bitcoin and Ethereum over other cryptocurrencies as it looks toward 2027.",
+      "source_name": "Investing.com Crypto",
+      "source_url": "https://www.investing.com/news/cryptocurrency-news/schwab-favors-bitcoin-ethereum-over-xrp-ledger-avalanche-heading-into-2027-5102530",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Investing.com Crypto"
+      ],
+      "trend_score": 30,
+      "trend_topics": [
+        "bitcoin",
+        "ethereum"
+      ],
+      "published_time": "2026-12-23T14:43:17+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The stance may influence institutional allocation decisions in the crypto space.",
+      "sectors_affected": [
+        "Crypto"
+      ],
+      "category": "Crypto",
+      "image_keywords": "bitcoin ethereum",
+      "image": "https://images.unsplash.com/photo-1640143405373-bbb919afa0da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTF8fGJpdGNvaW4lMjBldGhlcmV1bXxlbnwxfDB8fHwxNzk4MTgxMzg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Traxer on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@traxer?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Traxer</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 7,
+      "article_id": "a10",
+      "headline": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
+      "summary": "The dollar eased as a China trade truce lifted the yuan, with inflation limits helping to curb losses.",
+      "source_name": "Investing.com Forex",
+      "source_url": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Investing.com Forex"
+      ],
+      "trend_score": 25,
+      "trend_topics": [
+        "inflation"
+      ],
+      "published_time": "2026-12-24T22:26:04+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "Currency movements may reflect trade dynamics and inflation expectations.",
+      "sectors_affected": [
+        "Forex"
+      ],
+      "category": "Forex",
+      "image_keywords": "dollar yuan",
+      "image": "https://images.unsplash.com/photo-1764865988356-45369f310813?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTN8fGRvbGxhciUyMHl1YW58ZW58MXwwfHx8MTc5ODE4MTM5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Eric Prouzet on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@eprouzet?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Eric Prouzet</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 8,
+      "article_id": "a11",
       "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-      "summary": "Bitcoin's price cycle is under scrutiny amid expectations of further U.S. rate hikes and growing concerns about quantum computing threats. The crypto market is evaluating how these factors could influence institutional investment. The outcome may shape Bitcoin's trajectory in 2027.",
+      "summary": "Bitcoin’s four‑year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
       "source_name": "CNBC Top News",
       "source_url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
       "coverage_count": 1,
       "coverage_sources": [
         "CNBC Top News"
       ],
-      "trend_score": 39,
+      "trend_score": 25,
       "trend_topics": [
         "bitcoin",
         "rate hike"
       ],
       "published_time": "2026-12-23T21:02:02+00:00",
       "impact_type": "Neutral",
-      "market_impact": "Bitcoin's trajectory could be influenced by rate hikes and quantum concerns, leaving its future path uncertain.",
+      "market_impact": "The crypto’s performance may be influenced by macro‑policy and technological risk factors.",
       "sectors_affected": [
         "Crypto"
       ],
       "category": "Crypto",
-      "image_keywords": "bitcoin crypto quantum",
-      "image": "https://images.unsplash.com/photo-1640592409070-e35e28aedf14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTZ8fGJpdGNvaW4lMjBjcnlwdG8lMjBxdWFudHVtfGVufDF8MHx8fDE3OTgwOTQyMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Traxer on Unsplash",
+      "image_keywords": "bitcoin quantum",
+      "image": "https://images.unsplash.com/photo-1667808926971-5d2ce805edf0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTh8fGJpdGNvaW4lMjBxdWFudHVtfGVufDF8MHx8fDE3OTgxODEzOTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Jonathan Borba on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@traxer?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Traxer</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 4,
-      "article_id": "a5",
-      "headline": "U.S. stock futures tick up after Wall St gains on trade truce extension",
-      "summary": "U.S. stock futures edged higher following gains in the broader market, buoyed by an extended trade truce between the United States and China. The extension provided a short-term boost to investor sentiment. Market participants remain cautious about the durability of the truce.",
-      "source_name": "Investing.com Markets",
-      "source_url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "Investing.com Markets"
-      ],
-      "trend_score": 38,
-      "trend_topics": [
-        "stock futures"
-      ],
-      "published_time": "2026-12-24T06:02:56+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "The uptick in futures reflects short-term optimism from the trade truce, but the long-term effect is unclear.",
-      "sectors_affected": [
-        "Markets"
-      ],
-      "category": "Markets",
-      "image_keywords": "stock market futures truce",
-      "image": "https://images.unsplash.com/photo-1640459958548-56c1c6717a40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OXx8c3RvY2slMjBtYXJrZXQlMjBmdXR1cmVzJTIwdHJ1Y2V8ZW58MXwwfHx8MTc5ODA5NDIzNXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Aedrian Salazar on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@aedrian?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Aedrian Salazar</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@jonathanborba?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jonathan Borba</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     }
   ],
   "ai_provider": "Groq",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "trend_report": [
     {
       "topic": "inflation",
-      "coverage_count": 9,
-      "source_count": 4,
+      "coverage_count": 7,
+      "source_count": 3,
       "sources": [
-        "BBC Business",
         "Bloomberg Markets",
         "Investing.com Commodities",
         "Investing.com Forex"
@@ -133,42 +248,32 @@
     },
     {
       "topic": "bitcoin",
-      "coverage_count": 8,
-      "source_count": 3,
+      "coverage_count": 6,
+      "source_count": 2,
       "sources": [
         "CNBC Top News",
-        "Investing.com Crypto",
-        "Investing.com Forex"
+        "Investing.com Crypto"
       ]
     },
     {
-      "topic": "economic growth",
-      "coverage_count": 2,
-      "source_count": 2,
+      "topic": "wall street",
+      "coverage_count": 3,
+      "source_count": 1,
       "sources": [
-        "BBC Business",
         "Bloomberg Markets"
       ]
     },
     {
-      "topic": "gold prices",
-      "coverage_count": 2,
-      "source_count": 1,
-      "sources": [
-        "Investing.com Commodities"
-      ]
-    },
-    {
-      "topic": "stock futures",
+      "topic": "rate hike",
       "coverage_count": 2,
       "source_count": 2,
       "sources": [
-        "CNBC Top News",
-        "Investing.com Markets"
+        "Bloomberg Markets",
+        "CNBC Top News"
       ]
     },
     {
-      "topic": "merger",
+      "topic": "economic growth",
       "coverage_count": 2,
       "source_count": 2,
       "sources": [
@@ -177,15 +282,25 @@
       ]
     },
     {
-      "topic": "initial public offering",
-      "coverage_count": 1,
-      "source_count": 1,
+      "topic": "stock market",
+      "coverage_count": 2,
+      "source_count": 2,
       "sources": [
-        "Bloomberg Markets"
+        "BBC Business",
+        "MarketWatch Top Stories"
       ]
     },
     {
-      "topic": "ipo",
+      "topic": "ppi",
+      "coverage_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Bloomberg Markets",
+        "Investing.com Commodities"
+      ]
+    },
+    {
+      "topic": "oil prices",
       "coverage_count": 1,
       "source_count": 1,
       "sources": [
@@ -197,8 +312,8 @@
     "bitcoin": {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 47806,
-      "change_24h": 1.6267173274987088,
+      "price": 49675,
+      "change_24h": 4.139986379638457,
       "currency": "USD",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/"
@@ -206,9 +321,9 @@
     "gold": {
       "name": "Gold",
       "symbol": "XAU",
-      "price": 3657.919922,
+      "price": 3636.98999,
       "currency": "USD",
-      "updated_at": "2026-12-24T06:35:40Z",
+      "updated_at": "2026-12-25T06:47:11Z",
       "updated_at_readable": "a few seconds ago",
       "source": "Gold API",
       "source_url": "https://gold-api.com/"
@@ -216,114 +331,27 @@
     "forex": {
       "name": "Euro / US Dollar",
       "symbol": "EUR/USD",
-      "rate": 1.0689,
-      "date": "2026-12-24",
+      "rate": 1.0688,
+      "date": "2026-12-25",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/",
       "data_type": "Daily reference rate"
     }
   },
-  "daily_blog": {
-    "date": "2026-12-24",
-    "topic": "Bitcoin’s Quantum Security Push and 2027 Market Test",
-    "title": "Bitcoin Faces Quantum‑Security Test Ahead of 2027 Cycle",
-    "slug": "bitcoin-quantum-security-2027-test",
-    "meta_description": "Bitcoin’s upcoming 2027 cycle is being tested by quantum‑security upgrades and institutional demand shifts, affecting price dynamics and market sentiment.",
-    "excerpt": "Bitcoin’s price action in late 2026 is shaped by quantum‑security developments and the looming 2027 cycle. Investors and institutions are watching how the crypto’s resilience to future threats could influence its trajectory.",
-    "introduction": "Bitcoin’s four‑year cycle has long been a reference point for market participants, with 2027 expected to be a pivotal year. Recent news indicates that the cryptocurrency is confronting a new set of challenges: quantum‑computing threats and a shift in institutional appetite. While the price has hovered near $47,600, the underlying narrative is evolving as banks and crypto firms accelerate quantum‑security initiatives. This article examines the current developments, their implications for the broader financial markets, and the risks that could shape Bitcoin’s path in the coming months.",
-    "sections": [
-      {
-        "heading": "Quantum Threats and the Push for Secure Infrastructure",
-        "body": "The emergence of quantum computing has raised concerns that the cryptographic algorithms underpinning Bitcoin could become vulnerable. In a recent interview, Zcash co‑founder highlighted that Bitcoin must adapt or risk obsolescence. Banks are responding by expanding quantum‑security measures, as reported by a 2026 article noting that quantum‑security push now extends to banking institutions. These efforts aim to safeguard transaction integrity and maintain confidence among institutional investors who are increasingly cautious about long‑term security risks."
-      },
-      {
-        "heading": "Institutional Demand and Market Sentiment",
-        "body": "Institutional interest in Bitcoin remains a key driver of price dynamics. A CNBC report noted that Bitcoin’s four‑year cycle is facing a test in 2027, with investors weighing potential rebounds against expectations of Fed rate hikes. Meanwhile, a separate article highlighted that Bitcoin held near $47,600 as banks adopt quantum‑security protocols, suggesting that institutional demand is still present but tempered by security concerns. The balance between bullish sentiment from crypto‑focused funds and cautious institutional positioning is shaping market volatility."
-      },
-      {
-        "heading": "Implications for Global Financial Markets",
-        "body": "Bitcoin’s performance can influence broader financial markets in several ways. First, as a digital asset that attracts institutional capital, its price movements can affect risk‑taking behavior across equity and bond markets. Second, the adoption of quantum‑security measures by banks may accelerate the integration of crypto assets into traditional financial infrastructure, potentially leading to new regulatory frameworks. Finally, the 2027 cycle’s outcome could set a precedent for how emerging technologies are managed within the crypto ecosystem, impacting investor confidence worldwide."
-      },
-      {
-        "heading": "Risks and Uncertainties",
-        "body": "Several risks could alter Bitcoin’s trajectory. The pace of quantum‑computing development remains uncertain; if breakthroughs occur faster than security upgrades, Bitcoin’s cryptographic foundations could be compromised. Additionally, regulatory responses to quantum threats could impose new compliance costs or restrictions. Market sentiment could also shift if institutional investors decide to reduce exposure, leading to sharper price declines. Finally, macroeconomic factors such as Fed rate hikes may divert capital away from crypto, adding further volatility."
-      },
-      {
-        "heading": "Alternative Considerations",
-        "body": "While Bitcoin faces quantum‑security challenges, other cryptocurrencies may offer more resilient solutions. For instance, Ethereum and other platforms are exploring post‑quantum cryptographic schemes. Moreover, the broader crypto market could diversify risk, with investors allocating capital to assets perceived as less vulnerable. These alternative pathways could dilute Bitcoin’s dominance and reshape the competitive landscape in the crypto space."
-      }
-    ],
-    "key_takeaways": [
-      "Bitcoin’s price is influenced by quantum‑security developments and institutional demand shifts.",
-      "Banks are expanding quantum‑security protocols, signaling growing institutional engagement.",
-      "The 2027 cycle remains a critical test for Bitcoin’s resilience to emerging tech threats.",
-      "Regulatory and macroeconomic uncertainties could amplify market volatility.",
-      "Diversification into other crypto assets may alter Bitcoin’s market position."
-    ],
-    "conclusion": "Bitcoin’s journey into 2027 is marked by a convergence of technological risk and institutional interest. The cryptocurrency’s ability to adapt to quantum threats will be a litmus test for its long‑term viability. While the current price range suggests cautious optimism, investors should remain aware of the multiple uncertainties—from quantum breakthroughs to regulatory changes—that could influence market dynamics. The broader financial ecosystem will likely observe how Bitcoin navigates these challenges, as its outcomes may set precedents for the integration of digital assets into mainstream finance.",
-    "word_count": 606,
-    "sources": [
-      {
-        "article_id": "a3",
-        "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-        "source_name": "CNBC Top News",
-        "source_url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-        "published_time": "2026-12-23T21:02:02+00:00",
-        "company_intelligence": []
-      },
-      {
-        "article_id": "a4",
-        "title": "Bitcoin holds near $47,600 as quantum-security push expands to banks",
-        "source_name": "Investing.com Crypto",
-        "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-5103668",
-        "published_time": "2026-12-24T06:11:29+00:00",
-        "company_intelligence": []
-      },
-      {
-        "article_id": "a7",
-        "title": "Schwab favors Bitcoin, Ethereum over XRP Ledger, Avalanche heading into 2027",
-        "source_name": "Investing.com Crypto",
-        "source_url": "https://www.investing.com/news/cryptocurrency-news/schwab-favors-bitcoin-ethereum-over-xrp-ledger-avalanche-heading-into-2027-5102530",
-        "published_time": "2026-12-23T14:43:17+00:00",
-        "company_intelligence": []
-      },
-      {
-        "article_id": "a15",
-        "title": "Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment",
-        "source_name": "Investing.com Crypto",
-        "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5101715",
-        "published_time": "2026-12-23T22:34:29+00:00",
-        "company_intelligence": []
-      },
-      {
-        "article_id": "a17",
-        "title": "Zcash co-founder says Bitcoin must adapt to quantum threat or risk going obsolete",
-        "source_name": "Investing.com Crypto",
-        "source_url": "https://www.investing.com/news/cryptocurrency-news/zcash-cofounder-says-bitcoin-must-adapt-to-quantum-threat-or-risk-going-obsolete-5102854",
-        "published_time": "2026-12-23T20:56:21+00:00",
-        "company_intelligence": []
-      }
-    ],
-    "company_sources": [],
-    "provider": "Groq",
-    "featured_image": "https://images.unsplash.com/photo-1627538924152-26631c2da638?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTZ8fEJpdGNvaW4lMjBzJTIwUXVhbnR1bSUyMFNlY3VyaXR5JTIwUHVzaCUyMGFuZCUyMDIwMjclMjBNYXJrZXQlMjBUZXN0fGVufDF8MHx8fDE3OTgwOTQyMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "featured_image_credit": "Photo by Kanchanara on Unsplash",
-    "featured_image_credit_html": "<a href=\"https://unsplash.com/@kanchanara?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kanchanara</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>",
-    "featured_image_fallback": false
-  },
-  "generated_at_utc": "2026-12-24T06:35:01.750991+00:00",
-  "generated_at_local": "2026-12-24 12:05:01 +0530",
-  "article_count_collected": 30,
+  "daily_blog": null,
+  "generated_at_utc": "2026-12-25T06:47:29.547952+00:00",
+  "generated_at_local": "2026-12-25 12:17:29 +0530",
+  "article_count_collected": 27,
   "feed_status": [
     {
       "source": "BBC Business",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "CNBC Top News",
       "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "source": "Federal Reserve",
@@ -343,7 +371,7 @@
     {
       "source": "Bloomberg Markets",
       "status": "ok",
-      "items": 6
+      "items": 7
     },
     {
       "source": "Investing.com Markets",
@@ -358,12 +386,12 @@
     {
       "source": "Investing.com Forex",
       "status": "ok",
-      "items": 7
+      "items": 6
     },
     {
       "source": "Investing.com Commodities",
       "status": "ok",
-      "items": 3
+      "items": 2
     }
   ]
 }
