@@ -1,9 +1,158 @@
 {
-  "market_overview": "Global markets remain mixed with equities and commodities showing mixed performance. Geopolitical tensions and policy expectations continue to influence investor sentiment.",
+  "market_overview": "Stock futures edged higher as investors await Fed minutes, while the Nasdaq pulled back from early gains. The dollar remains strong, and gold prices have fallen amid rate hike expectations.",
   "stories": [
     {
       "rank": 1,
       "article_id": "a0",
+      "headline": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+      "summary": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remained in the green for the period. Stock futures edged higher ahead of the Fed minutes release.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "CNBC Top News"
+      ],
+      "trend_score": 82,
+      "trend_topics": [
+        "s&p 500",
+        "nasdaq",
+        "dow jones",
+        "stock futures"
+      ],
+      "published_time": "2026-12-30T05:31:38+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The market may continue to move within a narrow range pending Fed commentary.",
+      "sectors_affected": [
+        "Markets"
+      ],
+      "category": "Markets",
+      "image_keywords": "stock market",
+      "image": "https://images.unsplash.com/photo-1642543348745-03b1219733d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OHx8c3RvY2slMjBtYXJrZXR8ZW58MXwwfHx8MTc5ODYxNDE2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Kelly Sikkema on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@kellysikkema?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kelly Sikkema</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a1",
+      "headline": "Expiring IPO Lockups Trigger 40% Drops for Three HK Stocks",
+      "summary": "A wave of lockup expirations triggered steep selloffs in three Hong Kong-listed technology stocks on Wednesday as early backers gained the right to cash out roughly a year after the IPOs.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-tech-stocks-tumble-as-year-old-ipo-lockups-expire",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Bloomberg Markets"
+      ],
+      "trend_score": 56,
+      "trend_topics": [
+        "initial public offering",
+        "ipo",
+        "technology stocks"
+      ],
+      "published_time": "2026-12-30T03:31:19+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Investors may reassess valuations of recently listed tech stocks in Hong Kong.",
+      "sectors_affected": [
+        "Technology"
+      ],
+      "category": "IPO",
+      "image_keywords": "IPO lockup",
+      "image": "https://images.unsplash.com/photo-1511376698188-dd1b33bbca29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjB8fElQTyUyMGxvY2t1cHxlbnwxfDB8fHwxNzk4NjE0MTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Kai Gradert on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@kai?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kai Gradert</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 3,
+      "article_id": "a2",
+      "headline": "Bitcoin slips as Treasury yields top 5%, ETF outflows return",
+      "summary": "Bitcoin slipped as Treasury yields rose above 5% and exchange‑traded fund outflows returned, weighing on the cryptocurrency market.",
+      "source_name": "Investing.com Crypto",
+      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5107108",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Investing.com Crypto"
+      ],
+      "trend_score": 48,
+      "trend_topics": [
+        "bitcoin",
+        "treasury yield"
+      ],
+      "published_time": "2026-12-30T06:43:39+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "The decline may prompt a short‑term correction in crypto prices.",
+      "sectors_affected": [
+        "Crypto"
+      ],
+      "category": "Crypto",
+      "image_keywords": "bitcoin decline",
+      "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8M3x8Yml0Y29pbiUyMGRlY2xpbmV8ZW58MXwwfHx8MTc5ODYxNDE2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by André François McKenzie on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@silverhousehd?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">André François McKenzie</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 4,
+      "article_id": "a3",
+      "headline": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
+      "summary": "The dollar is wrapping up its best year since 2024, with investors positioned for more gains ahead on expectations of a hawkish Federal Reserve and strong economic growth.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Bloomberg Markets"
+      ],
+      "trend_score": 46,
+      "trend_topics": [
+        "federal reserve",
+        "ppi",
+        "economic growth"
+      ],
+      "published_time": "2026-12-29T23:57:14+00:00",
+      "impact_type": "Bullish",
+      "market_impact": "A stronger dollar could support equity markets but weigh on commodity prices.",
+      "sectors_affected": [
+        "Currency"
+      ],
+      "category": "Economy",
+      "image_keywords": "dollar strength",
+      "image": "https://images.unsplash.com/photo-1593672740624-38a34ff53d5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjJ8fGRvbGxhciUyMHN0cmVuZ3RofGVufDF8MHx8fDE3OTg2MTQxNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Giorgio Trovato on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@giorgiotrovato?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Giorgio Trovato</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 5,
+      "article_id": "a4",
+      "headline": "Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion",
+      "summary": "Gold prices fell as a firm dollar and expectations of Fed rate hikes weighed on bullion markets.",
+      "source_name": "Investing.com Commodities",
+      "source_url": "https://www.investing.com/news/commodities-news/gold-edges-higher-amid-geopolitical-risks-but-fed-hike-bets-cap-upside-5105690",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Investing.com Commodities"
+      ],
+      "trend_score": 40,
+      "trend_topics": [
+        "gold prices",
+        "rate hike"
+      ],
+      "published_time": "2026-12-29T22:10:34+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Gold may continue to decline if rate expectations persist.",
+      "sectors_affected": [
+        "Commodities"
+      ],
+      "category": "Commodities",
+      "image_keywords": "gold decline",
+      "image": "https://images.unsplash.com/photo-1606225277365-c9ef7ab40109?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MjR8fGdvbGQlMjBkZWNsaW5lfGVufDF8MHx8fDE3OTg2MTQxNjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Hennie Stander on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@henniestander?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Hennie Stander</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 6,
+      "article_id": "a12",
       "headline": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
       "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
       "source_name": "CNBC Top News",
@@ -12,7 +161,7 @@
       "coverage_sources": [
         "CNBC Top News"
       ],
-      "trend_score": 56,
+      "trend_score": 36,
       "trend_topics": [
         "bitcoin",
         "oil prices",
@@ -20,197 +169,82 @@
       ],
       "published_time": "2026-12-29T03:44:43+00:00",
       "impact_type": "Neutral",
-      "market_impact": "Crypto markets may remain volatile as geopolitical tensions and sanctions continue to influence trading flows.",
+      "market_impact": "Crypto markets may remain volatile amid geopolitical tensions.",
       "sectors_affected": [
-        "Crypto"
+        "Crypto",
+        "Oil"
       ],
-      "category": "Crypto",
-      "image_keywords": "crypto exchange war",
-      "image": "https://images.unsplash.com/photo-1642403711604-3908e90960ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjh8fGNyeXB0byUyMGV4Y2hhbmdlJTIwd2FyfGVufDF8MHx8fDE3OTg1Mjk4MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Shubham Dhage on Unsplash",
+      "category": "Geopolitics",
+      "image_keywords": "crypto war",
+      "image": "https://images.unsplash.com/photo-1723785587499-0da15adeb967?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Nnx8Y3J5cHRvJTIwd2FyfGVufDF8MHx8fDE3OTg2MTQxNjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Coinstash Australia on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@theshubhamdhage?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Shubham Dhage</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@coinstash_au?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Coinstash Australia</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     },
     {
-      "rank": 2,
-      "article_id": "a1",
-      "headline": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-      "summary": "President Donald Trump says the Federal Reserve is the biggest danger to the U.S. Wall Street has tuned out the president’s attacks, and Democrats are vow.",
+      "rank": 7,
+      "article_id": "a16",
+      "headline": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
+      "summary": "Jurrien Timmer, director of global macro at Fidelity, said inflation has remained above the Fed’s 2% target for years and appears entrenched around 3%, making it likely consumers will face higher rates.",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "Bloomberg Markets"
+      ],
+      "trend_score": 33,
+      "trend_topics": [
+        "rate hike",
+        "inflation"
+      ],
+      "published_time": "2026-12-29T20:47:51+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Higher rates could dampen borrowing and investment activity.",
+      "sectors_affected": [
+        "Finance"
+      ],
+      "category": "Federal Reserve",
+      "image_keywords": "federal reserve",
+      "image": "https://images.unsplash.com/photo-1579758270512-789b1b701bf0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8M3x8ZmVkZXJhbCUyMHJlc2VydmV8ZW58MXwwfHx8MTc5ODYxNDE2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Joshua Hoehne on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@joshua_hoehne?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Joshua Hoehne</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 8,
+      "article_id": "a19",
+      "headline": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+      "summary": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
       "source_name": "MarketWatch Top Stories",
-      "source_url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "source_url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
       "coverage_count": 1,
       "coverage_sources": [
         "MarketWatch Top Stories"
       ],
-      "trend_score": 48,
+      "trend_score": 31,
       "trend_topics": [
-        "wall street",
-        "federal reserve",
-        "rate hike"
+        "ppi",
+        "gdp"
       ],
-      "published_time": "2026-12-28T20:59:00+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Statements may add to market uncertainty but are unlikely to alter Fed policy directly.",
+      "published_time": "2026-12-29T18:43:00+00:00",
+      "impact_type": "Bearish",
+      "market_impact": "Economic slowdown may weigh on corporate earnings and equity valuations.",
       "sectors_affected": [
-        "Banking"
-      ],
-      "category": "Federal Reserve",
-      "image_keywords": "president fed",
-      "image": "https://images.unsplash.com/photo-1668438602196-c61471f56932?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8N3x8cHJlc2lkZW50JTIwZmVkfGVufDF8MHx8fDE3OTg1Mjk4MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Sean Foster on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@fosterious?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Sean Foster</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 3,
-      "article_id": "a2",
-      "headline": "Stocks Advance as Tech Leads, Treasuries Decline: Markets Wrap",
-      "summary": "Asian equities rose along with Nasdaq futures as investors looked past concerns over US chip-export restrictions and geopolitical tensions surrounding the airstrikes on Cuba.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "Bloomberg Markets"
-      ],
-      "trend_score": 44,
-      "trend_topics": [
-        "nasdaq",
-        "equities"
-      ],
-      "published_time": "2026-12-28T22:17:00+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Equity markets may see continued gains if tech momentum persists.",
-      "sectors_affected": [
-        "Equities",
-        "Technology"
-      ],
-      "category": "Markets",
-      "image_keywords": "stocks tech",
-      "image": "https://images.unsplash.com/photo-1634542984003-e0fb8e200e91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MzB8fHN0b2NrcyUyMHRlY2h8ZW58MXwwfHx8MTc5ODUyOTgyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by rc.xyz NFT gallery on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@moneyphotos?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">rc.xyz NFT gallery</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 4,
-      "article_id": "a3",
-      "headline": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
-      "summary": "Gold prices slipped as bets on Fed rate hikes and a firm dollar weighed on the metal.",
-      "source_name": "Investing.com Commodities",
-      "source_url": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "Investing.com Commodities"
-      ],
-      "trend_score": 39,
-      "trend_topics": [
-        "gold prices",
-        "rate hike"
-      ],
-      "published_time": "2026-12-28T22:18:57+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Gold may remain pressured if rate hike expectations persist.",
-      "sectors_affected": [
-        "Gold"
-      ],
-      "category": "Commodities",
-      "image_keywords": "gold price",
-      "image": "https://images.unsplash.com/photo-1624365168775-0110f8105e7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OXx8Z29sZCUyMHByaWNlfGVufDF8MHx8fDE3OTg1Mjk4MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Zlaťáky.cz on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@zlataky?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Zlaťáky.cz</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 5,
-      "article_id": "a12",
-      "headline": "Strategists Downplay Intervention Threat Despite Yen Weakness",
-      "summary": "Japanese authorities are likely to wait for the yen to weaken further before intervening, even after Monday’s slide brought the currency close to support levels.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "Bloomberg Markets"
-      ],
-      "trend_score": 28,
-      "trend_topics": [
-        "ppi"
-      ],
-      "published_time": "2026-12-29T02:14:44+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Yen may continue to weaken if no intervention occurs.",
-      "sectors_affected": [
-        "Currency"
-      ],
-      "category": "Forex",
-      "image_keywords": "yen currency",
-      "image": "https://images.unsplash.com/photo-1579288367569-173149fb40d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8Mjh8fHllbiUyMGN1cnJlbmN5fGVufDF8MHx8fDE3OTg1Mjk4MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Ashkan Forouzani on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@ashkfor121?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Ashkan Forouzani</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 6,
-      "article_id": "a16",
-      "headline": "The housing market is still struggling, but prices keep rising. Here's why",
-      "summary": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising, yet home prices continue to rise.",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "CNBC Top News"
-      ],
-      "trend_score": 22,
-      "trend_topics": [
-        "ppi"
-      ],
-      "published_time": "2026-12-28T19:56:55+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Housing market may remain resilient despite weaker demand.",
-      "sectors_affected": [
-        "Housing"
+        "Economy"
       ],
       "category": "Economy",
-      "image_keywords": "housing market",
-      "image": "https://images.unsplash.com/photo-1728022161206-ac10882e94f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OHx8aG91c2luZyUyMG1hcmtldHxlbnwxfDB8fHwxNzk4NTI5ODI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Jakub Żerdzicki on Unsplash",
+      "image_keywords": "economic slowdown",
+      "image": "https://images.unsplash.com/photo-1754304342491-6572d4bd2a03?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTl8fGVjb25vbWljJTIwc2xvd2Rvd258ZW58MXwwfHx8MTc5ODYxNDE2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Bozhin Karaivanov on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@jakubzerdzicki?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jakub Żerdzicki</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-    },
-    {
-      "rank": 7,
-      "article_id": "a17",
-      "headline": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-      "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-      "coverage_count": 1,
-      "coverage_sources": [
-        "CNBC Top News"
-      ],
-      "trend_score": 19,
-      "trend_topics": [
-        "monetary policy"
-      ],
-      "published_time": "2026-12-28T17:31:11+00:00",
-      "impact_type": "Neutral",
-      "market_impact": "Market volatility may persist as AI and oil factors continue to influence sentiment.",
-      "sectors_affected": [
-        "Technology",
-        "Oil"
-      ],
-      "category": "Technology",
-      "image_keywords": "ai oil",
-      "image": "https://images.unsplash.com/photo-1593453917652-9bc01f9f9c2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTJ8fEZyb20lMjBiZXRzJTIwc2hvY2tzJTIwVHVyYnVsZW50JTIwMjAyNiUyMGNoYXJ0c3xlbnwxfDB8fHwxNzk4NTI5ODI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Waldemar Brandt on Unsplash",
-      "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@waldemarbrandt67w?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Waldemar Brandt</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@bkaraivanov?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Bozhin Karaivanov</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     }
   ],
   "ai_provider": "Groq",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "trend_report": [
     {
-      "topic": "ppi",
+      "topic": "s&p 500",
       "coverage_count": 5,
       "source_count": 3,
       "sources": [
@@ -221,7 +255,7 @@
     },
     {
       "topic": "bitcoin",
-      "coverage_count": 4,
+      "coverage_count": 5,
       "source_count": 2,
       "sources": [
         "CNBC Top News",
@@ -229,8 +263,37 @@
       ]
     },
     {
-      "topic": "oil prices",
+      "topic": "inflation",
       "coverage_count": 4,
+      "source_count": 2,
+      "sources": [
+        "Bloomberg Markets",
+        "Investing.com Forex"
+      ]
+    },
+    {
+      "topic": "treasury yield",
+      "coverage_count": 3,
+      "source_count": 3,
+      "sources": [
+        "Bloomberg Markets",
+        "Investing.com Crypto",
+        "Investing.com Forex"
+      ]
+    },
+    {
+      "topic": "ppi",
+      "coverage_count": 3,
+      "source_count": 3,
+      "sources": [
+        "Bloomberg Markets",
+        "CNBC Top News",
+        "MarketWatch Top Stories"
+      ]
+    },
+    {
+      "topic": "oil prices",
+      "coverage_count": 3,
       "source_count": 2,
       "sources": [
         "CNBC Top News",
@@ -238,46 +301,20 @@
       ]
     },
     {
-      "topic": "federal reserve",
+      "topic": "stock futures",
       "coverage_count": 2,
       "source_count": 2,
       "sources": [
         "CNBC Top News",
-        "MarketWatch Top Stories"
+        "Investing.com Markets"
       ]
     },
     {
-      "topic": "rate hike",
+      "topic": "initial public offering",
       "coverage_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Investing.com Commodities",
-        "MarketWatch Top Stories"
-      ]
-    },
-    {
-      "topic": "s&p 500",
-      "coverage_count": 2,
-      "source_count": 2,
-      "sources": [
-        "CNBC Top News",
-        "MarketWatch Top Stories"
-      ]
-    },
-    {
-      "topic": "sanctions",
-      "coverage_count": 1,
       "source_count": 1,
       "sources": [
-        "CNBC Top News"
-      ]
-    },
-    {
-      "topic": "wall street",
-      "coverage_count": 1,
-      "source_count": 1,
-      "sources": [
-        "MarketWatch Top Stories"
+        "Bloomberg Markets"
       ]
     }
   ],
@@ -285,8 +322,8 @@
     "bitcoin": {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 48774,
-      "change_24h": 1.4938989784680587,
+      "price": 48595,
+      "change_24h": -0.6079498910477777,
       "currency": "USD",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/"
@@ -294,9 +331,9 @@
     "gold": {
       "name": "Gold",
       "symbol": "XAU",
-      "price": 3618.02002,
+      "price": 3567.379883,
       "currency": "USD",
-      "updated_at": "2026-12-29T07:34:23Z",
+      "updated_at": "2026-12-30T07:01:55Z",
       "updated_at_readable": "a few seconds ago",
       "source": "Gold API",
       "source_url": "https://gold-api.com/"
@@ -304,17 +341,17 @@
     "forex": {
       "name": "Euro / US Dollar",
       "symbol": "EUR/USD",
-      "rate": 1.0681,
-      "date": "2026-12-29",
+      "rate": 1.067,
+      "date": "2026-12-30",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/",
       "data_type": "Daily reference rate"
     }
   },
   "daily_blog": null,
-  "generated_at_utc": "2026-12-29T07:34:29.840207+00:00",
-  "generated_at_local": "2026-12-29 13:04:29 +0530",
-  "article_count_collected": 20,
+  "generated_at_utc": "2026-12-30T07:01:55.187596+00:00",
+  "generated_at_local": "2026-12-30 12:31:55 +0530",
+  "article_count_collected": 29,
   "feed_status": [
     {
       "source": "BBC Business",
@@ -324,12 +361,12 @@
     {
       "source": "CNBC Top News",
       "status": "ok",
-      "items": 6
+      "items": 5
     },
     {
       "source": "Federal Reserve",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "SEC Press Releases",
@@ -344,22 +381,22 @@
     {
       "source": "Bloomberg Markets",
       "status": "ok",
-      "items": 5
+      "items": 9
     },
     {
       "source": "Investing.com Markets",
       "status": "ok",
-      "items": 0
+      "items": 3
     },
     {
       "source": "Investing.com Crypto",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "Investing.com Forex",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "Investing.com Commodities",
