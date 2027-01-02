@@ -1,45 +1,89 @@
 {
-  "market_overview": "US stocks ended the year on a weak note, with the S&P 500 falling amid inflation and oil price pressures. The dollar strengthened to its highest level since March 2025, driven by a jump in oil prices and expectations of Fed rate hikes.",
+  "market_overview": "Global markets remain volatile amid geopolitical tensions in the Middle East and shifting commodity prices. Bitcoin and oil have experienced significant swings, while central bank actions continue to influence financial conditions.",
   "stories": [
     {
       "rank": 1,
       "article_id": "a0",
-      "headline": "Stocks Slide as Oil Surges on Fresh War Worries",
-      "summary": "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve rate hike concerns.",
-      "source_name": "Bloomberg Markets",
-      "source_url": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
+      "headline": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle",
+      "summary": "Bitcoin fell below $47,000 amid heightened tensions in Iran and concerns over a potential Fed rate hike, reflecting volatility in the crypto market. The decline followed reports of increased military activity in the region, adding uncertainty to the cryptocurrency market.",
+      "source_name": "Investing.com Crypto",
+      "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
       "coverage_count": 1,
       "coverage_sources": [
-        "Bloomberg Markets"
+        "Investing.com Crypto"
       ],
-      "trend_score": 79,
+      "trend_score": 47,
       "trend_topics": [
-        "s&p 500",
-        "nasdaq",
-        "crude oil",
-        "federal reserve",
+        "bitcoin",
         "rate hike"
       ],
-      "published_time": "2026-12-31T21:42:53+00:00",
+      "published_time": "2027-01-02T05:52:37+00:00",
       "impact_type": "Neutral",
-      "market_impact": "The surge in oil prices may weigh on equity valuations and increase volatility.",
+      "market_impact": "The drop may prompt short‑term caution among crypto investors but is unlikely to signal a long‑term trend.",
       "sectors_affected": [
-        "Oil"
+        "Crypto"
       ],
-      "category": "Markets",
-      "image_keywords": "stocks oil market",
-      "image": "https://images.unsplash.com/photo-1771576774943-3433ed2239f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8M3x8c3RvY2tzJTIwb2lsJTIwbWFya2V0fGVufDF8MHx8fDE3OTg3ODg2NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_credit": "Photo by Margit Knobloch on Unsplash",
+      "category": "Crypto",
+      "image_keywords": "bitcoin price crypto",
+      "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8M3x8Yml0Y29pbiUyMHByaWNlJTIwY3J5cHRvfGVufDF8MHx8fDE3OTg4NzMwNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Pierre Borthiry - Peiobty on Unsplash",
       "summary_method": "Groq",
-      "image_credit_html": "<a href=\"https://unsplash.com/@ozeanliebe?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Margit Knobloch</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+      "image_credit_html": "<a href=\"https://unsplash.com/@peiobty?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Pierre Borthiry - Peiobty</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    },
+    {
+      "rank": 2,
+      "article_id": "a4",
+      "headline": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "summary": "Oil prices surged, with Brent and WTI futures climbing after reports that President Trump was weighing new strikes on Iran, indicating heightened geopolitical risk. The gains marked the largest annual increase in five years.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "coverage_count": 1,
+      "coverage_sources": [
+        "CNBC Top News"
+      ],
+      "trend_score": 30,
+      "trend_topics": [
+        "oil prices",
+        "wti crude"
+      ],
+      "published_time": "2026-12-31T20:07:56+00:00",
+      "impact_type": "Neutral",
+      "market_impact": "The rally may reinforce short‑term risk‑on sentiment in energy markets.",
+      "sectors_affected": [
+        "Energy"
+      ],
+      "category": "Commodities",
+      "image_keywords": "oil barrels price",
+      "image": "https://images.unsplash.com/photo-1723564024279-472e226278d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8MTF8fG9pbCUyMGJhcnJlbHMlMjBwcmljZXxlbnwxfDB8fHwxNzk4ODczMDY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_credit": "Photo by Sri Widayanto on Unsplash",
+      "summary_method": "Groq",
+      "image_credit_html": "<a href=\"https://unsplash.com/@thisisgeipenko?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Sri Widayanto</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
     }
   ],
   "ai_provider": "Groq",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "trend_report": [
     {
       "topic": "oil prices",
-      "coverage_count": 5,
+      "coverage_count": 4,
+      "source_count": 2,
+      "sources": [
+        "CNBC Top News",
+        "Investing.com Commodities"
+      ]
+    },
+    {
+      "topic": "bitcoin",
+      "coverage_count": 3,
+      "source_count": 2,
+      "sources": [
+        "Investing.com Crypto",
+        "MarketWatch Top Stories"
+      ]
+    },
+    {
+      "topic": "ppi",
+      "coverage_count": 3,
       "source_count": 3,
       "sources": [
         "Bloomberg Markets",
@@ -48,66 +92,44 @@
       ]
     },
     {
-      "topic": "s&p 500",
-      "coverage_count": 4,
+      "topic": "tariff",
+      "coverage_count": 2,
       "source_count": 2,
       "sources": [
-        "Bloomberg Markets",
-        "Investing.com Markets"
-      ]
-    },
-    {
-      "topic": "federal reserve",
-      "coverage_count": 4,
-      "source_count": 2,
-      "sources": [
-        "Bloomberg Markets",
+        "BBC Business",
         "CNBC Top News"
       ]
     },
     {
       "topic": "rate hike",
-      "coverage_count": 4,
-      "source_count": 3,
-      "sources": [
-        "Bloomberg Markets",
-        "CNBC Top News",
-        "Investing.com Forex"
-      ]
-    },
-    {
-      "topic": "inflation",
-      "coverage_count": 4,
+      "coverage_count": 1,
       "source_count": 1,
       "sources": [
-        "Bloomberg Markets"
+        "Investing.com Crypto"
       ]
     },
     {
-      "topic": "tariff",
-      "coverage_count": 4,
-      "source_count": 3,
+      "topic": "wti crude",
+      "coverage_count": 1,
+      "source_count": 1,
       "sources": [
-        "BBC Business",
-        "Bloomberg Markets",
         "CNBC Top News"
       ]
     },
     {
-      "topic": "treasury yield",
-      "coverage_count": 3,
-      "source_count": 2,
+      "topic": "s&p 500",
+      "coverage_count": 1,
+      "source_count": 1,
       "sources": [
-        "Bloomberg Markets",
-        "Investing.com Forex"
+        "Investing.com Markets"
       ]
     },
     {
-      "topic": "crude oil",
-      "coverage_count": 2,
+      "topic": "copper prices",
+      "coverage_count": 1,
       "source_count": 1,
       "sources": [
-        "Bloomberg Markets"
+        "CNBC Top News"
       ]
     }
   ],
@@ -115,8 +137,8 @@
     "bitcoin": {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 49284,
-      "change_24h": -3.36588216267406,
+      "price": 46919,
+      "change_24h": -4.877175119484574,
       "currency": "USD",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/"
@@ -126,7 +148,7 @@
       "symbol": "XAU",
       "price": 3577.629883,
       "currency": "USD",
-      "updated_at": "2027-01-01T07:28:59Z",
+      "updated_at": "2027-01-02T06:57:01Z",
       "updated_at_readable": "a few seconds ago",
       "source": "Gold API",
       "source_url": "https://gold-api.com/"
@@ -134,17 +156,100 @@
     "forex": {
       "name": "Euro / US Dollar",
       "symbol": "EUR/USD",
-      "rate": 1.0606,
+      "rate": 1.0601,
       "date": "2027-01-02",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/",
       "data_type": "Daily reference rate"
     }
   },
-  "daily_blog": null,
-  "generated_at_utc": "2027-01-01T07:28:47.852378+00:00",
-  "generated_at_local": "2027-01-01 12:58:47 +0530",
-  "article_count_collected": 25,
+  "daily_blog": {
+    "date": "2027-01-02",
+    "topic": "Geopolitical Escalation in the Middle East and Global Energy Market Pressures",
+    "title": "Middle East Escalation Drives Oil Spikes and Shakes Global Risk Sentiment",
+    "slug": "middle-east-escalation-drives-oil-spikes-and-shakes-risk-sentiment",
+    "meta_description": "Renewed US-Israel strikes on Iran and Gulf port threats trigger oil price spikes on offshore platforms while Bitcoin drops below $47,000.",
+    "excerpt": "Renewed military strikes on Iran by the United States and Israel, coupled with Iranian threats against Persian Gulf oil infrastructure, have triggered immediate spikes in energy trading and weighed heavily on risk assets at the start of 2027.",
+    "introduction": "The opening days of 2027 have brought severe geopolitical friction back to center stage for global financial markets. Following renewed military strikes launched by the United States and Israel against targets in Iran, regional tensions escalated sharply. In response, Iranian authorities issued explicit directives barring oil tankers from loading in and around the Persian Gulf, accompanied by threats to target ports that violate the order. The rapid intensification of hostilities has renewed acute concerns regarding the safety of marine transit through one of the world's most critical energy transit corridors.\n\nThe immediate market response highlighted how sensitive commodities and risk assets remain to geopolitical shocks in the Middle East. With official United States exchanges closed for the New Year's Day holiday, price discovery migrated to alternative offshore trading platforms, where crude contracts spiked sharply. At the same time, the prospect of heightened energy prices and related monetary policy challenges weighed heavily on broader speculative sentiment, demonstrating how rapidly regional conflicts can influence cross-asset market behavior.",
+    "sections": [
+      {
+        "heading": "Military Strikes and Direct Threats to Persian Gulf Shipping",
+        "body": "The latest bout of market turmoil began when the United States and Israel executed fresh airstrikes against Iran, an escalation that followed days of mounting tension after earlier reporting indicated President Donald Trump was weighing major strikes. The military actions plunged the region back into crisis, prompting immediate retaliatory rhetoric and countermeasures from Tehran.\n\nCritically for global commerce, Iran declared a ban on oil tankers loading cargo within and around the Persian Gulf, warning that it would actively target maritime ports that disregard the directive. This direct warning to commercial infrastructure has dramatically raised the operational risk profile for marine shippers and oil exporters reliant on Persian Gulf terminals, creating immediate friction in maritime logistics."
+      },
+      {
+        "heading": "Crude Oil Spikes Across Offshore Trading Venues",
+        "body": "Because the military actions coincided with the New Year's Day holiday closure of traditional United States exchanges, early price reactions unfolded across offshore venues. Crude prices spiked on platforms such as Hyperliquid as market participants rushed to price in the threat of physical supply disruptions and maritime blockades.\n\nThis immediate upward pressure follows a strong close to 2026 for the energy complex. Brent and West Texas Intermediate (WTI) crude futures had already posted their largest annual gain in five years, having also registered single-day jumps of more than 6% in late December as Houthi threats and strike risks gathered momentum. In Europe, natural gas prices concluded 2026 with a 130% annual surge, reflecting the cumulative strain on fuel markets leading into the current conflict."
+      },
+      {
+        "heading": "Risk Assets Retract as Rate Hike Concerns Resurface",
+        "body": "The geopolitical flare-up quickly spilled into broader risk assets, with cryptocurrency markets showing immediate vulnerability. Bitcoin dropped below the $47,000 threshold as market participants digested the combined shock of the Middle East escalation and persistent anxieties over Federal Reserve monetary policy, specifically fears regarding potential interest rate hikes.\n\nThe digital asset's decline comes directly on the heels of a difficult calendar year. Bitcoin ended 2026 on track for its worst annual performance since 2022, logging an overall loss of 43%. The latest retreat below $47,000 indicates that speculative assets remain exceptionally sensitive to macro instability and geopolitical shocks."
+      },
+      {
+        "heading": "Balancing Supply Realities and Geopolitical Friction",
+        "body": "While geopolitical supply threats are placing immediate upward pressure on oil contracts, the broader outlook for energy markets remains subject to contrasting fundamental forces. Prior to the latest strikes, a Reuters poll indicated that oil prices were widely projected to ease over the course of 2027 as global production and supply were anticipated to expand.\n\nMarket observers are therefore forced to balance structural projections of growing oil supply against the acute, immediate hazards of port closures, shipping bans, and military engagement. The duration and severity of the current crisis in the Persian Gulf will likely determine whether physical transport bottlenecks override expected baseline increases in output."
+      }
+    ],
+    "key_takeaways": [
+      "Renewed airstrikes by the United States and Israel on Iran have escalated geopolitical tensions and prompted Iranian threats against Persian Gulf oil loading and ports.",
+      "Crude prices surged on offshore trading platforms such as Hyperliquid while standard United States markets were closed for the New Year's Day holiday.",
+      "Brent and WTI crude entered 2027 following their biggest annual gain in five years, while European natural gas capped a 130% rise in 2026.",
+      "Bitcoin tumbled below $47,000 under pressure from geopolitical escalation and revived Federal Reserve rate hike concerns, following a 43% loss in 2026.",
+      "Market participants must weigh immediate Middle East shipping and infrastructure risks against previous analyst expectations that crude prices would ease in 2027 due to growing supply."
+    ],
+    "conclusion": "The escalation of hostilities between Iran, the United States, and Israel marks a volatile beginning to 2027 for international financial markets. While energy commodities have reacted with sudden upward price moves across alternative platforms, speculative assets like Bitcoin have absorbed notable losses amid fears of extended regional conflict and tighter monetary policy. As conventional market exchanges reopen, the primary focus will rest on whether Iranian maritime threats materialize into sustained physical export disruptions or if projected global supply growth will eventually help mitigate upward price pressures.",
+    "word_count": 817,
+    "sources": [
+      {
+        "article_id": "a0",
+        "title": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle",
+        "source_name": "Investing.com Crypto",
+        "source_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+        "published_time": "2027-01-02T05:52:37+00:00",
+        "company_intelligence": []
+      },
+      {
+        "article_id": "a1",
+        "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+        "source_name": "Investing.com Commodities",
+        "source_url": "https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730",
+        "published_time": "2027-01-02T04:42:17+00:00",
+        "company_intelligence": []
+      },
+      {
+        "article_id": "a2",
+        "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+        "source_name": "MarketWatch Top Stories",
+        "source_url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+        "published_time": "2027-01-02T02:26:00+00:00",
+        "company_intelligence": []
+      },
+      {
+        "article_id": "a3",
+        "title": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
+        "source_name": "Bloomberg Markets",
+        "source_url": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
+        "published_time": "2027-01-02T05:25:12+00:00",
+        "company_intelligence": []
+      },
+      {
+        "article_id": "a4",
+        "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+        "source_name": "CNBC Top News",
+        "source_url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+        "published_time": "2026-12-31T20:07:56+00:00",
+        "company_intelligence": []
+      }
+    ],
+    "company_sources": [],
+    "provider": "Gemini",
+    "featured_image": "https://images.unsplash.com/photo-1792614335195-ef8cb7df7e27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTMwMjU3fDB8MXxzZWFyY2h8OHx8TWlkZGxlJTIwRWFzdCUyMEVzY2FsYXRpb24lMjBEcml2ZXMlMjBTcGlrZXMlMjBTaGFrZXN8ZW58MXwwfHx8MTc5ODg3MzA2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "featured_image_credit": "Photo by Salaar Asim on Unsplash",
+    "featured_image_credit_html": "<a href=\"https://unsplash.com/@salaarasim?utm_source=marketpulsenews&amp;utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Salaar Asim</a> / <a href=\"https://unsplash.com?utm_source=marketpulsenews&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>",
+    "featured_image_fallback": false
+  },
+  "generated_at_utc": "2027-01-02T06:56:56.170828+00:00",
+  "generated_at_local": "2027-01-02 12:26:56 +0530",
+  "article_count_collected": 16,
   "feed_status": [
     {
       "source": "BBC Business",
@@ -159,7 +264,7 @@
     {
       "source": "Federal Reserve",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "source": "SEC Press Releases",
@@ -174,7 +279,7 @@
     {
       "source": "Bloomberg Markets",
       "status": "ok",
-      "items": 10
+      "items": 3
     },
     {
       "source": "Investing.com Markets",
@@ -189,12 +294,12 @@
     {
       "source": "Investing.com Forex",
       "status": "ok",
-      "items": 2
+      "items": 0
     },
     {
       "source": "Investing.com Commodities",
       "status": "ok",
-      "items": 4
+      "items": 5
     }
   ]
 }
